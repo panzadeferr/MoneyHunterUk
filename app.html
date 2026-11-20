@@ -5332,6 +5332,11 @@ body.light #gameReturn{color:#fff}
           else if (b.type === 'steps' && b.items) out += '<ol class="guide-ol">' + items + '</ol>';
           else if (b.type === 'warn' && b.text) out += '<div class="guide-warning">&#9888;&#65039; ' + esc(b.text) + '</div>';
           else if (b.type === 'tip' && b.text) out += '<div class="guide-tip">&#128161; ' + esc(b.text) + '</div>';
+          else if (b.type === 'table' && b.rows) {
+            out += '<div style="overflow-x:auto"><table class="guide-table" style="border-collapse:collapse;font-size:12px;min-width:560px"><caption style="text-align:left;opacity:.8;margin-bottom:6px">' + esc(b.caption || '') + '</caption><thead><tr>' +
+              (b.head || []).map(function (h) { return '<th style="border:1px solid var(--border,#444);padding:6px;text-align:left">' + esc(h) + '</th>'; }).join('') + '</tr></thead><tbody>' +
+              b.rows.map(function (r) { return '<tr>' + r.map(function (v) { return '<td style="border:1px solid var(--border,#444);padding:6px;vertical-align:top">' + (/^https:/.test(v) ? '<a href="' + esc(v) + '" target="_blank" rel="noopener">source</a>' : esc(v)) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>';
+          }
         }
         if (Array.isArray(sources) && sources.length) {
           out += '<p class="guide-src">Sources: ' + sources.map(function (u) {

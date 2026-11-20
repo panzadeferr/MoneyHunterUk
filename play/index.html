@@ -210,6 +210,13 @@ details.topic summary{font-family:var(--pixel);font-size:8px;padding:10px 12px;c
 a.gl{display:block;padding:9px 12px;border-top:2px solid var(--line);color:var(--ink);text-decoration:none}
 a.gl span{display:block;font-size:16px;color:var(--coin)}a.gl em{display:block;font-style:normal;font-size:14px;color:var(--muted);margin-top:2px}
 a.gl.hot{background:rgba(255,201,74,.12)}
+
+.about{max-width:480px;margin:28px auto 40px;font-size:17px;line-height:1.5}
+.about h1{font-family:var(--pixel);font-size:14px;line-height:1.6;color:var(--coin);margin:0 0 12px}
+.about h2{font-family:var(--pixel);font-size:10px;line-height:1.6;margin:26px 0 10px;color:var(--ink)}
+.about a{color:var(--coin)}.about details{border:2px solid var(--line);background:var(--panel);padding:10px 12px;margin:8px 0}
+.about summary{cursor:pointer}.about details p{margin:8px 0 0;color:var(--muted)}
+.about .fine{font-size:14px;color:var(--muted)}.about iframe{width:100%;border:0;min-height:305px;background:#fff}
 </style>
 
 <div class="app">
@@ -234,6 +241,21 @@ a.gl.hot{background:rgba(255,201,74,.12)}
   </div>
   <div class="bpanel" id="bpanel"></div>
 </div>
+
+<section class="about" id="about">
+<h1>Coinsworth: The Little Penny, a free UK money game</h1>
+<p>Coinsworth is a free retro role-playing game that plays in your browser, on your phone or computer. You walk a small pixel town, meet money villains such as Captain Overdraft and The Phisherman, and beat them by answering real UK money questions on banking, bills, tax, scams, saving and investing. There is no sign-up and no payment. Your progress is saved on your own device.</p>
+<h2>Three sample questions</h2>
+<details><summary>How long does a full switch with the Current Account Switch Service (CASS) take?</summary><p>7 working days. You choose the switch date, and CASS is free.</p></details><details><summary>A text claiming to be your bank asks you to reply with a code you just received. What should you do?</summary><p>Never share it. One-time codes are for you only.</p></details><details><summary>A Direct Debit takes the wrong amount. What must your bank do?</summary><p>Refund you straight away, under the Direct Debit Guarantee.</p></details>
+<p class="fine">Answers are general information, not financial advice. Rules and figures can change, so check the provider's own page.</p>
+<h2>Learn more</h2>
+<p>Every question links to a plain-English guide. Start with the <a href="/guides/phishing-texts-and-emails/">scam text and email checklist</a> or <a href="/guides/how-a-cass-switch-works/">how a CASS switch works</a>, browse <a href="/guides/">all the guides</a>, or see <a href="/offers.html">current UK money offers on Money Hunters</a>. Some offers use referral links and are marked "Ad".</p>
+<h2>Get new guides by email</h2>
+<p>One short email when there is something new. Double opt-in, and you can unsubscribe at any time.</p>
+<iframe title="Money Hunters newsletter sign-up" loading="lazy" width="540" height="305" src="https://74f208ba.sibforms.com/v2/serve/MUIFAFatJ19YBCgL_8OC4uZ5fBePkhu7SoQvYgtr0wdDAHDh8p3INb8HL95eBukwXmcw6eSy9l21fAZ9j904cUItf6li832Ro_b8bIkYS6DRWodkrhDtEnh_e_Uby_2jvxs6ApPdjg9-KI3K69aSvIwTx7GL_JoR-9iAg5078QebcnjT28u-EKbYoAA6YamSH3UvqHQA_Nj4w9bvyw==" frameborder="0" scrolling="auto" allowfullscreen style="display:block;margin-left:auto;margin-right:auto;max-width:100%"></iframe>
+<p class="fine">You confirm by email before anything is sent. Your address is handled by Brevo under our <a href="/privacy.html">privacy policy</a>.</p>
+</section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long does a full switch with the Current Account Switch Service (CASS) take?", "acceptedAnswer": {"@type": "Answer", "text": "7 working days. You choose the switch date, and CASS is free."}}, {"@type": "Question", "name": "A text claiming to be your bank asks you to reply with a code you just received. What should you do?", "acceptedAnswer": {"@type": "Answer", "text": "Never share it. One-time codes are for you only."}}, {"@type": "Question", "name": "A Direct Debit takes the wrong amount. What must your bank do?", "acceptedAnswer": {"@type": "Answer", "text": "Refund you straight away, under the Direct Debit Guarantee."}}]}</script>
 <div class="overlay" id="ov" hidden><div class="box" id="box" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast" hidden></div>
 

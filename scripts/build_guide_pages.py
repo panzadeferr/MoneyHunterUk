@@ -36,6 +36,7 @@ strong{color:var(--t)}
 .box{border-radius:12px;padding:14px 18px;margin:18px 0;border:1px solid var(--line);background:var(--bg3)}
 .box p,.box li{margin-bottom:6px}
 .box .lbl{font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;margin-bottom:6px;color:var(--g)}
+.tblwrap{overflow-x:auto;margin:18px 0}table{border-collapse:collapse;font-size:14px;min-width:640px}caption{text-align:left;font-size:13px;opacity:.8;margin-bottom:8px}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--bg3)}
 .box.warn{border-color:rgba(255,180,84,.35)}.box.warn .lbl{color:var(--warn)}
 .cta{background:var(--gl);border:1px solid rgba(31,232,135,.3);border-radius:14px;padding:18px 20px;margin:34px 0}
 .cta h2{margin-top:0}
@@ -62,6 +63,12 @@ def render_body(body):
         elif t=="key":o.append('<div class="box"><div class="lbl">Key points</div><ul>'+"".join(f"<li>{E(i)}</li>" for i in b["items"])+"</ul></div>")
         elif t=="tip":o.append(f'<div class="box"><div class="lbl">Tip</div><p>{E(b["text"])}</p></div>')
         elif t=="warn":o.append(f'<div class="box warn"><div class="lbl">Watch out</div><p>{E(b["text"])}</p></div>')
+        elif t=="table":
+            def cell(v):
+                return f'<a href="{E(v)}" rel="noopener" target="_blank">source</a>' if v.startswith("http") else E(v)
+            head="".join(f"<th>{E(h)}</th>" for h in b["head"])
+            rows="".join("<tr>"+"".join(f"<td>{cell(v)}</td>" for v in r)+"</tr>" for r in b["rows"])
+            o.append(f'<div class="tblwrap"><table><caption>{E(b["caption"])}</caption><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>')
         else:raise SystemExit("unknown block type "+t)
     return "\n".join(o)
 chapters=[c for c in pb["chapters"] if not c.get("locked")]
@@ -69,7 +76,7 @@ slugs={};used=set();pages=[]
 for c in chapters:
     for a in c["articles"]:
         if not a.get("body"):continue
-        s=slugify(a["title"]);base=s;n=2
+        s=a.get("slug") or slugify(a["title"]);base=s;n=2
         while s in used:s=f"{base}-{n}";n+=1
         used.add(s);slugs[a["id"]]=s;pages.append((c,a,s))
 def w(path,txt):

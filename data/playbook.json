@@ -168,6 +168,70 @@
             },
             {
               "type": "h",
+              "text": "Conditions at a glance"
+            },
+            {
+              "type": "table",
+              "caption": "Conditions as shown on our bank switch page. Dates are the date shown on that page, not a promise the offer is still live. Confirm on the bank's page.",
+              "head": [
+                "Bank",
+                "Bonus",
+                "Pay in",
+                "Direct debits",
+                "Deadlines and end date",
+                "Date shown",
+                "Source"
+              ],
+              "rows": [
+                [
+                  "Santander",
+                  "£240 (with £200 in a Regular Saver)",
+                  "£1,500",
+                  "2 qualifying household",
+                  "Switch within 60 days; save £200 within 60 days; paid 90 days after switch request. No end date published",
+                  "Checked 1 Nov 2026",
+                  "https://www.santander.co.uk/personal/support/current-accounts/switching"
+                ],
+                [
+                  "Co-operative Bank",
+                  "£200 (£125, then £25 a month for 3 months)",
+                  "£1,500 deposited, plus 5 debit card payments",
+                  "2 active",
+                  "Bonus within 30 days of the switch completing. No end date published",
+                  "Checked 20 Nov 2026",
+                  "https://www.co-operativebank.co.uk/products/bank-accounts/switch-offer/"
+                ],
+                [
+                  "HSBC",
+                  "£220",
+                  "£2,000, plus £500 debit card spend",
+                  "2",
+                  "Switch within 60 days. Limited time",
+                  "No date shown",
+                  "—"
+                ],
+                [
+                  "Lloyds Club Lloyds",
+                  "£200",
+                  "Not stated",
+                  "At least 3, active when you open",
+                  "Offer runs until 9 Dec 2026; paid within 14 working days",
+                  "No date shown",
+                  "—"
+                ],
+                [
+                  "NatWest / RBS",
+                  "£200 each",
+                  "£1,250, plus app login",
+                  "Not stated",
+                  "Paid within 30 days. Limited time",
+                  "No date shown",
+                  "—"
+                ]
+              ]
+            },
+            {
+              "type": "h",
               "text": "The 5-minute checklist before you apply"
             },
             {
@@ -198,7 +262,7 @@
             },
             {
               "type": "warn",
-              "text": "Offers change fast. Money Hunters shows live offers with the date each was last checked. Always confirm on the provider's own page before applying."
+              "text": "Offers change fast. Check the date shown for each offer, and always confirm the terms on the provider's own page before applying. Money Hunters is not financial advice."
             },
             {
               "type": "tip",
@@ -2639,12 +2703,12 @@
       "articles": [
         {
           "id": "pb-scam-phishing",
-          "title": "Phishing texts & emails",
-          "summary": "Spotting fake messages and links.",
+          "title": "Spot a scam text or email: checklist and what to do",
+          "summary": "A 60-second checklist for suspicious texts and emails, how to report them, and what to do if you already clicked.",
           "existing_guide": null,
           "status": "written",
-          "read_minutes": 5,
-          "reviewed": "2026-10-11",
+          "read_minutes": 6,
+          "reviewed": "2026-11-20",
           "body": [
             {
               "type": "p",
@@ -2679,6 +2743,51 @@
               ]
             },
             {
+              "type": "h",
+              "text": "60-second checklist before you tap or reply"
+            },
+            {
+              "type": "steps",
+              "items": [
+                "Were you expecting this message? If not, treat it as suspect.",
+                "Does it rush you or threaten you (account locked, final notice, 24 hours)?",
+                "Does it offer money you did not ask for (refund, rebate, prize)?",
+                "Does it ask for a password, PIN, card details or a one-time code?",
+                "Hover over or long-press the link: does the address really end in the organisation's own domain?",
+                "Stop. Do not use the link or number in the message. Open the official app or type the address yourself."
+              ]
+            },
+            {
+              "type": "h",
+              "text": "How to report it"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Text message: forward it to 7726 (free). Your phone provider can then investigate the sender.",
+                "Email: forward it to report@phishing.gov.uk.",
+                "If you lost money, tell your bank straight away and report it to Report Fraud (Police Scotland if you are in Scotland)."
+              ]
+            },
+            {
+              "type": "h",
+              "text": "If you already clicked or shared details"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Clicked, but entered nothing and downloaded nothing: you are unlikely to need to do more, but watch for alerts on your accounts.",
+                "Shared a password: change it now, and change it anywhere else you reuse it.",
+                "Shared card or bank details: contact your bank straight away and cancel the card.",
+                "Opened a file or installed something: run a full scan with your antivirus software.",
+                "On a work device: tell your IT department."
+              ]
+            },
+            {
+              "type": "warn",
+              "text": "This is general information, not advice for your situation. Your bank's official number (on the back of your card) is the safest way to reach them."
+            },
+            {
               "type": "tip",
               "text": "A padlock in the browser only means the connection is encrypted. Scam sites can have padlocks too."
             },
@@ -2688,9 +2797,12 @@
             }
           ],
           "sources": [
-            "https://www.ncsc.gov.uk/collection/phishing-scams"
+            "https://www.ncsc.gov.uk/collection/phishing-scams",
+            "https://www.ncsc.gov.uk/section/respond-recover/citizen-phishing",
+            "https://www.gov.uk/report-suspicious-emails-websites-phishing"
           ],
-          "question_count": 20
+          "question_count": 20,
+          "slug": "phishing-texts-and-emails"
         },
         {
           "id": "pb-scam-app-fraud",

@@ -159,7 +159,7 @@ if pb_path.exists():
     pb_chs = pb.get("chapters", [])
     if not pb_chs:
         fail("data/playbook.json: no chapters")
-    ALLOWED_BLOCKS = {"p", "h", "key", "steps", "warn", "tip", "list"}
+    ALLOWED_BLOCKS = {"p", "h", "key", "steps", "warn", "tip", "list", "table"}
     ALLOWED_STATUS = {"written", "new", "expand"}
     app_text = pathlib.Path("app.html").read_text() if pathlib.Path("app.html").exists() else ""
     seen_pb = {}
