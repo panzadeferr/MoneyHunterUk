@@ -353,7 +353,7 @@
     },
     {
       "store": "Trading212",
-      "item": "Deposit £1 — Free Share up to £100",
+      "item": "Deposit £1 — share reward up to £100",
       "deal_price": "£100",
       "link": "https://www.trading212.com/",
       "original_price": "£1",
@@ -376,7 +376,7 @@
     },
     {
       "store": "Lightyear",
-      "item": "Deposit £100 — Free Share up to £100",
+      "item": "Deposit £100 — share reward up to £100",
       "deal_price": "£100",
       "link": "https://lightyear.com/",
       "original_price": "£100",
@@ -1376,7 +1376,7 @@
     },
     {
       "store": "Freetrade",
-      "item": "Deposit £50 — Free Share (£10-£100)",
+      "item": "Deposit £50 — share reward (amount varies, see Freetrade terms)",
       "deal_price": "£10-£100",
       "link": "https://magic.freetrade.io/join/alberto/6f308795",
       "original_price": "£50",
@@ -1385,7 +1385,7 @@
       "code": "",
       "steps": [
         "Deposit £50",
-        "Get free share"
+        "Receive the share reward"
       ],
       "timeFrame": "Few days",
       "category": "investment",
@@ -1397,7 +1397,7 @@
     },
     {
       "store": "Robinhood",
-      "item": "Deposit £1 → Free Share",
+      "item": "Deposit £1 → share reward (amount varies)",
       "deal_price": "£10-£140",
       "link": "https://join.robinhood.com/albertb-d5dfe0",
       "original_price": "£1",
@@ -1406,7 +1406,7 @@
       "code": "",
       "steps": [
         "Deposit £1",
-        "Get free share"
+        "Receive the share reward"
       ],
       "timeFrame": "Few days",
       "category": "investment",
@@ -2107,5 +2107,6 @@
       "last_scraped": "2026-11-20 15:07:37",
       "last_updated": "2026-11-20 15:07:37"
     }
-  ]
+  ],
+  "ended_deals": []
 }

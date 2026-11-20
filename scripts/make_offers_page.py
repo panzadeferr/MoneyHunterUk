@@ -30,6 +30,37 @@ def ref_markers():
     return re.findall(r"'([^']+)'", m.group(1)) if m else []
 
 
+def slugify(text):
+    """Lowercase ascii slug, e.g. "Barclays Premier" -> "barclays-premier"."""
+    t = html.unescape(str(text)).lower().replace("&", " and ")
+    t = re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+    return t or "offer"
+
+
+def assign_slugs(deals):
+    """Stable anchors from the store name, not list position.
+
+    Same store twice gets -2, -3 ... in a fixed order (type, then item), so an
+    offer keeps its URL when other offers are added or removed.
+    """
+    counts = {}
+    out = {}
+    for d in sorted(deals, key=lambda x: (slugify(x.get("store", "")), str(x.get("type", "")), str(x.get("item", "")))):
+        base = slugify(d.get("store", ""))
+        counts[base] = counts.get(base, 0) + 1
+        out[id(d)] = base if counts[base] == 1 else "{}-{}".format(base, counts[base])
+    return out
+
+
+def plain_wording(text):
+    """No "free" share claims: a deposit is needed, so call it a share reward."""
+    text = re.sub(r"\bFree Shares\b", "share rewards", text)
+    text = re.sub(r"\bFree Share\b", "share reward", text)
+    text = re.sub(r"\bfree shares\b", "share rewards", text)
+    text = re.sub(r"\bfree share\b", "share reward", text)
+    return text
+
+
 def is_referral(deal, markers):
     blob = "{} {}".format(deal.get("link", ""), deal.get("code", ""))
     return any(mk in blob for mk in markers)
@@ -56,13 +87,16 @@ FALLBACK_GROUPS = [
 
 def money_bits(deal):
     out = []
+    # "was" only for real shelf prices (supermarket). For bonuses, original_price
+    # is the qualifying deposit, so "was £5000 (-2%)" would be wrong.
+    real_price = deal.get("type") == "supermarket"
     price = str(deal.get("deal_price") or "")
     was = str(deal.get("original_price") or "")
     saving = deal.get("saving_percent")
     if price:
         out.append(price)
     # only show a "was" line when it is a real previous price, not a zero placeholder
-    if was and was not in ("£0", "£0.00", "0", "0.00") and saving and 0 < saving < 100:
+    if real_price and was and was not in ("£0", "£0.00", "0", "0.00") and saving and 0 < saving < 100:
         out.append("was {} (-{}%)".format(was, saving))
     return " ".join(out)
 
@@ -86,46 +120,79 @@ def build_html():
             t = "earn"
         groups.setdefault(t, []).append(d)
 
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    ended = [dict(e, type=e.get("type") or "megalist") for e in (data.get("ended_deals") or [])]
+    slugs = assign_slugs(list(deals) + ended)
     sections = []
     jsonld_items = []
     seen_types = set()
+
+    def row_html(d, group):
+        store = html.escape(plain_wording(str(d.get("store", ""))))
+        item = html.escape(plain_wording(str(d.get("item", ""))))
+        if not store or not item:
+            return None
+        anchor = slugs[id(d)]
+        link = html.escape(str(d.get("link", "")), quote=True)
+        scraped = html.escape(str(d.get("last_scraped") or d.get("last_updated") or checked)[:10])
+        if group == "ended":
+            return (
+                '<div class="offer ended" id="{}"><h3>{}</h3>'
+                "<p>{} · <strong>Ended {}</strong>. Kept here for reference; check the provider for any new offer.</p></div>"
+            ).format(anchor, store, item, html.escape(str(d.get("expires") or "")[:10]))
+        amt = html.escape(money_bits(d))
+        amt_html = '<span class="amt">{}</span>'.format(amt) if amt else ""
+        referral = is_referral(d, markers)
+        # A person-verified date is only shown with a source link (the provider's own page).
+        verified = str(d.get("last_verified") or "")[:10]
+        source = str(d.get("source") or ("" if referral else d.get("link", "")))
+        if verified and source:
+            stale = ""
+            try:
+                if (datetime.strptime(today, "%Y-%m-%d") - datetime.strptime(verified, "%Y-%m-%d")).days > 30:
+                    stale = " (may be out of date)"
+            except ValueError:
+                pass
+            when = 'last verified {}{} · <a href="{}" rel="nofollow noopener" target="_blank">source</a>'.format(
+                html.escape(verified), stale, html.escape(source, quote=True))
+        else:
+            when = "updated automatically {} · not verified by a person".format(scraped)
+        jsonld_items.append({
+            "@type": "ListItem",
+            "position": len(jsonld_items) + 1,
+            "name": html.unescape("{} {}".format(store, amt)).strip(),
+            "url": "{}/offers.html#{}".format(SITE, anchor),
+        })
+        if referral:
+            link_html = (
+                '<span class="ad">Ad</span> Referral link: Money Hunters may be paid if you sign up. '
+                '<a href="{}" rel="sponsored nofollow noopener" target="_blank">open offer</a>'.format(link)
+            )
+        elif verified and source:
+            link_html = ""  # the "source" link above is already the provider's own page
+        else:
+            link_html = '<a href="{}" rel="nofollow noopener" target="_blank">provider\'s own page</a>'.format(link)
+        return (
+            '<div class="offer" id="{}">'
+            "<h3>{} {}</h3>"
+            "<p>{}</p></div>".format(anchor, store, amt_html, " · ".join(x for x in (item, when, link_html) if x))
+        )
+
     for t, label in GROUP_ORDER + FALLBACK_GROUPS:
         if t in seen_types or t not in groups:
             continue
         seen_types.add(t)
         rows = []
         for d in sorted(groups[t], key=lambda x: str(x.get("store", "")).lower()):
-            store = html.escape(str(d.get("store", "")))
-            item = html.escape(str(d.get("item", "")))
-            amt = html.escape(money_bits(d))
-            link = html.escape(str(d.get("link", "")), quote=True)
-            updated = html.escape(str(d.get("last_updated") or checked)[:10])
-            if not store or not item:
-                continue
-            amt_html = '<span class="amt">{}</span>'.format(amt) if amt else ""
-            anchor = "offer-{}".format(len(jsonld_items) + 1)
-            jsonld_items.append({
-                "@type": "ListItem",
-                "position": len(jsonld_items) + 1,
-                "name": html.unescape("{} {}".format(store, amt)).strip(),
-                "url": "{}/offers.html#{}".format(SITE, anchor),
-            })
-            if is_referral(d, markers):
-                link_html = (
-                    '<span class="ad">Ad</span> '
-                    '<a href="{}" rel="sponsored nofollow noopener" target="_blank">referral link</a>'
-                    " · we may earn a commission".format(link)
-                )
-            else:
-                link_html = '<a href="{}" rel="nofollow noopener" target="_blank">provider\'s own page</a>'.format(link)
-            rows.append(
-                '<div class="offer" id="{}">'
-                "<h3>{} {}</h3>"
-                "<p>{} · checked {} · {}"
-                "</p></div>".format(anchor, store, amt_html, item, updated, link_html)
-            )
+            r = row_html(d, t)
+            if r:
+                rows.append(r)
         if rows:
             sections.append("<h2>{} ({})</h2>\n{}".format(html.escape(label), len(rows), "\n".join(rows)))
+    ended_rows = [r for r in (row_html(d, "ended") for d in sorted(ended, key=lambda x: str(x.get("store", "")).lower())) if r]
+    if ended_rows:
+        sections.append("<h2>Ended offers ({})</h2>\n{}".format(len(ended_rows), "\n".join(ended_rows)))
+    verified_n = sum(1 for d in deals if d.get("last_verified"))
 
     jsonld = ""
     if jsonld_items:
@@ -144,6 +211,7 @@ def build_html():
         site=SITE,
         month=html.escape(month),
         checked=html.escape(checked_long),
+        verified_n=verified_n,
         n=len(deals),
         sections="\n".join(sections),
         jsonld=jsonld,
@@ -181,6 +249,7 @@ a {{ color: var(--g); }}
 .offer p {{ margin: 6px 0 0; font-size: 14px; }}
 
 .ad {{ display: inline-block; font-size: 11px; font-weight: 800; color: var(--bg); background: var(--tm); border-radius: 4px; padding: 0 6px; }}
+.offer.ended {{ opacity: .6; }}
 .cta {{ margin-top: 32px; padding: 16px 20px; background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; }}
 </style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="f9d2c068-643f-4cfc-847e-c22fec24bafe"></script>
@@ -198,8 +267,8 @@ document.addEventListener('click', function(e) {{
 <body>
 <div class="wrap">
 <h1>UK money offers ({month})</h1>
-<p class="updated">{n} tracked offers · last checked {checked} · moneyhunters.co.uk · free, independent, not financial advice</p>
-<p>Amounts are as shown on each retailer's own page when last scraped. Conditions apply and each retailer's page is the source of truth. Links marked <span class="ad">Ad</span> are our referral links: if you sign up through one, we may earn a commission. It never changes what we list or the order. Other links go to the provider's own page.</p>
+<p class="updated">{n} tracked offers · amounts updated automatically {checked} · only offers marked "last verified" have been checked by a person ({verified_n} of {n}) · not financial advice</p>
+<p>Amounts are collected automatically and may be out of date. Always read the provider's own terms before you act. An offer marked "last verified" was checked by a person against the provider's page on that date; every other amount has not been verified. Links marked <span class="ad">Ad</span> are our referral links: Money Hunters may be paid if you sign up through one, at no cost to you.</p>
 {sections}
 {jsonld}
 <div class="cta"><p><a href="/app.html">Open the full interactive board →</a> · <a href="/guides/">Read the guides →</a> · <a href="/privacy.html">Privacy</a></p></div>

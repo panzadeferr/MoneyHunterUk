@@ -198,7 +198,7 @@
             },
             {
               "type": "warn",
-              "text": "Offers change fast. Money Hunters shows live offers with the date each was last checked. Always confirm on the provider's own page before applying."
+              "text": "Offers change fast. Money Hunters shows live offers with a verified date where a person has checked them. Always confirm on the provider's own page before applying."
             },
             {
               "type": "tip",
@@ -2043,7 +2043,7 @@
             },
             {
               "type": "tip",
-              "text": "Live gift card and cashback offers are in the Money Hunters app, with the date each was last checked."
+              "text": "Live gift card and cashback offers are in the Money Hunters app, with a verified date where a person has checked them."
             }
           ],
           "sources": [

@@ -188,8 +188,8 @@ def get_manual_offers() -> List[Dict]:
         {"store": "Nationwide", "item": "FlexDirect switch → £175", "deal_price": "£175", "link": "https://www.nationwide.co.uk/current-accounts/flexdirect", "original_price": "£0", "saving_percent": 100, "type": "bank_switch", "category": "bank", "code": "", "steps": ["Check you are switching from a non-Nationwide, non-Virgin Money account", "Open a FlexDirect and start a full CASS switch", "Meet the conditions on Nationwide's offer page"], "timeFrame": "~30 days"},
         
         # INVESTMENT OFFERS
-        {"store": "Freetrade", "item": "Deposit £50 — Free Share (£10-£100)", "deal_price": "£10-£100", "link": "https://magic.freetrade.io/join/alberto/6f308795", "original_price": "£50", "saving_percent": 80, "type": "invest", "code": "", "steps": ["Deposit £50", "Get free share"], "timeFrame": "Few days"},
-        {"store": "Robinhood", "item": "Deposit £1 → Free Share", "deal_price": "£10-£140", "link": "https://join.robinhood.com/albertb-d5dfe0", "original_price": "£1", "saving_percent": 90, "type": "invest", "code": "", "steps": ["Deposit £1", "Get free share"], "timeFrame": "Few days"},
+        {"store": "Freetrade", "item": "Deposit £50 — share reward (amount varies, see Freetrade terms)", "deal_price": "£10-£100", "link": "https://magic.freetrade.io/join/alberto/6f308795", "original_price": "£50", "saving_percent": 80, "type": "invest", "code": "", "steps": ["Deposit £50", "Receive the share reward"], "timeFrame": "Few days"},
+        {"store": "Robinhood", "item": "Deposit £1 → share reward (amount varies)", "deal_price": "£10-£140", "link": "https://join.robinhood.com/albertb-d5dfe0", "original_price": "£1", "saving_percent": 90, "type": "invest", "code": "", "steps": ["Deposit £1", "Receive the share reward"], "timeFrame": "Few days"},
         {"store": "Plum", "item": "Refer 3 Friends → £75", "deal_price": "£75", "link": "https://friends.withplum.com/r/RxK7c2fUNa", "original_price": "£0", "saving_percent": 100, "type": "invest", "code": "", "steps": ["Join Plum", "Refer 3 friends", "Get £75"], "timeFrame": "Expires April 7th"},
         {"store": "Webull", "item": "Deposit £500 → £50 Credit", "deal_price": "£50", "link": "https://www.webull-uk.com/s/zEUukbJam8GjmUx6yq", "original_price": "£500", "saving_percent": 10, "type": "invest", "code": "", "steps": ["Deposit £500", "Keep 60 days", "Get £50"], "timeFrame": "60 days"},
         {"store": "Wealthify", "item": "Invest £1,000 → £50 Bonus", "deal_price": "£50", "link": "https://invest.wealthify.com/refer/81122944", "original_price": "£1,000", "saving_percent": 5, "type": "invest", "code": "", "steps": ["Invest £1,000", "Hold 6 months", "Get £50"], "timeFrame": "6 months"},
@@ -236,9 +236,9 @@ def get_manual_offers() -> List[Dict]:
         {"store": "Co-operative Bank", "item": "Switch Account — £175 Cash", "deal_price": "£175", "link": "https://www.co-operativebank.co.uk/products/bank-accounts/switch-offer/", "original_price": "£0", "saving_percent": 100, "type": "bank_switch", "category": "bank", "code": "", "expires": "2026-02-27", "steps": ["Open Co-op Bank account", "Start CASS switch", "Add 2 direct debits", "Wait for payout ~30 days"], "badge": "🏦 BANK SWITCH", "effort": "12 min · CASS switch"},
         {"store": "Monzo", "item": "First Payment — £5 Cash", "deal_price": "£5", "link": "https://monzo.com/", "original_price": "£0", "saving_percent": 100, "type": "referral", "category": "bank", "code": "", "expires": "2026-12-31", "steps": ["Open Monzo account via referral", "Make first card payment in 30 days", "Get £5 credited"], "badge": "🏦 BANK REFERRAL", "effort": "3 min · quick win"},
         {"store": "Starling Bank", "item": "Free National Trust Day Pass", "deal_price": "£10", "link": "https://www.starlingbank.com/referral/", "original_price": "£0", "saving_percent": 100, "type": "referral", "category": "bank", "code": "", "expires": "2026-12-31", "steps": ["Open Starling account via referral", "Complete account verification", "Receive National Trust day pass"], "badge": "🏦 FREEBIE", "effort": "5 min · sign up"},
-        {"store": "Trading212", "item": "Deposit £1 — Free Share up to £100", "deal_price": "£100", "link": "https://www.trading212.com/", "original_price": "£1", "saving_percent": 99, "type": "invest", "category": "invest", "code": "", "expires": "2026-12-31", "steps": ["Open Trading212 account", "Deposit £1", "Receive random free share worth up to £100"], "badge": "📈 INVEST", "effort": "5 min · £1 deposit"},
+        {"store": "Trading212", "item": "Deposit £1 — share reward up to £100", "deal_price": "£100", "link": "https://www.trading212.com/", "original_price": "£1", "saving_percent": 99, "type": "invest", "category": "invest", "code": "", "expires": "2026-12-31", "steps": ["Open Trading212 account", "Deposit £1", "Receive random free share worth up to £100"], "badge": "📈 INVEST", "effort": "5 min · £1 deposit"},
         {"store": "InvestEngine", "item": "Invest £100 — £20-£200 Bonus", "deal_price": "£200", "link": "https://investengine.com/", "original_price": "£100", "saving_percent": 50, "type": "invest", "category": "invest", "code": "", "expires": "2026-12-31", "steps": ["Open InvestEngine account", "Invest £100", "Hold for 1 year", "Receive £20-£200 bonus"], "badge": "📈 INVEST", "effort": "7 min · £100 investment"},
-        {"store": "Lightyear", "item": "Deposit £100 — Free Share up to £100", "deal_price": "£100", "link": "https://lightyear.com/", "original_price": "£100", "saving_percent": 0, "type": "invest", "category": "invest", "code": "", "expires": "2026-12-31", "steps": ["Open Lightyear account", "Deposit £100 within 15 days", "Receive a free share or ETF worth £10-£100"], "badge": "📈 INVEST", "effort": "5 min · £100 deposit"},
+        {"store": "Lightyear", "item": "Deposit £100 — share reward up to £100", "deal_price": "£100", "link": "https://lightyear.com/", "original_price": "£100", "saving_percent": 0, "type": "invest", "category": "invest", "code": "", "expires": "2026-12-31", "steps": ["Open Lightyear account", "Deposit £100 within 15 days", "Receive a free share or ETF worth £10-£100"], "badge": "📈 INVEST", "effort": "5 min · £100 deposit"},
         {"store": "Chip", "item": "Tiered Savings — £100 Bonus", "deal_price": "£100", "link": "https://getchip.uk/", "original_price": "£0", "saving_percent": 100, "type": "invest", "category": "invest", "code": "", "expires": "2026-12-31", "steps": ["Open Chip account via referral", "Make qualifying savings deposits", "Receive tiered bonus up to £100"], "badge": "📈 INVEST", "effort": "5 min · savings deposit"},
         {"store": "Raisin UK", "item": "Save £10k — £100 Bonus", "deal_price": "£100", "link": "https://www.raisin.co.uk/", "original_price": "£10000", "saving_percent": 1, "type": "invest", "category": "invest", "code": "", "expires": "2026-12-31", "steps": ["Open Raisin account", "Deposit £10,000 into a savings bond", "Hold for 12 months", "Receive £100 bonus"], "badge": "📈 SAVINGS BONUS", "effort": "10 min · £10k needed"},
         {"store": "PensionBee", "item": "Sign Up — £50 in Pension", "deal_price": "£50", "link": "https://www.pensionbee.com/", "original_price": "£0", "saving_percent": 100, "type": "pension", "category": "invest", "code": "", "expires": "2026-12-31", "steps": ["Sign up to PensionBee", "Transfer or open pension", "Receive £50 in your pension"], "badge": "🏦 PENSION", "effort": "8 min · pension transfer"},
@@ -1386,6 +1386,8 @@ def run_all_scrapers() -> Dict:
         meta = VERIFIED.get(deal.get("store", "").lower())
         if meta:
             deal["last_verified"] = meta.get("last_verified", "")
+            if meta.get("source"):
+                deal["source"] = meta["source"]  # provider page a person checked; shown next to "last verified"
             if meta.get("expires"):
                 deal["expires"] = meta["expires"]
         elif deal.get("expires") == "2026-12-31":
@@ -1402,8 +1404,22 @@ def run_all_scrapers() -> Dict:
             return str(v)[:10] < today_str
         except Exception:
             return False
+    ended_now = [d for d in all_deals if is_expired(d)]
     all_deals = [d for d in all_deals if not is_expired(d)]
     print(f"Expired deals removed: {before_expire - len(all_deals)}")
+    # Keep ended offers as a separate list so their page anchors do not vanish (offers.html shows them as "Ended").
+    ended_deals = []
+    try:
+        with open("all_deals.json", encoding="utf-8") as f:
+            ended_deals = list(json.load(f).get("ended_deals") or [])
+    except Exception:
+        ended_deals = []
+    known = {(e.get("store"), e.get("item")) for e in ended_deals}
+    for e in ended_now:
+        if (e.get("store"), e.get("item")) not in known:
+            ended_deals.append({k: e.get(k) for k in ("store", "item", "type", "expires", "last_scraped") if e.get(k) is not None})
+    live_keys = {(d.get("store"), d.get("item")) for d in all_deals}
+    ended_deals = [e for e in ended_deals if (e.get("store"), e.get("item")) not in live_keys][-60:]
 
     # Sort by stacked price (cheapest first), then by deal amount
     def get_sort_key(deal):
@@ -1434,7 +1450,8 @@ def run_all_scrapers() -> Dict:
         "unique_scraped_count": len(unique_scraped),
         "sources": ["Manual", "Supermarket", "Reddit r/beermoneyuk", "Google News", "HotUKDeals", "BeermoneyUK Megalist", "Scrimpr"],
         "stacking_rates": STACKING_RATES,
-        "deals": all_deals
+        "deals": all_deals,
+        "ended_deals": ended_deals
     }
     
     for label, count in (("Google News", len(news_deals)), ("Megalist", len(megalist_deals))):
