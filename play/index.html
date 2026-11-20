@@ -16,6 +16,7 @@
 <meta name="twitter:title" content="Coinsworth: The Little Penny — free retro money game">
 <meta name="twitter:description" content="Beat Captain Overdraft by answering real UK money questions. Free, no sign-up.">
 <meta name="twitter:image" content="https://moneyhunters.co.uk/play/og.png">
+<script>try{var m=location.search.match(/[?&]mh_me=([01])(&|$)/);if(m){if(m[1]==='1')localStorage.setItem('umami.disabled','1');else localStorage.removeItem('umami.disabled');var r=document.createElement('meta');r.name='robots';r.content='noindex';document.head.appendChild(r)}}catch(e){}</script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="f9d2c068-643f-4cfc-847e-c22fec24bafe"></script>
 <script>window.mhTrack=function(n,d){try{if(window.umami&&umami.track)umami.track(n,d)}catch(e){}};</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -311,7 +312,7 @@ function on(id,fn){const e=$(id);if(e)e.onclick=fn}
 function shareWin(name){
   const url="https://moneyhunters.co.uk/play/?utm_source=share";
   const text="I just beat "+name+" in Coinsworth, a free UK money game that teaches real money skills. Play it:";
-  mhTrack("share_clicked",{boss:name});
+  mhTrack("share_clicked",{boss:name});mhTrack("share-click",{where:"game",boss:name});
   if(navigator.share){navigator.share({title:"Coinsworth: The Little Penny",text,url}).catch(()=>{})}
   else{try{navigator.clipboard.writeText(text+" "+url);toast("LINK COPIED ✓")}catch(e){toast(url)}}
 }
@@ -1139,9 +1140,10 @@ function lighthouse(){
   say([{s:"",t:"You climb the lighthouse stairs. Six shards fit into the old Lamp, one by one. It flickers, almost bright..."},
        {s:"",t:"But the Lamp only shines with TODAY's truth. It needs the Live Hunt: real, current deals on Money Hunters."},
        {s:"TILLY",t:"Audit Day is coming. Marguerite will be back."},
-       {s:"",t:"END OF THIS BUILD. Audit Day (the Live Hunt) arrives in the next version. Thanks for playing!"}],()=>{const first=!S.flags.ending;S.flags.ending=true;save(true);if(first)mhTrack("game_finished");
+       {s:"",t:"END OF THIS BUILD. Audit Day (the Live Hunt) arrives in the next version. Thanks for playing!"}],()=>{const first=!S.flags.ending;S.flags.ending=true;save(true);if(first){mhTrack("game_finished");mhTrack("game-complete")}
     modal(`<h2>TO BE CONTINUED...</h2><p class="q">You finished this build of Coinsworth. What did you think? What was too easy, too hard or confusing?</p>
       <a class="learn" href="mailto:hello@moneyhunters.co.uk?subject=Coinsworth%20feedback" target="_blank" rel="noopener">Email your feedback ↗</a>
+      <a class="learn" href="https://moneyhunters.co.uk/?utm_source=coinsworth&utm_medium=game&utm_campaign=end_screen" target="_blank" rel="noopener">More UK money guides on Money Hunters ↗</a>
       <button class="ghost" id="cl">CLOSE</button>`);on("cl",closeModal)});
 }
 
@@ -1494,7 +1496,7 @@ function creator(isNew){
     else{hud();save(true);toast("LOOK SAVED")}});
 }
 function enterWorld(fresh){
-  mhTrack(fresh?"game_new":"game_continue");
+  mhTrack(fresh?"game_new":"game_continue");mhTrack("play-start",{mode:fresh?"new":"continue"});
   mode="world";introPenny=false;$("topbar").hidden=false;$("controls").hidden=false;$("bpanel").hidden=true;
   const p=fresh?{x:AN.spawn[0],y:AN.spawn[1],dir:0}:S.pos;
   enterMap("isle",p.x,p.y,p.dir);lastZone="";hud();

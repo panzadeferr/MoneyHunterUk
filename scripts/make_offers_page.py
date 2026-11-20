@@ -113,11 +113,11 @@ def build_html():
             if is_referral(d, markers):
                 link_html = (
                     '<span class="ad">Ad</span> '
-                    '<a href="{}" rel="sponsored nofollow noopener" target="_blank">referral link</a>'
-                    " · we may earn a commission".format(link)
+                    '<a href="{}" rel="sponsored nofollow noopener" target="_blank" data-umami-event="offer-click" data-umami-event-offer="{}">referral link</a>'
+                    " · we may earn a commission".format(link, store)
                 )
             else:
-                link_html = '<a href="{}" rel="nofollow noopener" target="_blank">provider\'s own page</a>'.format(link)
+                link_html = '<a href="{}" rel="nofollow noopener" target="_blank" data-umami-event="offer-click" data-umami-event-offer="{}">provider\'s own page</a>'.format(link, store)
             rows.append(
                 '<div class="offer" id="{}">'
                 "<h3>{} {}</h3>"
@@ -183,6 +183,7 @@ a {{ color: var(--g); }}
 .ad {{ display: inline-block; font-size: 11px; font-weight: 800; color: var(--bg); background: var(--tm); border-radius: 4px; padding: 0 6px; }}
 .cta {{ margin-top: 32px; padding: 16px 20px; background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; }}
 </style>
+<script>try{{var m=location.search.match(/[?&]mh_me=([01])(&|$)/);if(m){{if(m[1]==='1')localStorage.setItem('umami.disabled','1');else localStorage.removeItem('umami.disabled');var r=document.createElement('meta');r.name='robots';r.content='noindex';document.head.appendChild(r)}}}}catch(e){{}}</script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="f9d2c068-643f-4cfc-847e-c22fec24bafe"></script>
 <script>window.mhTrack=function(n,d){{try{{if(window.umami&&umami.track)umami.track(n,d)}}catch(e){{}}}};</script>
 <script>

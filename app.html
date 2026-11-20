@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>try{var m=location.search.match(/[?&]mh_me=([01])(&|$)/);if(m){if(m[1]==='1')localStorage.setItem('umami.disabled','1');else localStorage.removeItem('umami.disabled');var r=document.createElement('meta');r.name='robots';r.content='noindex';document.head.appendChild(r)}}catch(e){}</script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="f9d2c068-643f-4cfc-847e-c22fec24bafe"></script>
 <script>window.mhTrack=function(n,d){try{if(window.umami&&umami.track)umami.track(n,d)}catch(e){}};</script>
   <meta charset="UTF-8">
@@ -5452,6 +5453,7 @@ body.light #gameReturn{color:#fff}
     }
 
     function shareApp() {
+      mhTrack("share-click", { where: "app" });
       const text = "Money Hunters UK: daily plan, offers, cashback battle table, and progress tracking in one fast mobile-first tool.";
       const url = window.location.href;
       if (navigator.share) {
@@ -5796,6 +5798,7 @@ body.light #gameReturn{color:#fff}
       if (!activePanel) return;
       const offer = activePanel;
       mhTrack("offer_opened", { offer: offer.id });
+      mhTrack("offer-click", { offer: String(offer.name || offer.id).slice(0, 60), ad: offerIsRef(offer) ? "yes" : "no" });
       // Copy code if exists
       if (offer.code) {
         navigator.clipboard?.writeText(offer.code).catch(() => {});
@@ -5870,6 +5873,7 @@ body.light #gameReturn{color:#fff}
 
     function sharePanelOffer() {
       if (!activePanel) return;
+      mhTrack("share-click", { where: "offer", offer: activePanel.name });
       const text = `💵 ${activePanel.name} — ${activePanel.reward}\nhttps://moneyhunters.co.uk`;
       if (navigator.share) navigator.share({ title: activePanel.name, text, url:"https://moneyhunters.co.uk" });
       else navigator.clipboard?.writeText(text).then(() => toast("Link copied"));
@@ -7148,6 +7152,7 @@ function initTheme() {
 
 
     function shareApp() {
+      mhTrack('share-click', { where: 'app' });
       if (navigator.share) {
         navigator.share({
           title: 'Money Hunters UK',

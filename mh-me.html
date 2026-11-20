@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exclude this browser from analytics</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+body{margin:0;background:#080b10;color:#f0f4f8;font:16px/1.6 system-ui,sans-serif}
+.wrap{max-width:520px;margin:0 auto;padding:40px 20px}
+button{font:inherit;font-weight:700;padding:12px 18px;border-radius:10px;border:0;background:#1fe887;color:#06120c;cursor:pointer;margin:6px 8px 6px 0}
+button.alt{background:#1b2431;color:#f0f4f8}
+#state{font-weight:700;margin:18px 0}
+p{color:#a3b2c4}
+</style>
+<script>
+/* Sets Umami's own opt-out flag (docs.umami.is/docs/exclude-my-own-visits): localStorage umami.disabled = 1.
+   This page deliberately has no Umami script, so opening it is never counted. */
+function mhMeState(){var on=false;try{on=!!localStorage.getItem('umami.disabled')}catch(e){}
+  document.getElementById('state').textContent=on?'This browser is excluded: your visits are not counted.':'This browser is counted like any visitor.'}
+function mhMeSet(on){try{if(on)localStorage.setItem('umami.disabled','1');else localStorage.removeItem('umami.disabled')}catch(e){}mhMeState()}
+</script>
+</head>
+<body>
+<div class="wrap">
+<h1>Exclude this browser</h1>
+<p>Press the button once in each browser or phone you use for Money Hunters, so your own visits do not count in the statistics. It only affects this browser on this site.</p>
+<div id="state"></div>
+<button onclick="mhMeSet(true)">Do not count my visits</button>
+<button class="alt" onclick="mhMeSet(false)">Count my visits again</button>
+<p>You can also add <code>?mh_me=1</code> to any page address to turn this on, or <code>?mh_me=0</code> to turn it off.</p>
+</div>
+<script>mhMeState()</script>
+</body>
+</html>
