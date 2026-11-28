@@ -29,7 +29,7 @@ h1{font-size:26px;line-height:1.25;margin:0 0 14px}
 </style>
 <main>
 <p class="kicker">Coinsworth score challenge</p>
-<h1>Someone finished this build of Coinsworth with a serious haul.</h1>
+<h1>Can you beat this Coinsworth score?</h1>
 <p class="score" id="score">Loading score…</p>
 <a class="cta" id="play" href="https://moneyhunters.co.uk/play/?utm_source=coinsworth&amp;utm_medium=beat_link&amp;utm_campaign=beat_my_score" rel="noopener">Beat it — play free</a>
 <span class="sub"><a href="https://moneyhunters.co.uk/" rel="noopener">Money Hunters UK</a> · free, no sign-up, plays on your phone</span>
@@ -39,7 +39,7 @@ h1{font-size:26px;line-height:1.25;margin:0 0 14px}
   try{
     var p=new URLSearchParams(location.search);
     var c=parseInt(p.get('c'),10);var l=parseInt(p.get('l'),10);
-    if(!isFinite(c)||c<0)c=0;if(!isFinite(l)||l<1)l=1;
+    if(!isFinite(c)||c<0)c=0;if(!isFinite(l)||l<1)l=1;c=Math.min(c,99999);l=Math.min(l,30);
     document.getElementById('score').textContent='Level '+l+' · '+c.toLocaleString('en-GB')+' coins banked.';
   }catch(e){document.getElementById('score').textContent='The score link was incomplete, but the game is still free.';}
 })();
