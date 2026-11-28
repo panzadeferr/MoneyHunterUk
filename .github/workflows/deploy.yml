@@ -179,6 +179,8 @@ jobs:
           cp play/og.png _site/play/og.png
           mkdir -p _site/game
           cp game/index.html _site/game/index.html
+          mkdir -p _site/beat
+          cp beat/index.html _site/beat/index.html
           mkdir -p _site/shots
           cp shots/*.webp _site/shots/
 
