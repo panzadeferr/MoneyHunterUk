@@ -40,6 +40,8 @@ h1{font-size:26px;line-height:1.25;margin:0 0 14px}
     var p=new URLSearchParams(location.search);
     var c=parseInt(p.get('c'),10);var l=parseInt(p.get('l'),10);
     if(!isFinite(c)||c<0)c=0;if(!isFinite(l)||l<1)l=1;c=Math.min(c,99999);l=Math.min(l,30);
+    var cta=document.getElementById('play');
+    if(cta&&p.get('utm_source')==='itch'){var u=new URL(cta.href);['utm_source','utm_medium','utm_campaign'].forEach(function(k){var v=p.get(k);if(v)u.searchParams.set(k,v.slice(0,40))});cta.href=u.toString()}
     document.getElementById('score').textContent='Level '+l+' · '+c.toLocaleString('en-GB')+' coins banked.';
   }catch(e){document.getElementById('score').textContent='The score link was incomplete, but the game is still free.';}
 })();
