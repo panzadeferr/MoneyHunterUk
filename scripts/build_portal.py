@@ -37,6 +37,12 @@ html, n6 = re.subn(r'<a\b[^>]*href="https?://[^"]*"[^>]*>(.*?)</a>', r"\1", html
 html, n7 = re.subn(r'<link rel="canonical"[^>]*>\s*', "", html)
 html, n8 = re.subn(r'<meta (?:property|name)="(?:og|twitter):[^>]*>\s*', "", html)
 
+# 3b) Share buttons: player-generated share text points to moneyhunters.co.uk, which portals
+#     may treat as pushing players off-platform. Remove the buttons and their handlers.
+html, n9 = re.subn(r'\$\{B\.kind==="boss"\?`<button class="ghost wide" id="bshare">SHARE THIS WIN</button>`:""\}', "", html)
+html, _n = re.subn(r"function (shareWin|shareScore)\([^)]*\)\{.*?\n\}\n", lambda m: "function "+m.group(1)+"(){}\n", html, flags=re.S)
+html, n10 = re.subn(r'<button class="ghost wide" id="cshare">CHALLENGE A FRIEND</button>\s*', "", html)
+
 # No other visible link may leave the platform: any remaining href= to an external host fails the build.
 leftover = re.findall(r'href="(https?://[^"]*)"', html)
 if leftover:
@@ -48,5 +54,14 @@ out.write_text(html, encoding="utf-8")
 zip_path = OUT_DIR / "coinsworth-crazygames.zip"
 with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as z:
     z.write(out, "index.html")
+print(f"share buttons removed x{n9}+x{n10}")
 print(f"OK: stripped umami x{n2} (opt-out x{n1}), newsletter iframe x{n3}, learn CTAs x{n4}+x{n5}, external anchors x{n6}, canonical x{n7}, og/twitter meta x{n8}")
 print(f"build: {out} ({out.stat().st_size/1024/1024:.2f} MB) + {zip_path.name} ({zip_path.stat().st_size/1024/1024:.2f} MB zip)")
+
+# Runtime off-platform references (not literal hrefs): the Playbook computer and "Read the guide"
+# links are built in JS from SITE/guideURL and open moneyhunters.co.uk guides. This build does NOT
+# remove them, so it is NOT yet portal-compliant. Print them so nobody assumes otherwise.
+runtime = sorted(set(re.findall(r"https://moneyhunters\.co\.uk[^\"'`\s)]*", html)))
+if runtime:
+    print("WARNING: runtime off-platform references remain (guide links open the website):")
+    for r in runtime: print("  ", r)

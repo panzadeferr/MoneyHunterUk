@@ -1,6 +1,15 @@
 # Game portal ports (Coinsworth)
 
-## CrazyGames (ready)
+## CrazyGames (NOT ready to submit: blocker below)
+
+**Blocker, found in review 28 Nov 2026:** the Playbook computer, the boss-rematch study
+step and every "Read the guide" link are built in JavaScript and open guides on
+moneyhunters.co.uk. The build cannot strip those without changing gameplay (a boss rematch
+requires reading a guide). Submitting as-is risks rejection under the no off-platform links
+rule; the rule text itself is as read by Fo and not independently verified. Decide first:
+(a) build a portal variant that shows guide text inside the game and drops the website
+gating, or (b) skip CrazyGames. Do not submit this zip until then.
+
 Rules read from docs.crazygames.com on 28 Nov 2026: a "Basic Launch" goes live with
 no SDK and no monetization; initial download must be under 50 MB; the CrazyGames SDK
 and ad revenue come only with "Full Launch" after their review.
@@ -8,9 +17,8 @@ and ad revenue come only with "Full Launch" after their review.
 Build: `python3 scripts/build_portal.py` regenerates `portals/build/crazygames/index.html`
 and `coinsworth-crazygames.zip` (1.04 MB, `index.html` at the zip root). The build strips
 everything that phones home or points off-platform (Umami analytics, the Money Drop
-newsletter iframe, canonical and OG/Twitter meta, every link to moneyhunters.co.uk,
-which their rules reject). Nothing else changes; tested headless: game boots, zero JS
-errors, no external requests or links.
+newsletter iframe, canonical and OG/Twitter meta, literal links to moneyhunters.co.uk,
+and the share buttons). The build prints a WARNING for anything it cannot remove.
 
 Steps:
 1. Sign up free at developer.crazygames.com (email verification) - Albertino's account.
