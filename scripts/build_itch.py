@@ -40,7 +40,7 @@ html, n3 = re.subn(
 # 4) shareScore beat-my-score link (had no utm)
 html, n4 = re.subn(
     r'"https://moneyhunters\.co\.uk/beat/\?c="\+S\.coins\+"&l="\+S\.lvl',
-    f'"https://moneyhunters.co.uk/beat/?c="+S.coins+"&l="+S.lvl+"&{UTM}', html)
+    f'"https://moneyhunters.co.uk/beat/?c="+S.coins+"&l="+S.lvl+"&{UTM}"', html)
 
 # 5) privacy links (any occurrence, followed by a quote)
 html, n5 = re.subn(
