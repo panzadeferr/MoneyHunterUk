@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scam Spotter: daily scam-or-not quiz | Money Hunters UK</title>
+<meta name="description" content="A daily scam-or-not quiz: five questions from the Coinsworth bank on real UK scam patterns. The same five for everyone each day. Not financial advice.">
+<link rel="canonical" href="https://moneyhunters.co.uk/scam-spotter/">
+<meta name="theme-color" content="#080b10">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Scam Spotter: daily scam-or-not quiz">
+<meta property="og:description" content="A daily scam-or-not quiz: five questions from the Coinsworth bank on real UK scam patterns. The same five for everyone each day. Not financial advice.">
+<meta property="og:url" content="https://moneyhunters.co.uk/scam-spotter/">
+<meta property="og:image" content="https://moneyhunters.co.uk/scam-spotter/og.png">
+<link rel="icon" type="image/png" href="/icon-192.png">
+<link href="/fonts/fonts.css" rel="stylesheet">
+<style>
+:root{--bg:#080b10;--bg2:#0d1219;--bg3:#131b26;--g:#1fe887;--gl:rgba(31,232,135,.12);--t:#f0f4f8;--tm:#a3b2c4;--tl:#6b7d92;--line:rgba(255,255,255,.08);--warn:#ffb454;--bad:#ff6b6b;--fh:'Inter',system-ui,sans-serif;--fb:'DM Sans',system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);font-family:var(--fb);color:var(--t);-webkit-font-smoothing:antialiased;line-height:1.7}
+a{color:var(--g)}
+.top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding:16px 20px;border-bottom:1px solid var(--line);background:var(--bg2)}
+.top .logo{font-family:var(--fh);font-weight:800;color:var(--t);text-decoration:none;margin-right:auto}
+.top a{font-size:14px;text-decoration:none}
+.wrap{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+h1{font-family:var(--fh);font-size:clamp(26px,5vw,34px);font-weight:800;line-height:1.2;margin-bottom:10px}
+.lede{font-size:17px;color:var(--tm);margin-bottom:8px}
+.note{font-size:13px;color:var(--tl);margin-bottom:28px}
+h2{font-family:var(--fh);font-size:20px;font-weight:700;color:var(--g);margin:30px 0 10px}
+p,li{font-size:16px;color:var(--tm);margin-bottom:10px}
+ul{padding-left:22px;margin-bottom:14px}
+strong{color:var(--t)}
+.card{border:1px solid var(--line);border-radius:14px;padding:22px;margin:20px 0;background:var(--bg2)}
+.qn{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--tl);font-weight:700;margin-bottom:8px}
+.qq{font-size:18px;font-weight:600;color:var(--t);margin-bottom:16px;line-height:1.5}
+.opt{display:block;width:100%;text-align:left;padding:12px 14px;margin-bottom:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg3);color:var(--t);font-size:15px;cursor:pointer;font-family:var(--fb)}
+.opt:hover:not(:disabled){border-color:var(--g)}
+.opt:disabled{cursor:default;opacity:.75}
+.opt.right{border-color:var(--g);background:var(--gl);opacity:1;font-weight:700}
+.opt.wrong{border-color:var(--bad);opacity:1}
+.fb{margin-top:6px}
+.fb p{font-size:15px;margin-bottom:12px}
+.fb .good{color:var(--g)}
+.fb .bad{color:var(--bad)}
+.next{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--g);color:#04130b;font-weight:700;border:0;font-size:15px;cursor:pointer;font-family:var(--fb)}
+.grid{font-size:30px;letter-spacing:6px;margin:12px 0;line-height:1.4}
+.score{font-family:var(--fh);font-size:26px;font-weight:800;color:var(--t)}
+.streak{font-size:15px;color:var(--warn);font-weight:700}
+.small{font-size:13px;color:var(--tl)}
+.sharetext{font-size:14px;color:var(--tm);background:var(--bg3);border:1px solid var(--line);border-radius:10px;padding:12px;word-break:break-word;user-select:all}
+.sh{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--g);color:#04130b;font-weight:700;border:0;font-size:15px;cursor:pointer;font-family:var(--fb);margin-top:8px}
+.disc{font-size:13px;color:var(--tl);margin-top:30px;border-top:1px solid var(--line);padding-top:14px}
+.rel a{display:block;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.rel span{display:block;font-size:14px;color:var(--tl)}
+</style>
+<script>try{var q=new URLSearchParams(location.search).get('mh_me');if(q==='1')localStorage.setItem('umami.disabled','1');else if(q==='0')localStorage.removeItem('umami.disabled')}catch(e){}</script><script defer src="https://cloud.umami.is/script.js" data-website-id="f9d2c068-643f-4cfc-847e-c22fec24bafe"></script>
+</head>
+<body>
+<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">All guides</a><a href="/app.html">App</a><a href="/play/">Game</a></div>
+<main class="wrap">
+<h1>Scam Spotter: daily scam-or-not quiz</h1>
+<p class="lede">Five questions a day, drawn from the same bank the Coinsworth game uses. Same five for everyone, new set every day at midnight UTC.</p>
+<p class="note">General information, not financial advice. For adults.</p>
+<div id="app" class="card"></div>
+<h2>How it works</h2>
+<ul>
+<li>Every day gets its own set of five scam-or-not questions, chosen from the date so everyone plays the same five.</li>
+<li>Each answer shows a one-line explanation and links to the matching Money Hunters guide.</li>
+<li>No sign-up and no answers are sent anywhere: your progress and streak live in this browser only.</li>
+<li>The questions come from the Coinsworth game's scam and fraud bank, checked against official sources.</li>
+</ul>
+<h2>More from Money Hunters</h2>
+<div class="rel">
+<a href="/play/">Play Coinsworth: The Little Penny<span>Our free retro RPG that teaches UK money skills, scam rounds included.</span></a>
+<a href="/guides/">All guides<span>Plain-English guides on banking, scams, credit, renting and more.</span></a>
+</div>
+<p class="disc">General information, not financial advice. For adults. Nothing here asks for your details: the quiz keeps your progress in this browser and sends nothing about your answers.</p>
+</main>
+<script>
+(function(){
+"use strict";
+var POOL=[{"id":"inv-017","q":"An investment promising “guaranteed 20% a month” is…","o":["A great deal","Almost certainly a scam","Normal for crypto"],"a":1,"e":"Guaranteed high returns are the classic scam promise.","g":"investment-and-crypto-scams"},{"id":"pen-017","q":"Pension scams often start with…","o":["Cold calls, texts or social posts offering “free pension reviews”","A letter from your employer","Your banking app"],"a":0,"e":"Pension cold calling is illegal in the UK. Hang up.","g":"investment-and-crypto-scams"},{"id":"scam-001","q":"A text claiming to be your bank asks you to reply with a code you just received. You should…","o":["Reply with the code","Never share it: the code is only for you","Share only the first 3 digits"],"a":1,"e":"One-time codes are for you only.","g":"phishing-texts-and-emails"},{"id":"scam-002","q":"A stranger offers you £200 to let money pass through your bank account. This is…","o":["Easy side income","Money muling, which is illegal","Fine if you keep receipts"],"a":1,"e":"Money mules can be prosecuted and lose their bank accounts.","g":"job-scams-and-money-mules"},{"id":"scam-003","q":"Where can you forward a scam text for free in the UK?","o":["7726","999","Your contacts"],"a":0,"e":"7726 spells SPAM on a keypad.","g":"reporting-scams-and-staying-secure"},{"id":"scam-004","q":"A Marketplace seller insists on a bank transfer and refuses PayPal Goods & Services. The main risk?","o":["None","You lose buyer protection","Bank transfers are always refunded"],"a":1,"e":"Protected payment methods let you get money back if the item never arrives.","g":"shopping-and-marketplace-scams"},{"id":"scam-005","q":"Authorised Push Payment (APP) fraud is when…","o":["Someone steals your card","You're tricked into sending the money yourself","A bank charges you by mistake"],"a":1,"e":"You make the payment, tricked by someone posing as your bank, a seller or a friend.","g":"bank-impersonation-and-app-fraud"},{"id":"scam-006","q":"Which web address is most likely fake?","o":["www.gov.uk/check-state-pension","gov-uk-refund.com/hmrc","www.tax.service.gov.uk"],"a":1,"e":"Real UK government sites end in .gov.uk.","g":"phishing-texts-and-emails"},{"id":"scam-007","q":"After losing money to a scam, someone offers to recover it for an upfront fee. This is…","o":["A legit service","Usually a second scam","Run by the police"],"a":1,"e":"Recovery scams target people who've already been scammed.","g":"investment-and-crypto-scams"},{"id":"scam-008","q":"A caller says they're from your bank and you're unsure. Safest move?","o":["Call back the number they gave you","Hang up and call 159 or the number on your card","Ask them to read out your balance"],"a":1,"e":"Scammers can fake caller ID.","g":"bank-impersonation-and-app-fraud"},{"id":"scam-009","q":"A website shows a padlock next to its address. That means…","o":["The site is definitely genuine","Only that the connection is encrypted","The government has checked it"],"a":1,"e":"Scam sites can have padlocks too.","g":"phishing-texts-and-emails"},{"id":"scam-010","q":"Your bank will never ask you to…","o":["Log into your app","Move money to a “safe account”","Choose a password"],"a":1,"e":"“Safe account” requests are always scams.","g":"bank-impersonation-and-app-fraud"},{"id":"scam-011","q":"Since October 2024, mandatory reimbursement for APP fraud victims covers most cases up to…","o":["£500","£85,000","Unlimited"],"a":1,"e":"Banks must reimburse most APP fraud victims up to £85,000, with some exceptions.","g":"bank-impersonation-and-app-fraud"},{"id":"scam-012","q":"A “Hi Mum” scam message usually…","o":["Comes from a new number asking for urgent money","Comes from your bank","Is a delivery update"],"a":0,"e":"Call the real person on their old number first.","g":"phishing-texts-and-emails"},{"id":"scam-013","q":"A text says your parcel has a £1.45 fee to pay via a link. Best move?","o":["Pay it quickly","Treat it as a likely scam and check via the courier's official site","Reply with your card details"],"a":1,"e":"Small fees are the hook to steal card details.","g":"phishing-texts-and-emails"},{"id":"scam-014","q":"Which is the strongest password habit?","o":["The same password everywhere","Unique passwords or passphrases, a password manager and 2FA","Writing it on your card"],"a":1,"e":"Reused passwords let one breach unlock everything.","g":"reporting-scams-and-staying-secure"},{"id":"scam-015","q":"Two-factor authentication (2FA) means…","o":["Two passwords","A second check, like a code or app approval, on top of your password","Two bank accounts"],"a":1,"e":"Even if a password leaks, 2FA blocks most break-ins.","g":"reporting-scams-and-staying-secure"},{"id":"scam-016","q":"A QR code sticker on a parking meter could be…","o":["Always safe","A “quishing” scam leading to a fake payment page","A council discount"],"a":1,"e":"Use the official app or the meter itself where possible.","g":"phishing-texts-and-emails"},{"id":"scam-017","q":"What can happen to someone caught acting as a money mule?","o":["Nothing","Prosecution, bank account closure and years of trouble getting credit","A small fine only"],"a":1,"e":"Consequences can last for years.","g":"job-scams-and-money-mules"},{"id":"scam-018","q":"A ticket seller on social media only accepts bank transfer. Safer option?","o":["Pay fast before it sells","Use official resale sites, or pay by credit card or PayPal Goods & Services","Pay in crypto"],"a":1,"e":"Ticket scams thrive on unprotected payments.","g":"shopping-and-marketplace-scams"},{"id":"scam-019","q":"In the UK, you can report a suspicious email by forwarding it to…","o":["report@phishing.gov.uk","999","Your contacts"],"a":0,"e":"The National Cyber Security Centre runs this reporting service.","g":"reporting-scams-and-staying-secure"},{"id":"scam-020","q":"Which is a classic romance-scam warning sign?","o":["They're happy to video call early on","They never meet in person, have repeated emergencies and ask for money","They introduce you to their friends"],"a":1,"e":"Never send money to someone you've only met online.","g":"investment-and-crypto-scams"},{"id":"scam-021","q":"An investment app shows big gains, but you must pay a “tax” or “fee” before you can withdraw. This is…","o":["Normal","A classic scam sign","An FCA requirement"],"a":1,"e":"Fake platforms invent fees to squeeze out more money.","g":"investment-and-crypto-scams"},{"id":"scam-022","q":"Why do scammers ask to be paid in gift cards or crypto?","o":["They're hard to trace and almost impossible to get back","They're cheaper","Banks require it"],"a":0,"e":"No real organisation asks you to pay a bill in gift cards.","g":"phishing-texts-and-emails"},{"id":"scam-023","q":"“Spoofing” is when…","o":["A scammer fakes a phone number or sender name to look genuine","You get a discount","Someone hacks your Wi-Fi"],"a":0,"e":"A familiar number or name on screen doesn't prove who's really calling.","g":"bank-impersonation-and-app-fraud"},{"id":"scam-024","q":"A caller asks you to install an app so they can “fix” your bank account remotely. You…","o":["Install it","Hang up: remote-access apps let scammers control your device","Read them the code the app shows"],"a":1,"e":"Banks never ask you to install remote-access software.","g":"bank-impersonation-and-app-fraud"},{"id":"scam-025","q":"A friend messages: “I sent my 6-digit code to you by mistake, can you send it back?” You…","o":["Send it","Don't: it's the code to take over YOUR account","Post it in the group"],"a":1,"e":"Their account is probably already hacked. The code is for yours.","g":"reporting-scams-and-staying-secure"},{"id":"scam-026","q":"A “clone firm” is…","o":["A scam pretending to be a real, authorised firm","A branch of a genuine firm","A government agency"],"a":0,"e":"Clone firms copy real names and details to look legitimate.","g":"investment-and-crypto-scams"},{"id":"scam-027","q":"How do you avoid being fooled by a clone firm?","o":["Contact the firm using details from the FCA Register, not the ones they gave you","Trust the FCA logo on their website","Ask them if they're genuine"],"a":0,"e":"Clone firms copy logos and registration numbers but change the phone, email or website.","g":"investment-and-crypto-scams"},{"id":"scam-028","q":"An email from a regular supplier says their bank details have changed. Safest move?","o":["Pay the new account","Call the supplier on a number you already have to confirm","Reply to the email to check"],"a":1,"e":"Invoice fraud relies on you trusting a hacked or fake email.","g":"bank-impersonation-and-app-fraud"},{"id":"scam-029","q":"Offers to “release” your pension before the minimum age usually lead to…","o":["Big tax charges and often losing the money","Free cash","A bigger pension"],"a":0,"e":"Early pension release schemes are a classic scam.","g":"investment-and-crypto-scams"},{"id":"scam-030","q":"An ad shows a famous TV presenter “revealing” a crypto secret. Most likely it's…","o":["A fake ad using their image without permission","A genuine endorsement","A government campaign"],"a":0,"e":"Fake celebrity endorsements are among the most common investment scams.","g":"investment-and-crypto-scams"},{"id":"scam-031","q":"A “free trial” asks for your card details, and the small print says £49.99 a month after 3 days. This is…","o":["A subscription trap: set a cancel reminder or skip it","A free gift","Always illegal"],"a":0,"e":"Read the terms and note the cancel date before giving card details.","g":"subscription-clear-out"},{"id":"scam-032","q":"You think you've just sent money to a scammer. First thing to do?","o":["Call your bank straight away (or 159)","Wait a week to see","Tell nobody"],"a":0,"e":"The faster you act, the better the chance of stopping or recovering the payment.","g":"reporting-scams-and-staying-secure"},{"id":"scam-033","q":"A car buyer insists on using their own “escrow” website to handle payment. The risk?","o":["Fake escrow sites steal the money or the car","Escrow is always safe","It's required by law"],"a":0,"e":"Only use well-known services you find yourself, never one the other party links you to.","g":"shopping-and-marketplace-scams"},{"id":"side-012","q":"A “mystery shopper” job sends you a cheque to cash, asking you to wire part of it back. This is…","o":["A normal assignment","A fake-cheque scam","An HMRC rule"],"a":1,"e":"The cheque bounces later and you lose the money you sent.","g":"job-scams-and-money-mules"},{"id":"side-019","q":"An ad says “Work from home, earn £300 a day, no skills needed”. It's most likely…","o":["A scam or a pyramid scheme","A real job","A government scheme"],"a":0,"e":"If it sounds too good to be true, it usually is.","g":"job-scams-and-money-mules"}];
+function hash(s){var h=2166136261>>>0,i;for(i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h>>>0}
+function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;var t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function pickFor(day){var n=POOL.length,ix=[],i,r,t,j;for(i=0;i<n;i++)ix.push(i);r=rng(hash(day));for(i=n-1;i>0;i--){j=Math.floor(r()*(i+1));t=ix[i];ix[i]=ix[j];ix[j]=t}return ix.slice(0,5).map(function(k){return POOL[k]})}
+window.SS_PICK=pickFor;
+window.SS_POOL=POOL;
+var LINK="https://moneyhunters.co.uk/scam-spotter/?utm_source=share&utm_medium=scam-spotter";
+function shareText(correct,day){var grid="",score=0,i;for(i=0;i<correct.length;i++){grid+=correct[i]?"\uD83D\uDFE9":"\uD83D\uDFE5";if(correct[i])score++}return "Scam Spotter "+day+": "+score+"/5 "+grid+"\nCan you spot a scam? "+LINK}
+window.SS_SHARE=shareText;
+function today(){return new Date().toISOString().slice(0,10)}
+function lsGet(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function mhTrack(n,d){try{if(window.umami&&umami.track)umami.track(n,d)}catch(e){}}
+function esc(t){var d=document.createElement("div");d.textContent=t;return d.innerHTML}
+var day=today();
+var S=lsGet("scamSpotter")||{};
+if(S.day!==day){S={day:day,answers:[],done:false,streak:S.streak||0,best:S.best||0,lastDone:S.lastDone||null}}
+var qs=pickFor(day);
+var app=document.getElementById("app");
+function save(){lsSet("scamSpotter",S)}
+function renderResult(){
+ var score=0,i,grid="";
+ for(i=0;i<S.answers.length;i++){grid+=S.answers[i]?"\uD83D\uDFE9":"\uD83D\uDFE5";if(S.answers[i])score++}
+ var h='<p class="score">'+score+'/5 today</p><div class="grid">'+grid+'</div>';
+ if(S.done){
+  h+='<p class="streak">Streak: '+S.streak+(S.streak===1?" day":" days")+' &middot; Best: '+(S.best||S.streak)+'</p>';
+  h+='<p class="small">New questions land at midnight UTC. Come back tomorrow.</p>';
+  h+='<p class="sharetext" id="stext">'+esc(shareText(S.answers,day))+'</p>';
+  h+='<button class="sh" id="sh">Share my result</button><p class="small" id="shnote"></p>';
+ }else{
+  h+='<p class="small">'+(S.answers.length?S.answers.length+" of 5 answered: carry on where you left off.":"Five questions, one minute, no sign-up.")+'</p>';
+  h+='<button class="next" id="go">'+(S.answers.length?"Continue":"Start the daily five")+'</button>';
+ }
+ app.innerHTML=h;
+ if(S.done){bindShare()}else{app.querySelector("#go").addEventListener("click",renderQ)}
+}
+function renderQ(){
+ var i=S.answers.length;
+ if(i>=5){renderResult();return}
+ var q=qs[i];
+ var h='<p class="qn">Question '+(i+1)+' of 5</p><p class="qq">'+esc(q.q)+'</p><div id="opts">';
+ var k;
+ for(k=0;k<q.o.length;k++){h+='<button class="opt" data-k="'+k+'">'+esc(q.o[k])+'</button>'}
+ h+='</div><div class="fb" id="fb"></div>';
+ app.innerHTML=h;
+ var btns=app.querySelectorAll(".opt"),n;
+ for(n=0;n<btns.length;n++){(function(b){b.addEventListener("click",function(){answer(parseInt(b.getAttribute("data-k"),10),b)})})(btns[n])}
+}
+function answer(k,btn){
+ var q=qs[S.answers.length],ok=k===q.a,btns=app.querySelectorAll(".opt"),n;
+ if(S.answers.length===0){mhTrack("scam-spotter-start")}
+ for(n=0;n<btns.length;n++){btns[n].disabled=true;if(parseInt(btns[n].getAttribute("data-k"),10)===q.a)btns[n].classList.add("right")}
+ if(!ok){btn.classList.add("wrong")}
+ S.answers.push(ok);save();
+ app.querySelector("#fb").innerHTML='<p class="'+(ok?"good":"bad")+'">'+(ok?"Correct.":"Not quite.")+' '+esc(q.e)+' <a href="/guides/'+q.g+'/" target="_blank" rel="noopener">Read the guide</a></p><button class="next" id="nx">'+(S.answers.length<5?"Next question":"See my result")+'</button>';
+ app.querySelector("#nx").addEventListener("click",function(){if(S.answers.length>=5){complete()}else{renderQ()}});
+}
+function complete(){
+ S.done=true;S.lastDone=day;
+ var yest=new Date(Date.now()-86400000).toISOString().slice(0,10);
+ S.streak=(S.lastDone===yest)?(S.streak||0)+1:1;
+ if(S.streak>(S.best||0))S.best=S.streak;
+ save();
+ mhTrack("scam-spotter-complete",{score:S.answers.filter(Boolean).length});
+ renderResult();
+}
+function bindShare(){
+ var b=document.getElementById("sh");
+ if(!b)return;
+ b.addEventListener("click",function(){
+  mhTrack("share-click",{kind:"scam-spotter"});
+  var text=shareText(S.answers,day),note=document.getElementById("shnote");
+  if(navigator.share){navigator.share({title:"Scam Spotter",text:text}).catch(function(){})}
+  else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){note.textContent="Copied to clipboard."},function(){note.textContent="Copy failed. Select the text above and copy it manually."})}
+  else{note.textContent="Sharing is not available in this browser. Select the text above and copy it manually."}
+ });
+}
+renderResult();
+})();
+</script>
+</body>
+</html>
