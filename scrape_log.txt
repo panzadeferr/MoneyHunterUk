@@ -1,12 +1,12 @@
-Scrape run: 2026-11-30 08:27:35.751287
+Scrape run: 2026-12-01 01:31:37.322222
 Manual offers: 92
 Supermarket deals: 4
 Reddit deals: 0
-Google News deals: 20
+Google News deals: 8
 HotUKDeals deals: 0
 Megalist deals: 0
 Scrimpr deals: 0
 Cleaned scraped: 0
 Unique scraped: 0
 Total written: 96
-Data quality: 0/20 deals passed validation
+Data quality: 0/8 deals passed validation
