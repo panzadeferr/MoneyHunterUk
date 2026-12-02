@@ -54,7 +54,7 @@ UMAMI_HTML = (
 CLICK_JS = (
     '<script>document.querySelectorAll(\'a[data-offer]\').forEach(function(a){'
     'a.addEventListener(\'click\',function(){if(window.mhTrack)mhTrack(\'offer-click\','
-    '{offer:a.getAttribute(\'data-offer\')})})});</script>'
+    '{offer:a.getAttribute(\'data-offer\'),referral:/sponsored/.test(a.rel||\'\')})})});</script>'
 )
 
 # Slugs we never build a page for (see the module docstring for why).
@@ -194,8 +194,14 @@ def check_line(st):
 
 def link_html(deal, markers, store_label, slug):
     """Referral link with the Ad label, or the provider's own page. Codes are
-    never shown: the code field stays in the app only."""
+    never shown, except those in mop.PUBLIC_CODES."""
     link = html.escape(str(deal.get("link", "")), quote=True)
+    code = mop.public_code(deal)
+    if code:
+        return ('<span class="tag">Ad</span> referral code <strong>{}</strong>, enter it at sign-up'
+                " · we may earn a commission · "
+                '<a href="{}" data-offer="{}" data-ref="1" rel="sponsored nofollow noopener" target="_blank">{}\'s site</a>'.format(
+                    code, link, html.escape(slug, quote=True), html.escape(store_label)))
     if mop.is_referral(deal, markers):
         out = ('<span class="tag">Ad</span> '
                '<a href="{}" data-offer="{}" rel="sponsored nofollow noopener" target="_blank">referral link</a>'
@@ -293,7 +299,7 @@ def build_page(store_label, t, rows, today, slug, markers):
 {umami}
 <style>{style}</style>
 </head>
-<body>
+<body data-key="{key}">
 <header><div class="wrap"><a class="brand" href="/">Money Hunters UK</a>
 <nav><a href="/app.html?view=offers">All offers</a> <a href="/bank-switch.html">Bank switches</a> <a href="/guides/">Guides</a> <a href="/play/">Play</a> <a href="/newsletter.html">Newsletter</a></nav></div></header>
 <div class="wrap">
@@ -314,6 +320,7 @@ def build_page(store_label, t, rows, today, slug, markers):
 {clickjs}
 </body>
 </html>""".format(
+        key="{}:{}".format(re.sub(r"[^a-z0-9]", "", str(rows[0][0].get("store", "")).lower()), t),
         title=html.escape(title), desc=html.escape(desc), site=SITE, slug=slug,
         noindex='<meta name="robots" content="noindex">\n' if not verified else "",
         jsonld=jsonld.replace("</", "<\\/"), umami=UMAMI_HTML, style=STYLE,

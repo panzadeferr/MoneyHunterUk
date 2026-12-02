@@ -41,6 +41,34 @@ def _provider_sites():
         return {}
 
 
+# Referral codes the owner approved for public pages (2 Dec 2026). Their links are the
+# provider's plain homepage, so the code is what makes the referral. All other codes stay private.
+PUBLIC_CODES = {"jamdoughnut": "8TGF"}
+
+
+
+def public_code(deal):
+    code = PUBLIC_CODES.get(re.sub(r"[^a-z0-9]", "", str(deal.get("store", "")).lower()))
+    return code if code and deal.get("code") == code else ""
+
+
+def _landing_pages():
+    """(store key, type) -> slug, for indexable offer landing pages only."""
+    try:
+        reg = json.loads((ROOT / "offers" / "index.json").read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    out = {}
+    for slug in reg.get("pages", []):
+        f = ROOT / "offers" / slug / "index.html"
+        if not f.exists():
+            continue
+        m = re.search(r'data-key="([a-z0-9]+):([a-z_]+)"', f.read_text(encoding="utf-8"))
+        if m:
+            out[(m.group(1), m.group(2))] = slug
+    return out
+
+
 def is_referral(deal, markers):
     blob = "{} {}".format(deal.get("link", ""), deal.get("code", ""))
     return any(mk in blob for mk in markers)
@@ -169,6 +197,7 @@ def build_html():
     jsonld_items = []
     used_anchors = set()
     sites = _provider_sites()
+    landing = _landing_pages()
     seen_types = set()
     for t, label in GROUP_ORDER + FALLBACK_GROUPS + [("ended", "Ended offers (kept so old links still work)")]:
         if t in seen_types or t not in groups:
@@ -220,6 +249,13 @@ def build_html():
             })
             if t == "ended":
                 link_html = "Ended, no link."
+            elif public_code(d):
+                link_html = (
+                    '<span class="ad">Ad</span> referral code <strong>{}</strong>, enter it at sign-up'
+                    " · we may earn a commission · "
+                    '<a href="{}" data-ref="1" rel="sponsored nofollow noopener" target="_blank">{}\'s site</a>'.format(
+                        public_code(d), link, store)
+                )
             elif is_referral(d, markers):
                 link_html = (
                     '<span class="ad">Ad</span> '
@@ -235,6 +271,9 @@ def build_html():
             ver = "ended" if t == "ended" else html.escape(pol.verification_label(st))
             if t != "ended" and st.get("source_url") and pol.verified_by_fetch(st):
                 ver = '<a href="{}" rel="nofollow noopener" target="_blank">{}</a>'.format(html.escape(st["source_url"], quote=True), ver)
+            page = landing.get((store_key(d), "invest" if t == "pension" else t))
+            if page and t != "ended":
+                link_html += ' · <a href="/offers/{}/">More about this offer</a>'.format(page)
             rows.append(
                 '<div class="offer" id="{}">'
                 "<h3>{} {}</h3>"
@@ -311,7 +350,7 @@ document.addEventListener('click', function(e) {{
   var href = a.getAttribute('href') || '';
   if (href.indexOf('moneyhunters.co.uk') !== -1) return;
   mhTrack('outbound_click', {{ url: href.slice(0, 200), page: location.pathname }});
-  var card = a.closest('li,article,tr,.offer,.card'); var h = card && card.querySelector('h3,h2,strong'); mhTrack('offer-click', {{ offer: (h ? h.textContent : href).trim().slice(0, 60), page: location.pathname }});
+  var card = a.closest('li,article,tr,.offer,.card'); var h = card && card.querySelector('h3,h2,strong'); mhTrack('offer-click', {{ offer: (h ? h.textContent : href).trim().slice(0, 60), page: location.pathname, referral: /sponsored/.test(a.rel || '') }});
 }});
 </script>
 </head>
@@ -323,7 +362,7 @@ document.addEventListener('click', function(e) {{
 <p>Amounts are as shown on each retailer's own page when last scraped. Conditions apply and each retailer's page is the source of truth. Links marked <span class="ad">Ad</span> are our referral links: if you sign up through one, we may earn a commission. It never changes what we list or the order. Other links go to the provider's own page.</p>
 {sections}
 {jsonld}
-<div class="cta"><p><a href="/app.html">Open the full interactive board →</a> · <a href="/guides/">Read the guides →</a> · <a href="/privacy.html">Privacy</a></p></div>
+<div class="cta"><p><a href="/app.html">Open the full interactive board →</a> · <a href="/guides/">Read the guides →</a> · <a href="/play/">Play Coinsworth →</a> · <a href="/newsletter.html">Newsletter →</a> · <a href="/privacy.html">Privacy</a></p></div>
 </div>
 </body>
 </html>

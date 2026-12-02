@@ -384,16 +384,16 @@
       "store": "Tide",
       "item": "Business Account — £100 after £500 card spend",
       "deal_price": "£100",
-      "link": "https://www.tide.co/",
+      "link": "https://api.tide.co/su/kw1VE",
       "original_price": "£0",
       "saving_percent": 100,
       "type": "business",
-      "code": "3834VA",
+      "code": "",
       "steps": [
-        "Sign up for Tide with code 3834VA",
+        "Sign up with the referral link",
         "Complete verification",
         "Spend £500 on the Tide debit card within 90 days",
-        "£100 bonus; referrer pay is tiered £100-£200"
+        "£100 bonus, conditions apply"
       ],
       "timeFrame": "Within 90 days",
       "category": "business",

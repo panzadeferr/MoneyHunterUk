@@ -1,10 +1,9 @@
 {
- "checked": "2026-11-28",
+ "checked": "2026-12-02",
  "pages": [
   "aj-bell-invest",
   "barclays-premier-bank-switch",
   "chase-uk-bank-switch",
-  "chip-invest",
   "co-operative-bank-bank-switch",
   "everup-cashback",
   "fidelity-invest",
@@ -17,6 +16,7 @@
   "raisin-uk-invest",
   "santander-bank-switch",
   "scottish-power-utilities",
+  "tide-business",
   "wealthify-invest"
  ],
  "noindex": [
@@ -30,7 +30,6 @@
   "quidco-cashback",
   "revolut-referral",
   "robinhood-invest",
-  "tide-business",
   "topcashback-cashback",
   "trainpal-travel",
   "webull-invest",
