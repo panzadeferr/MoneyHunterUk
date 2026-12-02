@@ -219,6 +219,31 @@ def send_digest(text, env=None, sender=None):
         return False
 
 
+def write_report(observations, state, current_amounts, today):
+    """Report only: what the last provider-page read saw. Changes nothing on the site.
+    Written to data/provider_check_report.json so a person can see it (the digest needs Telegram)."""
+    rows, counts = [], {"matched": 0, "differs": 0, "gone": 0, "error": 0}
+    for o in observations:
+        key = o["key"]; rec = state.get(key) or {}
+        cur = current_amounts.get(key)
+        if o["status"] == "gone":
+            verdict = "gone"
+        elif o["status"] != "ok":
+            verdict = "error"
+        elif o.get("matched"):
+            verdict = "matched"
+        else:
+            verdict = "differs"
+        counts[verdict] += 1
+        rows.append({"provider": rec.get("provider", key), "our_amount": cur, "page_amounts": o.get("amounts", []),
+                     "verdict": verdict, "url": o.get("url", "")})
+    no_page = sorted(r.get("provider", k) for k, r in state.items()
+                     if not r.get("hidden") and r.get("status") != "ended" and not (r.get("source_is_provider_page") and r.get("source_url")))
+    doc = {"_doc": "Report only. Written by scripts/offer_autoupdate.py on each scraper run. Never edits offers.",
+           "date": today, "counts": counts, "no_provider_page": no_page, "checked": rows}
+    (ROOT / "data" / "provider_check_report.json").write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
 def run_from_scraper(today=None):
     """Called after the scraper has written all_deals.json. Report-only unless auto_apply is true."""
     cfg = load_cfg()
@@ -238,6 +263,7 @@ def run_from_scraper(today=None):
         if cur:
             obs.append(fetch_observation(k, rec, cur))
     changes = plan(obs, state, {k: ((state[k].get("amount_override") or {}).get("value") or v) for k, v in amounts.items() if k in state}, cfg, today)
+    write_report(obs, state, {k: ((state[k].get("amount_override") or {}).get("value") or v) for k, v in amounts.items() if k in state}, today)
     log_path = ROOT / cfg["log_path"]
     log = json.loads(log_path.read_text(encoding="utf-8")) if log_path.exists() else []
     applied, queued, notes = apply(changes, state, cfg, "scraper", today, log)
