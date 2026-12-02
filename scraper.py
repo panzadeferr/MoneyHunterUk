@@ -851,7 +851,38 @@ def scrape_megalist():
             rss_url, headers=headers, timeout=20)
         print(f"Megalist status: {r.status_code}")
         if r.status_code != 200:
-            return []
+            # The pinned post can be replaced by a newer megalist post.
+            # Find the current one through the subreddit search feed.
+            import xml.etree.ElementTree as _ET
+            try:
+                time.sleep(3)
+                sr = requests.get(
+                    "https://www.reddit.com/r/beermoneyuk/search.rss"
+                    "?q=big+list+of+offers&restrict_sr=1&sort=new",
+                    headers=headers, timeout=20)
+                print(f"Megalist search status: {sr.status_code}")
+                if sr.status_code != 200:
+                    return []
+                ns0 = {'a': 'http://www.w3.org/2005/Atom'}
+                link = None
+                for e in _ET.fromstring(sr.content).findall('a:entry', ns0):
+                    title = (e.findtext('a:title', '', ns0) or '').lower()
+                    if 'big list' in title and 'offers' in title:
+                        le = e.find('a:link', ns0)
+                        link = le.get('href') if le is not None else None
+                        break
+                if not link:
+                    print("Megalist: current post not found")
+                    return []
+                time.sleep(3)
+                r = requests.get(link.rstrip('/') + '/.rss',
+                                 headers=headers, timeout=20)
+                print(f"Megalist (discovered post) status: {r.status_code}")
+                if r.status_code != 200:
+                    return []
+            except Exception as e:
+                print(f"Megalist discovery failed: {e}")
+                return []
         
         # Parse the Atom feed entry (reddit blocks .json now)
         import xml.etree.ElementTree as ET

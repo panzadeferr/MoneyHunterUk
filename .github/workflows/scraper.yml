@@ -2,8 +2,11 @@ name: Scraper
 
 on:
   schedule:
-    # Run every 6 hours (at 00:00, 06:00, 12:00, 18:00 UTC)
-    - cron: '0 */6 * * *'
+    # Every 3 hours at odd minutes. GitHub delays or drops runs that start
+    # exactly on the hour, so avoid minute 0.
+    - cron: '17 */3 * * *'
+    # Backup run in case one of the above is dropped
+    - cron: '47 5,11,17,23 * * *'
   workflow_dispatch:  # Allow manual trigger
   push:
     branches:
@@ -12,12 +15,18 @@ on:
       - 'scraper.py'
       - '.github/workflows/scraper.yml'
 
+concurrency:
+  group: scraper
+  cancel-in-progress: false
+
 jobs:
   scrape:
+    timeout-minutes: 15
     runs-on: ubuntu-latest
     permissions:
       contents: write
       actions: write
+      issues: write
     
     steps:
       - name: Checkout repository
@@ -70,6 +79,7 @@ jobs:
           git config user.email "hello@moneyhunters.co.uk"
           git add all_deals.json scrape_log.txt feed.xml offers.html data/offer_state.json config/autoupdate_log.json config/autoupdate_queue.json config/autoupdate_digest.json
           git commit -m "Auto: scrape $(date +%Y-%m-%d-%H%M)"
+          git pull --rebase origin main
           git push
 
       - name: Trigger site deploy
@@ -77,3 +87,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run deploy.yml --ref main
+
+      - name: Open an issue if the scraper failed (so you get an email)
+        if: failure() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Scraper failed - offers data may be stale"
+          open=$(gh issue list --state open --search "in:title $title" --json number --jq 'length')
+          if [ "$open" = "0" ]; then
+            gh issue create --title "$title" --body "The scheduled scraper run failed: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Offers on the site are not being refreshed until this is fixed."
+          fi
