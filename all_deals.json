@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-01 01:31:37",
-  "total_deals": 96,
-  "manual_count": 92,
+  "last_updated": "2026-12-02 22:41:07",
+  "total_deals": 90,
+  "manual_count": 86,
   "supermarket_count": 4,
   "reddit_count": 0,
-  "news_count": 8,
+  "news_count": 19,
   "hotukdeals_count": 0,
   "megalist_count": 0,
   "scrimpr_count": 0,
@@ -42,8 +42,8 @@
       "stacked_price": 2.39,
       "best_payment_method": "Airtime Rewards (4%) + Asda Rewards",
       "stacking_rate": 4.5,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Sainsbury's",
@@ -58,8 +58,8 @@
       "stacked_price": 3.35,
       "best_payment_method": "JamDoughnut (4.1%) + Nectar",
       "stacking_rate": 4.4,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Tesco",
@@ -74,8 +74,8 @@
       "stacked_price": 6.63,
       "best_payment_method": "EverUp (4.9%) + Clubcard",
       "stacking_rate": 5.3,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Iceland",
@@ -90,8 +90,8 @@
       "stacked_price": 9.5,
       "best_payment_method": "TopCashback (3.5%) + Bonus Card",
       "stacking_rate": 5.0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Barclays Premier",
@@ -114,35 +114,13 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37",
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07",
       "last_verified": "2026-10-06"
     },
     {
-      "store": "Worldfirst",
-      "item": "Business - Up to £355 Reward",
-      "deal_price": "£355",
-      "link": "https://s.worldfirst.com/2TuviC?default_source=WF-Ts00000OCun2&referral_id=WF-Ts00000OCun2&utm_campaign=COE_MGM_UK_2602&utm_date=app&lang=en_GB",
-      "original_price": "£0",
-      "saving_percent": 100,
-      "type": "business",
-      "code": "",
-      "steps": [
-        "Open WorldFirst",
-        "Make qualifying transactions",
-        "Get up to £355"
-      ],
-      "timeFrame": "Varies",
-      "category": "business",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
       "store": "Barclays",
-      "item": "Switch Account — up to £300 over 5 months",
+      "item": "Switch Account — £150 + £30 a month",
       "deal_price": "£300",
       "link": "https://www.barclays.co.uk/current-accounts/switch-offer/",
       "original_price": "£0",
@@ -151,19 +129,19 @@
       "category": "bank",
       "code": "",
       "steps": [
-        "Open Barclays Blue Rewards account",
-        "Start CASS switch",
-        "Meet eligibility requirements",
-        "Wait for payout ~30 days"
+        "Open a Barclays Bank Account (new personal sole customers, 18+)",
+        "Start a full CASS switch with 3 active Direct Debits",
+        "Pay in £2,000 within 30 days and make 10 debit card payments a month",
+        "£150 switch reward, then £30 a month for up to 5 months while you keep qualifying"
       ],
       "badge": "🏦 BANK SWITCH",
       "effort": "12 min · CASS switch",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37",
-      "last_verified": "2026-10-06"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07",
+      "last_verified": "2026-12-01"
     },
     {
       "store": "Santander",
@@ -176,18 +154,19 @@
       "category": "bank",
       "code": "",
       "steps": [
-        "Full CASS switch to an Everyday Current Account",
+        "Switch on or after 27 Oct 2026: full CASS switch to an Everyday Current Account",
         "Pay in £1,500 and keep 2 household Direct Debits within 60 days",
         "Pay £200 into a Santander Regular Saver",
         "Paid about 90 days after the switch request"
       ],
       "timeFrame": "~90 days",
-      "expires": "",
+      "expires": "2026-12-09",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07",
+      "last_verified": "2026-12-01"
     },
     {
       "store": "HSBC",
@@ -206,13 +185,13 @@
         "Wait for payment after HSBC checks the conditions"
       ],
       "timeFrame": "~30 days",
+      "expires": "2026-12-10",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37",
-      "last_verified": "2026-10-06",
-      "expires": "2026-12-02"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07",
+      "last_verified": "2026-12-01"
     },
     {
       "store": "First Direct",
@@ -224,43 +203,43 @@
       "type": "bank_switch",
       "code": "",
       "steps": [
-        "Switch using CASS",
-        "Pay in £1,000",
-        "Get £175"
+        "Switch using CASS with 2 Direct Debits or standing orders",
+        "Within 45 days: pay in £1,000, make 5 card payments and log on",
+        "Get £175 plus the £35 boost (accounts opened by 2 Dec 2026)"
       ],
-      "timeFrame": "30 days",
+      "timeFrame": "45 days",
+      "expires": "2026-12-02",
       "category": "bank_switch",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37",
-      "last_verified": "2026-10-06",
-      "expires": "2026-12-02"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07",
+      "last_verified": "2026-12-01"
     },
     {
       "store": "Lloyds Bank",
-      "item": "Club Lloyds switch",
+      "item": "Club Lloyds switch — £200",
       "deal_price": "£200",
-      "link": "https://apply.lloydsbank.co.uk/sales-content/cwa/l/onboardpca/index-app.html?from=ob&webDirect=true&redesign=true&token=JpGVwskEUPxoFpO3Mg4RTAUZg6q6Emjz578QtNaABT8=&redesign=true#/refer-friend",
+      "link": "https://www.lloydsbank.com/current-accounts/switch.html",
       "original_price": "£0",
       "saving_percent": 100,
       "type": "bank_switch",
       "code": "",
       "steps": [
-        "Open account",
-        "Switch using CASS",
-        "Get £250"
+        "Open a Club Lloyds account and start the switch by 8 Jan 2027",
+        "Switch using CASS with 3 active Direct Debits",
+        "Get £200"
       ],
-      "timeFrame": "30 days",
+      "timeFrame": "Start by 8 Jan 2027",
+      "expires": "2027-01-08",
       "category": "bank_switch",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37",
-      "last_verified": "2026-10-06",
-      "expires": "2026-12-09"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07",
+      "last_verified": "2026-12-01"
     },
     {
       "store": "NatWest",
@@ -272,8 +251,8 @@
       "type": "bank_switch",
       "code": "",
       "steps": [
-        "Switch using CASS",
-        "2 direct debits",
+        "Switch using CASS to a Select or Reward account",
+        "Pay in £1,250 and log in to the NatWest app within 60 days",
         "Get £200"
       ],
       "timeFrame": "30 days",
@@ -281,9 +260,9 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37",
-      "last_verified": "2026-10-06"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07",
+      "last_verified": "2026-12-01"
     },
     {
       "store": "Co-operative Bank",
@@ -306,8 +285,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Investengine",
@@ -330,8 +309,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Nationwide",
@@ -345,16 +324,17 @@
       "code": "",
       "steps": [
         "Check you are switching from a non-Nationwide, non-Virgin Money account",
-        "Open a FlexDirect and start a full CASS switch",
-        "Meet the conditions on Nationwide's offer page"
+        "Have 2 Direct Debits active on the account you switch from",
+        "Within 31 days: pay in £1,000 and make 1 debit card payment",
+        "First Nationwide switch offer only"
       ],
       "timeFrame": "~30 days",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37",
-      "last_verified": "2026-10-06"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07",
+      "last_verified": "2026-12-01"
     },
     {
       "store": "Amex",
@@ -375,8 +355,53 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
+    },
+    {
+      "store": "Fidelity",
+      "item": "Refer a Friend — £150 Amazon Gift Card Each (friend invests £7,000+)",
+      "deal_price": "£150",
+      "link": "https://www.fidelity.co.uk/",
+      "type": "invest",
+      "category": "invest",
+      "badge": "📈 HIGH VALUE INVEST",
+      "effort": "15 min · large investment needed",
+      "steps": [
+        "Friend opens a Fidelity ISA, SIPP or Investment Account",
+        "Friend invests at least £7,000",
+        "Both get a £150 Amazon gift card"
+      ],
+      "original_price": "£7000",
+      "saving_percent": 2,
+      "stacked_price": 0,
+      "best_payment_method": "N/A",
+      "stacking_rate": 0,
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
+    },
+    {
+      "store": "Tide",
+      "item": "Business Account — £100 after £500 card spend",
+      "deal_price": "£100",
+      "link": "https://www.tide.co/",
+      "original_price": "£0",
+      "saving_percent": 100,
+      "type": "business",
+      "code": "3834VA",
+      "steps": [
+        "Sign up for Tide with code 3834VA",
+        "Complete verification",
+        "Spend £500 on the Tide debit card within 90 days",
+        "£100 bonus; referrer pay is tiered £100-£200"
+      ],
+      "timeFrame": "Within 90 days",
+      "category": "business",
+      "stacked_price": 0,
+      "best_payment_method": "N/A",
+      "stacking_rate": 0,
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Trading212",
@@ -398,8 +423,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Lightyear",
@@ -421,31 +446,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
-      "store": "Chip",
-      "item": "Tiered Savings — £100 Bonus",
-      "deal_price": "£100",
-      "link": "https://getchip.uk/",
-      "original_price": "£0",
-      "saving_percent": 100,
-      "type": "invest",
-      "category": "invest",
-      "code": "",
-      "steps": [
-        "Open Chip account via referral",
-        "Make qualifying savings deposits",
-        "Receive tiered bonus up to £100"
-      ],
-      "badge": "📈 INVEST",
-      "effort": "5 min · savings deposit",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Raisin UK",
@@ -458,18 +460,17 @@
       "category": "invest",
       "code": "",
       "steps": [
-        "Open Raisin account",
-        "Deposit £10,000 into a savings bond",
-        "Hold for 12 months",
-        "Receive £100 bonus"
+        "Open your first Raisin account",
+        "Deposit £10,000 or more into a fixed bond of 1 year or longer",
+        "£100 bonus paid within 28 days of the bond starting"
       ],
       "badge": "📈 SAVINGS BONUS",
       "effort": "10 min · £10k needed",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Sky",
@@ -491,8 +492,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Community Fibre",
@@ -514,13 +515,13 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Youfibre",
-      "item": "Broadband — up to £100 Voucher",
-      "deal_price": "£100",
+      "item": "Broadband — Up to £100 Cash Each",
+      "deal_price": "Up to £100",
       "link": "https://www.youfibre.com/",
       "original_price": "£0",
       "saving_percent": 100,
@@ -530,15 +531,15 @@
       "steps": [
         "Check YouFibre availability",
         "Sign up via referral",
-        "Receive £25-£100 voucher"
+        "Up to £100 cash for both sides"
       ],
       "badge": "📺 BROADBAND",
       "effort": "10 min · contract signup",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Vitality",
@@ -553,37 +554,15 @@
       "steps": [
         "Get Vitality insurance quote",
         "Take out new policy via referral",
-        "Receive £100 voucher after activation"
+        "Voucher paid after the friend's third monthly premium"
       ],
       "badge": "💼 INSURANCE",
       "effort": "15 min · insurance policy",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
-      "store": "Tembo",
-      "item": "Save £500 — Up to £100 Bonus",
-      "deal_price": "£100",
-      "link": "https://www.tembo.co/",
-      "type": "invest",
-      "category": "invest",
-      "badge": "📈 SAVINGS BONUS",
-      "effort": "10 min · £500 deposit",
-      "steps": [
-        "Open Tembo account via referral",
-        "Deposit £500",
-        "Get up to £100 bonus in ~6 weeks"
-      ],
-      "original_price": "£500",
-      "saving_percent": 20,
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "AJ Bell",
@@ -596,7 +575,7 @@
       "effort": "10 min · investment needed",
       "steps": [
         "Open AJ Bell account via referral",
-        "Make qualifying investment",
+        "Invest £10,000 or more within 120 days",
         "Both get £100 Amazon gift card"
       ],
       "original_price": "£0",
@@ -604,74 +583,55 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
-      "store": "Fidelity",
-      "item": "Refer a Friend — £100 Amazon Gift Card Each (friend invests £5k)",
-      "deal_price": "£100",
-      "link": "https://www.fidelity.co.uk/",
-      "type": "invest",
-      "category": "invest",
-      "badge": "📈 HIGH VALUE INVEST",
-      "effort": "15 min · large investment needed",
-      "steps": [
-        "Friend opens a Fidelity ISA, SIPP or Investment Account",
-        "Friend invests at least £5,000",
-        "Both get a £100 Amazon gift card"
-      ],
-      "original_price": "£5000",
-      "saving_percent": 2,
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
-      "store": "eToro",
-      "item": "Sign Up — Up to 3% Cashback",
-      "deal_price": "£100",
-      "link": "https://www.etoro.com/",
-      "type": "invest",
-      "category": "invest",
-      "badge": "📈 INVEST",
-      "effort": "10 min · deposit needed",
-      "steps": [
-        "Open eToro account",
-        "Make qualifying deposit",
-        "Get up to 3% cashback"
-      ],
+      "store": "Three Mobile",
+      "item": "New Contract — Up to £80 Cashback",
+      "deal_price": "Up to £80",
+      "link": "https://www.three.co.uk/",
       "original_price": "£0",
       "saving_percent": 100,
+      "type": "referral",
+      "category": "mobile",
+      "code": "",
+      "steps": [
+        "Sign up to Three via referral",
+        "Take out new contract",
+        "Up to £80 cashback; the referrer chooses how it is split"
+      ],
+      "badge": "📱 MOBILE",
+      "effort": "5 min · contract signup",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
-      "store": "Tide",
-      "item": "Business Account - £75 Free",
+      "store": "Edf Energy",
+      "item": "Switch Energy — Friend £75, Referrer £100",
       "deal_price": "£75",
-      "link": "https://www.tide.co/",
+      "link": "https://www.edfenergy.com/refer-a-friend",
       "original_price": "£0",
       "saving_percent": 100,
-      "type": "business",
-      "code": "3834VA",
+      "type": "utilities",
+      "category": "utilities",
+      "code": "",
+      "expires": "2027-01-05",
       "steps": [
-        "Sign up for Tide",
-        "Use code 3834VA",
-        "Make first transaction"
+        "Find a current EDF referral on Referral Hunter (r/ReferralHunterUK) or EDF's own site",
+        "Switch via that referral",
+        "Friend gets £75, referrer gets £100 (offer runs to 5 Jan 2027)"
       ],
-      "timeFrame": "After first transaction",
-      "category": "business",
+      "badge": "⚡ UTILITIES",
+      "effort": "5 min · energy switch",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Scottish Power",
@@ -695,8 +655,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Chase UK",
@@ -717,8 +677,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Wealthify",
@@ -739,8 +699,30 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
+    },
+    {
+      "store": "Worldfirst",
+      "item": "Business — £50 after qualifying transfers",
+      "deal_price": "£50",
+      "link": "https://s.worldfirst.com/2TuviC?default_source=WF-Ts00000OCun2&referral_id=WF-Ts00000OCun2&utm_campaign=COE_MGM_UK_2602&utm_date=app&lang=en_GB",
+      "original_price": "£0",
+      "saving_percent": 100,
+      "type": "business",
+      "code": "",
+      "steps": [
+        "Open WorldFirst",
+        "Make US$1,000 or more in qualifying transactions",
+        "Get £50 (check which offer your link gives; terms checked 1 Dec 2026)"
+      ],
+      "timeFrame": "Varies",
+      "category": "business",
+      "stacked_price": 0,
+      "best_payment_method": "N/A",
+      "stacking_rate": 0,
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Octopus Energy",
@@ -761,8 +743,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Pensionbee",
@@ -782,8 +764,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Pensionbee",
@@ -805,54 +787,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
-      "store": "Nutmeg",
-      "item": "Refer a Friend — 6 months free",
-      "deal_price": "£50",
-      "link": "https://www.nutmeg.com/",
-      "original_price": "£0",
-      "saving_percent": 100,
-      "type": "invest",
-      "category": "invest",
-      "code": "",
-      "steps": [
-        "Open Nutmeg account via referral",
-        "Start investing",
-        "Get 6 months no management fees"
-      ],
-      "badge": "📈 INVEST",
-      "effort": "7 min · investment needed",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
-      "store": "Edf Energy",
-      "item": "Switch Energy — £50 Bill Credit",
-      "deal_price": "£50",
-      "link": "https://www.edfenergy.com/refer-a-friend",
-      "original_price": "£0",
-      "saving_percent": 100,
-      "type": "utilities",
-      "category": "utilities",
-      "code": "",
-      "steps": [
-        "Get EDF quote online",
-        "Switch via referral link",
-        "Both get £50 bill credit after switch"
-      ],
-      "badge": "⚡ UTILITIES",
-      "effort": "5 min · energy switch",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Eon Next",
@@ -874,8 +810,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Good Energy",
@@ -897,8 +833,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "So Energy",
@@ -920,33 +856,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
-      "store": "Fuse Energy",
-      "item": "Switch Energy — £50 Bill Credit Each",
-      "deal_price": "£50",
-      "link": "https://www.fuseenergy.com/blog/refer",
-      "original_price": "£0",
-      "saving_percent": 100,
-      "type": "utilities",
-      "category": "utilities",
-      "code": "",
-      "expires": "",
-      "steps": [
-        "Get a Fuse quote on their own site",
-        "Get a referral code from an existing Fuse customer and enter it during sign-up",
-        "Switch and pay your first bill on time",
-        "£50 credit each lands in the Fuse wallet"
-      ],
-      "badge": "⚡ ENERGY",
-      "effort": "10 min · energy switch",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Virgin Media",
@@ -968,8 +879,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Talktalk",
@@ -991,54 +902,31 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
-      "store": "Hyperoptic",
-      "item": "Broadband — £50 Voucher",
-      "deal_price": "£50",
-      "link": "https://www.hyperoptic.com/",
-      "original_price": "£0",
-      "saving_percent": 100,
-      "type": "utilities",
-      "category": "utilities",
-      "code": "",
-      "steps": [
-        "Check Hyperoptic availability",
-        "Sign up via referral",
-        "Both get £50 voucher"
-      ],
-      "badge": "📺 BROADBAND",
-      "effort": "10 min · contract signup",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
-      "store": "Three Mobile",
-      "item": "New Contract — £40 Cash",
-      "deal_price": "£40",
-      "link": "https://www.three.co.uk/",
+      "store": "Vodafone",
+      "item": "New Contract — Up to £50 Cash Each",
+      "deal_price": "Up to £50",
+      "link": "https://www.vodafone.co.uk/",
       "original_price": "£0",
       "saving_percent": 100,
       "type": "referral",
       "category": "mobile",
       "code": "",
       "steps": [
-        "Sign up to Three via referral",
+        "Sign up to Vodafone via referral",
         "Take out new contract",
-        "Receive £40 cash bonus"
+        "Up to £50 cash for each side"
       ],
       "badge": "📱 MOBILE",
       "effort": "5 min · contract signup",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Oaknorth Bank",
@@ -1062,31 +950,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
-      "store": "Airbnb",
-      "item": "£30 off First Stay",
-      "deal_price": "£30",
-      "link": "https://www.airbnb.co.uk/",
-      "original_price": "£0",
-      "saving_percent": 100,
-      "type": "referral",
-      "category": "travel",
-      "code": "",
-      "steps": [
-        "Sign up to Airbnb via referral",
-        "Book your first stay",
-        "£30 discount applied at checkout"
-      ],
-      "badge": "✈️ TRAVEL",
-      "effort": "2 min · book a stay",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Rakuten",
@@ -1107,54 +972,54 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
-      "store": "O2",
-      "item": "New Contract — £25 Amazon Voucher",
+      "store": "Starling Bank",
+      "item": "Open Account via Referral — £25",
       "deal_price": "£25",
-      "link": "https://www.o2.co.uk/",
+      "link": "https://www.starlingbank.com/referral/",
       "original_price": "£0",
       "saving_percent": 100,
       "type": "referral",
-      "category": "mobile",
+      "category": "bank",
       "code": "",
       "steps": [
-        "Sign up to O2 via referral",
-        "Take out new contract",
-        "Receive £25 Amazon voucher"
+        "Open a Starling account using a referral code",
+        "Set up a Direct Debit within 30 days",
+        "Receive £25"
       ],
-      "badge": "📱 MOBILE",
-      "effort": "5 min · contract signup",
+      "badge": "🏦 BANK REFERRAL",
+      "effort": "5 min · sign up",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
-      "store": "Vodafone",
-      "item": "New Contract — £25 Voucher",
-      "deal_price": "£25",
-      "link": "https://www.vodafone.co.uk/",
+      "store": "Hyperoptic",
+      "item": "Broadband — £25-£75 Voucher Each",
+      "deal_price": "£25-£75",
+      "link": "https://www.hyperoptic.com/",
       "original_price": "£0",
       "saving_percent": 100,
-      "type": "referral",
-      "category": "mobile",
+      "type": "utilities",
+      "category": "utilities",
       "code": "",
       "steps": [
-        "Sign up to Vodafone via referral",
-        "Take out new contract",
-        "Receive £25 Amazon voucher"
+        "Check Hyperoptic availability",
+        "Sign up via referral",
+        "£25-£75 voucher each (Amazon, John Lewis or Tesco, by package and term)"
       ],
-      "badge": "📱 MOBILE",
-      "effort": "5 min · contract signup",
+      "badge": "📺 BROADBAND",
+      "effort": "10 min · contract signup",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Gousto",
@@ -1177,8 +1042,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Expedia",
@@ -1200,8 +1065,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Penfold",
@@ -1222,13 +1087,13 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Xe Money Transfer",
-      "item": "Refer Friend — £25 Mastercard Gift Card",
-      "deal_price": "£25",
+      "item": "Refer Friend — Up to £25 Mastercard Gift Card",
+      "deal_price": "Up to £25",
       "link": "https://www.xe.com/",
       "type": "referral",
       "category": "travel",
@@ -1236,38 +1101,16 @@
       "effort": "3 min · refer a friend",
       "steps": [
         "Sign up to XE via referral",
-        "Make a transfer",
-        "Get £25 Mastercard gift card"
+        "Make £1,000 or more in transfers",
+        "Up to £25 Mastercard gift card"
       ],
       "original_price": "£0",
       "saving_percent": 100,
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
-      "store": "Quidco",
-      "item": "Cashback Site - £20 Bonus",
-      "deal_price": "£20",
-      "link": "https://quidco.onelink.me/nKzg/v2f3f7m0",
-      "original_price": "£0",
-      "saving_percent": 100,
-      "type": "cashback",
-      "code": "",
-      "steps": [
-        "Join Quidco",
-        "Earn £5 cashback",
-        "Get £20"
-      ],
-      "timeFrame": "After earning £5",
-      "category": "cashback",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Zopa (biscuit)",
@@ -1289,8 +1132,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Voxi",
@@ -1312,31 +1155,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
-      "store": "Tesco Mobile",
-      "item": "Referral — £20 Clubcard Voucher",
-      "deal_price": "£20",
-      "link": "https://www.tescomobile.com/",
-      "original_price": "£0",
-      "saving_percent": 100,
-      "type": "referral",
-      "category": "mobile",
-      "code": "",
-      "steps": [
-        "Sign up to Tesco Mobile via referral",
-        "Activate your SIM",
-        "Receive £20 Clubcard voucher"
-      ],
-      "badge": "📱 MOBILE",
-      "effort": "3 min · SIM signup",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Hello Fresh",
@@ -1359,8 +1179,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Gohenry",
@@ -1382,8 +1202,31 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
+    },
+    {
+      "store": "Rooster Money",
+      "item": "Open Account — £20 Each",
+      "deal_price": "£20",
+      "link": "https://www.roostermoney.com/",
+      "original_price": "£0",
+      "saving_percent": 100,
+      "type": "referral",
+      "category": "freebie",
+      "code": "",
+      "steps": [
+        "Open a Rooster Money account via referral",
+        "Requires a paid Rooster Card subscription",
+        "£20 to both sides"
+      ],
+      "badge": "👨‍👩‍👧 FAMILY",
+      "effort": "3 min · sign up",
+      "stacked_price": 0,
+      "best_payment_method": "N/A",
+      "stacking_rate": 0,
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Currensea",
@@ -1397,8 +1240,7 @@
       "code": "",
       "steps": [
         "Sign up to Currensea",
-        "Make 5 foreign currency transactions",
-        "Min total spend £100",
+        "Make 5 transactions abroad within 12 months",
         "Receive £15 bonus"
       ],
       "badge": "✈️ TRAVEL",
@@ -1406,8 +1248,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Yougov",
@@ -1430,31 +1272,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
-      "store": "Revolut",
-      "item": "Refer a friend (random reward £10-£200)",
-      "deal_price": "£10-£200",
-      "link": "https://revolut.com/referral/?referral-code=ludoviv2sq!NOV2-26-VR-GB-SAV-CTRL&geo-redirect",
-      "original_price": "£5",
-      "saving_percent": 0,
-      "type": "referral",
-      "code": "",
-      "steps": [
-        "Sign up with the link before 8 Dec 2026 and verify identity",
-        "Add money, make 3 purchases of £5+",
-        "Order a physical card"
-      ],
-      "timeFrame": "Ends 8 Dec 2026",
-      "expires": "2026-12-08",
-      "category": "bank_switch",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Freetrade",
@@ -1475,29 +1294,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
-      "store": "Robinhood",
-      "item": "Deposit £1 → Share bonus",
-      "deal_price": "£10-£140",
-      "link": "https://join.robinhood.com/albertb-d5dfe0",
-      "original_price": "£1",
-      "saving_percent": 90,
-      "type": "invest",
-      "code": "",
-      "steps": [
-        "Deposit £1",
-        "Get free share"
-      ],
-      "timeFrame": "Few days",
-      "category": "investment",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Topcashback",
@@ -1517,54 +1315,30 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
-      "store": "Starling Bank",
-      "item": "Free National Trust Day Pass",
+      "store": "Quidco",
+      "item": "Cashback Site - £10 Bonus",
       "deal_price": "£10",
-      "link": "https://www.starlingbank.com/referral/",
+      "link": "https://quidco.onelink.me/nKzg/v2f3f7m0",
       "original_price": "£0",
       "saving_percent": 100,
-      "type": "referral",
-      "category": "bank",
+      "type": "cashback",
       "code": "",
       "steps": [
-        "Open Starling account via referral",
-        "Complete account verification",
-        "Receive National Trust day pass"
+        "Join Quidco",
+        "Earn £5 cashback",
+        "Get £10 (check your referral screen; offers can vary)"
       ],
-      "badge": "🏦 FREEBIE",
-      "effort": "5 min · sign up",
+      "timeFrame": "After earning £5",
+      "category": "cashback",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
-      "store": "Cashback.co.uk",
-      "item": "Complete Tasks — £10 Bonus",
-      "deal_price": "£10",
-      "link": "https://www.cashback.co.uk/",
-      "original_price": "£0",
-      "saving_percent": 100,
-      "type": "earn",
-      "category": "earn",
-      "code": "",
-      "steps": [
-        "Sign up to Cashback.co.uk",
-        "Complete 15 task levels",
-        "Receive £10 milestone bonus"
-      ],
-      "badge": "💰 EARN",
-      "effort": "Varies · task completion",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Measure (msr)",
@@ -1587,8 +1361,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Ribbon",
@@ -1610,8 +1384,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Uber Eats",
@@ -1633,8 +1407,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Deliveroo",
@@ -1656,8 +1430,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Remitly",
@@ -1679,54 +1453,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
-      "store": "Worldremit",
-      "item": "First 3 Transfers — No Fees",
-      "deal_price": "£10",
-      "link": "https://www.worldremit.com/en/",
-      "original_price": "£0",
-      "saving_percent": 100,
-      "type": "referral",
-      "category": "travel",
-      "code": "",
-      "steps": [
-        "Sign up to WorldRemit via referral",
-        "Make money transfers",
-        "No fees on first 3 transfers"
-      ],
-      "badge": "💸 TRANSFER",
-      "effort": "3 min · send money",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
-      "store": "Rooster Money",
-      "item": "Open Account — £10 Bonus",
-      "deal_price": "£10",
-      "link": "https://www.roostermoney.com/",
-      "original_price": "£0",
-      "saving_percent": 100,
-      "type": "referral",
-      "category": "freebie",
-      "code": "",
-      "steps": [
-        "Open Rooster Money account via referral",
-        "Set up pocket money",
-        "Receive £10 bonus"
-      ],
-      "badge": "👨‍👩‍👧 FAMILY",
-      "effort": "3 min · sign up",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Klarna",
@@ -1748,13 +1476,13 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Clearpay",
-      "item": "First Purchase — £10 Off",
-      "deal_price": "£10",
+      "item": "First Purchase — £10 Off £50+",
+      "deal_price": "£10 off",
       "link": "https://www.clearpay.co.uk/",
       "original_price": "£0",
       "saving_percent": 100,
@@ -1763,60 +1491,16 @@
       "code": "",
       "steps": [
         "Sign up to Clearpay via referral",
-        "Make first purchase",
-        "Receive £10 discount"
+        "Make a first purchase of £50 or more",
+        "£10 off applied"
       ],
       "badge": "🛍️ SHOPPING",
       "effort": "2 min · sign up",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
-      "store": "Yonder",
-      "item": "First Spend — £10 Back + Points",
-      "deal_price": "£10",
-      "link": "https://www.yonder.co.uk/",
-      "type": "referral",
-      "category": "cashback",
-      "badge": "💳 CASHBACK CARD",
-      "effort": "3 min · first spend",
-      "steps": [
-        "Sign up to Yonder via referral",
-        "Make first purchase",
-        "Get £10 back + points"
-      ],
-      "original_price": "£0",
-      "saving_percent": 100,
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
-      "store": "Monzo",
-      "item": "Spend £1 → Get £5-£50",
-      "deal_price": "£5-£50",
-      "link": "https://monzo.com/refer-a-friend",
-      "original_price": "£1",
-      "saving_percent": 90,
-      "type": "referral",
-      "code": "",
-      "steps": [
-        "Sign up",
-        "Spend £1",
-        "Get bonus"
-      ],
-      "timeFrame": "Immediate",
-      "category": "bank_switch",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Everup",
@@ -1837,12 +1521,12 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Zilch",
-      "item": "Sign Up → £5 Free",
+      "item": "Sign Up → £5 After Setup",
       "deal_price": "£5",
       "link": "https://zilch.onelink.me/x8EV/zdehyy8s",
       "original_price": "£0",
@@ -1851,38 +1535,16 @@
       "code": "",
       "steps": [
         "Sign up for Zilch",
-        "Get £5 credit instantly"
+        "Pass the ID check and set up the Zilch card within 30 days",
+        "£5 applied within 10 working days"
       ],
-      "timeFrame": "Instant",
+      "timeFrame": "Up to 10 working days",
       "category": "investment",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
-    },
-    {
-      "store": "Monzo",
-      "item": "First Payment — £5 Cash",
-      "deal_price": "£5",
-      "link": "https://monzo.com/",
-      "original_price": "£0",
-      "saving_percent": 100,
-      "type": "referral",
-      "category": "bank",
-      "code": "",
-      "steps": [
-        "Open Monzo account via referral",
-        "Make first card payment in 30 days",
-        "Get £5 credited"
-      ],
-      "badge": "🏦 BANK REFERRAL",
-      "effort": "3 min · quick win",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Giffgaff",
@@ -1904,8 +1566,31 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
+    },
+    {
+      "store": "Cashback.co.uk",
+      "item": "Complete Tasks — £5 Welcome Bonus",
+      "deal_price": "£5",
+      "link": "https://www.cashback.co.uk/",
+      "original_price": "£0",
+      "saving_percent": 100,
+      "type": "earn",
+      "category": "earn",
+      "code": "",
+      "steps": [
+        "Sign up to Cashback.co.uk",
+        "Complete 10 task levels",
+        "£5 welcome bonus (per its terms, checked 1 Dec 2026)"
+      ],
+      "badge": "💰 EARN",
+      "effort": "Varies · task completion",
+      "stacked_price": 0,
+      "best_payment_method": "N/A",
+      "stacking_rate": 0,
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Caffe Nero",
@@ -1928,8 +1613,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Cheddar",
@@ -1949,8 +1634,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Trainpal",
@@ -1971,8 +1656,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Airtime",
@@ -1993,8 +1678,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Custard",
@@ -2016,8 +1701,97 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
+    },
+    {
+      "store": "Yonder",
+      "item": "Sign Up — 1 Extra Month of Membership",
+      "deal_price": "1 extra month",
+      "link": "https://www.yonder.co.uk/",
+      "type": "referral",
+      "category": "cashback",
+      "badge": "💳 CASHBACK CARD",
+      "effort": "3 min · first spend",
+      "steps": [
+        "Sign up to Yonder via referral",
+        "Get 1 extra month of membership added",
+        "Points depend on spend and membership tier"
+      ],
+      "original_price": "£0",
+      "saving_percent": 0,
+      "stacked_price": 0,
+      "best_payment_method": "N/A",
+      "stacking_rate": 0,
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
+    },
+    {
+      "store": "Monzo",
+      "item": "Open via referral — random reward",
+      "deal_price": "Varies",
+      "link": "https://monzo.com/refer-a-friend",
+      "original_price": "£0",
+      "saving_percent": 0,
+      "type": "referral",
+      "code": "",
+      "steps": [
+        "Sign up via a friend's referral link",
+        "Meet the conditions in Monzo's referral terms",
+        "Get a random reward (value varies)"
+      ],
+      "timeFrame": "Immediate",
+      "category": "bank_switch",
+      "stacked_price": 0,
+      "best_payment_method": "N/A",
+      "stacking_rate": 0,
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
+    },
+    {
+      "store": "Revolut",
+      "item": "Sign up via referral — reward shown in app (referrer gets £10-£200)",
+      "deal_price": "Varies",
+      "link": "https://revolut.com/referral/?referral-code=ludoviv2sq!NOV2-26-VR-GB-SAV-CTRL&geo-redirect",
+      "original_price": "£0",
+      "saving_percent": 0,
+      "type": "referral",
+      "code": "",
+      "steps": [
+        "Sign up with the link before 8 Dec 2026 and verify identity",
+        "Add money, make 3 purchases of £5+",
+        "Order a physical card",
+        "Your own reward is shown in Revolut's app; the £10-£200 random reward is the referrer's"
+      ],
+      "timeFrame": "Ends 8 Dec 2026",
+      "expires": "2026-12-08",
+      "category": "bank_switch",
+      "stacked_price": 0,
+      "best_payment_method": "N/A",
+      "stacking_rate": 0,
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
+    },
+    {
+      "store": "Robinhood",
+      "item": "Deposit £1 → Share reward (value varies)",
+      "deal_price": "Varies",
+      "link": "https://join.robinhood.com/albertb-d5dfe0",
+      "original_price": "£1",
+      "saving_percent": 0,
+      "type": "invest",
+      "code": "",
+      "steps": [
+        "Deposit £1",
+        "Get a share reward (value varies, usually small)"
+      ],
+      "timeFrame": "Few days",
+      "category": "investment",
+      "stacked_price": 0,
+      "best_payment_method": "N/A",
+      "stacking_rate": 0,
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Plum",
@@ -2030,16 +1804,16 @@
       "code": "",
       "steps": [
         "Join Plum",
-        "Refer 3 friends",
-        "Get £75"
+        "Referral rewards vary by campaign and some have none",
+        "Check the current terms in the Plum app"
       ],
       "timeFrame": "",
       "category": "investment",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Webull",
@@ -2060,8 +1834,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Moneybox",
@@ -2081,8 +1855,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Jam Doughnut",
@@ -2102,8 +1876,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Lebara",
@@ -2123,12 +1897,12 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Costa",
-      "item": "Free Cake + Coffee",
+      "item": "Costa Club — Free Drink + Birthday Treat",
       "deal_price": "Free",
       "link": "https://www.costa.co.uk/",
       "original_price": "£5",
@@ -2136,20 +1910,21 @@
       "type": "freebies",
       "code": "",
       "steps": [
-        "Sign up for Costa Club",
-        "Get free cake & half drink"
+        "Join Costa Club",
+        "Collect 10 beans to get a free drink",
+        "Birthday cake reward has conditions — check Costa's terms"
       ],
       "timeFrame": "Immediate",
       "category": "freebies",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Waitrose",
-      "item": "Free Coffee Daily",
+      "item": "myWaitrose — Free Coffee Daily",
       "deal_price": "Free",
       "link": "https://www.waitrose.com/",
       "original_price": "£3",
@@ -2157,20 +1932,21 @@
       "type": "freebies",
       "code": "",
       "steps": [
-        "Get Waitrose card",
-        "Free tea/coffee daily"
+        "Join myWaitrose (free)",
+        "One free hot drink a day with your own reusable cup",
+        "Selected self-serve machines only"
       ],
       "timeFrame": "Daily",
       "category": "supermarket",
       "stacked_price": 0,
       "best_payment_method": "JamDoughnut (3.5%) + MyWaitrose",
       "stacking_rate": 3.5,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     },
     {
       "store": "Wise",
-      "item": "Free Transfer + Card",
+      "item": "Free Card or Free Transfer",
       "deal_price": "Free",
       "link": "https://wise.com/invite/ahpc/albertob1508",
       "original_price": "£5",
@@ -2179,16 +1955,109 @@
       "code": "",
       "steps": [
         "Sign up for Wise",
-        "First transfer free",
-        "Get free card"
+        "Choose the free card or a fee-free first transfer",
+        "Complete the qualifying step"
       ],
       "timeFrame": "Immediate",
       "category": "freebies",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-01 01:31:37",
-      "last_updated": "2026-12-01 01:31:37"
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
+    },
+    {
+      "store": "Monzo",
+      "item": "First Payment — Random Reward",
+      "deal_price": "Varies",
+      "link": "https://monzo.com/",
+      "original_price": "£0",
+      "saving_percent": 0,
+      "type": "referral",
+      "category": "bank",
+      "code": "",
+      "steps": [
+        "Open Monzo account via referral",
+        "Make first card payment in 30 days",
+        "Receive a random reward (value varies)"
+      ],
+      "badge": "🏦 BANK REFERRAL",
+      "effort": "3 min · quick win",
+      "stacked_price": 0,
+      "best_payment_method": "N/A",
+      "stacking_rate": 0,
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
+    },
+    {
+      "store": "Fuse Energy",
+      "item": "Switch Energy — Bill Credit (amount shown in app)",
+      "deal_price": "Varies",
+      "link": "https://www.fuseenergy.com/blog/refer",
+      "original_price": "£0",
+      "saving_percent": 0,
+      "type": "utilities",
+      "category": "utilities",
+      "code": "",
+      "expires": "",
+      "steps": [
+        "Get a Fuse quote on their own site",
+        "Get a referral code from an existing Fuse customer and enter it during sign-up",
+        "Switch and pay your first bill on time",
+        "Referral reward is bill credit; the amount is shown in the app"
+      ],
+      "badge": "⚡ ENERGY",
+      "effort": "10 min · energy switch",
+      "stacked_price": 0,
+      "best_payment_method": "N/A",
+      "stacking_rate": 0,
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
+    },
+    {
+      "store": "Worldremit",
+      "item": "First 3 Transfers — Reduced Cost (code 3FORYOU)",
+      "deal_price": "Discount",
+      "link": "https://www.worldremit.com/en/",
+      "original_price": "£0",
+      "saving_percent": 0,
+      "type": "referral",
+      "category": "travel",
+      "code": "3FORYOU",
+      "steps": [
+        "Sign up to WorldRemit",
+        "Enter code 3FORYOU",
+        "Reduced cost on your first 3 transfers (fees still apply)"
+      ],
+      "badge": "💸 TRANSFER",
+      "effort": "3 min · send money",
+      "stacked_price": 0,
+      "best_payment_method": "N/A",
+      "stacking_rate": 0,
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
+    },
+    {
+      "store": "Tembo",
+      "item": "Save £500+ — Random Bonus (usually £10)",
+      "deal_price": "Varies",
+      "link": "https://www.tembo.co/",
+      "type": "invest",
+      "category": "invest",
+      "badge": "📈 SAVINGS BONUS",
+      "effort": "10 min · £500 deposit",
+      "steps": [
+        "Open Tembo account via referral",
+        "Deposit £500 or more within 30 days",
+        "Random bonus: usually £10, up to £1,000 in rare cases, paid in ~6 weeks"
+      ],
+      "original_price": "£500",
+      "saving_percent": 20,
+      "stacked_price": 0,
+      "best_payment_method": "N/A",
+      "stacking_rate": 0,
+      "last_scraped": "2026-12-02 22:41:07",
+      "last_updated": "2026-12-02 22:41:07"
     }
   ]
 }
