@@ -15,7 +15,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OFFERS = ROOT / "offers"
-CODES = ["J2SK9W", "z8w4m6", "8TGF"]
+CODES = ["J2SK9W", "z8w4m6", "8TGF", "3834VA"]
+# Owner-approved public codes, allowed on that provider's page only.
+ALLOWED = {"8TGF": "jam-doughnut-"}
 FORBIDDEN = [r"\bfree\b", r"\bguaranteed\b", r"\brisk[- ]free\b", r"\beasy\s+money\b"]
 RISK_SNIPPET = "Capital at risk"
 
@@ -60,6 +62,8 @@ for slug in dirs:
             errors.append(slug + ": forbidden wording matches " + rx)
     joined = t + vis
     for code in CODES:
+        if code in ALLOWED and slug.startswith(ALLOWED[code]):
+            continue
         if code in t or code.lower() in vis.lower():
             errors.append(slug + ": referral code visible: " + code)
     for a in re.finditer(r'<a [^>]*rel="sponsored[^"]*"[^>]*>', t):
