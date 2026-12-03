@@ -91,7 +91,7 @@
     100.0,
     150.0,
     400.0,
-    3440431.0
+    3447773.0
    ],
    "verdict": "matched",
    "url": "https://www.cashback.co.uk/"
@@ -273,11 +273,8 @@
   {
    "provider": "Klarna",
    "our_amount": "£10",
-   "page_amounts": [
-    5.0,
-    5000.0
-   ],
-   "verdict": "differs",
+   "page_amounts": [],
+   "verdict": "error",
    "url": "https://www.klarna.com/uk/"
   },
   {
@@ -451,7 +448,6 @@
    "provider": "Tide",
    "our_amount": "£100",
    "page_amounts": [
-    11.0,
     24.99,
     100.0,
     200.0
@@ -552,8 +548,10 @@
   {
    "provider": "Yonder",
    "our_amount": "1 extra month",
-   "page_amounts": [],
-   "verdict": "error",
+   "page_amounts": [
+    5990.0
+   ],
+   "verdict": "differs",
    "url": "https://www.yonder.co.uk/"
   },
   {
