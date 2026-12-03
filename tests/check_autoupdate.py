@@ -48,8 +48,22 @@ for f in ("status","amount_override","last_checked"):
 def fresh():return copy.deepcopy(STATE)
 ch=au.plan([obs("acme",matched=True)],fresh(),AMT,cfg,TODAY)
 st=fresh();log=[]
-a,q,n=au.apply(ch,st,dict(cfg_file),"scraper",TODAY,log,ci_check=lambda:True)
+a,q,n=au.apply(ch,st,dict(cfg_file,stamp_last_checked=False),"scraper",TODAY,log,ci_check=lambda:True)
 check("auto_apply=false writes nothing",a==[] and st==STATE and log==[] and "dry run" in " ".join(n))
+# stamp-only mode: auto_apply stays false, only last_checked after a matched real fetch
+scfg=dict(cfg_file,auto_apply=False,stamp_last_checked=True)
+st=fresh();log=[];ch=au.plan([obs("acme",matched=True)],st,AMT,cfg,TODAY)
+a,q,n=au.apply(ch,st,scfg,"scraper",TODAY,log,ci_check=lambda:True)
+check("stamp-only: matched fetch records last_checked",st["acme"]["last_checked"]==TODAY and st["acme"]["checked_by"]=="fetch")
+st=fresh();log=[];ch=au.plan([obs("acme",amounts=[250])],st,AMT,cfg,TODAY)
+a,q,n=au.apply(ch,st,scfg,"scraper",TODAY,log,ci_check=lambda:True)
+check("stamp-only: an amount change is NOT applied",a==[] and st==STATE and "amount_override" not in st["acme"])
+ch=au.plan([obs("acme",status="gone")],fresh(),AMT,cfg,TODAY);st=fresh()
+a,q,n=au.apply(ch,st,scfg,"scraper",TODAY,[],ci_check=lambda:True)
+check("stamp-only: marking ended is NOT applied",a==[] and st==STATE)
+st=fresh();ch=au.plan([obs("acme",matched=True)],st,AMT,cfg,TODAY)
+a,q,n=au.apply(ch,st,scfg,"claude",TODAY,[],ci_check=lambda:True)
+check("stamp-only: other writers still refused",a==[] and st==STATE)
 for w in ("wajo","fo","instinct","claude"):
     st=fresh();a,q,n=au.apply(ch,st,cfg,w,TODAY,[],ci_check=lambda:True);check("writer %s refused"%w,a==[] and st==STATE)
 st=fresh();a,q,n=au.apply(ch,st,dict(cfg,kill_switch=True),"scraper",TODAY,[],ci_check=lambda:True);check("kill switch (config) blocks",a==[] and st==STATE)
