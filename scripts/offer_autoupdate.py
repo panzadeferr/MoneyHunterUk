@@ -146,7 +146,12 @@ def apply(changes, state, cfg, writer, today, log, ci_check=run_ci_checks, now=N
     if kill_switch_on(cfg):
         return [], queued, ["kill switch is on: nothing applied"]
     if not cfg.get("auto_apply"):
-        return [], queued, ["auto_apply is false: dry run, nothing applied"]
+        if not cfg.get("stamp_last_checked"):
+            return [], queued, ["auto_apply is false: dry run, nothing applied"]
+        # Narrow mode: only record "last checked" after a real fetch matched the provider's own page.
+        # Amounts, status, wording and links are never touched in this mode.
+        changes = [c for c in changes if c.get("kind") == "last_checked"]
+        notes.append("stamp_last_checked only: amounts and status are dry run")
     snapshot = json.dumps(state)
     run_id = (now or datetime.now(timezone.utc)).strftime("%Y%m%dT%H%M%SZ")
     for c in changes:
