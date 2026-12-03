@@ -2546,6 +2546,16 @@
 
     
     /* ── CATEGORY SECTIONS ──────────────────────── */
+    /* Trading.com Invest card: wording supplied by Trading.com Compliance, 27 Nov 2026; approved to publish in writing 30 Nov 2026 */
+    .tc-card{grid-column:1/-1;border:1px solid var(--line,rgba(255,255,255,.12));border-radius:14px;padding:14px 14px 12px;margin:0 0 16px;background:var(--bg3,#131b26)}
+    .tc-top{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+    .tc-ad{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:6px;border:1px solid #ffb454;color:#ffb454}
+    .tc-tag{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted2,#a3b2c4)}
+    .tc-name{font-size:16px;font-weight:800;margin-bottom:4px}
+    .tc-card p{font-size:13px;line-height:1.5;margin:0 0 8px;color:var(--text,#f0f4f8)}
+    .tc-card p.tc-small{font-size:12px;color:var(--muted2,#a3b2c4)}
+    .tc-btn{display:inline-block;margin:2px 0 10px;padding:9px 14px;border-radius:10px;background:var(--green,#1fe887);color:#04130b;font-weight:700;font-size:14px;text-decoration:none}
+    .tc-risk{font-weight:600}
     .cat-section {
       margin-bottom:20px;
     }
@@ -7003,6 +7013,21 @@ function initTheme() {
       }
     }
 
+    // Trading.com Invest card (Invest account only, no CFDs). Wording as supplied by Trading.com Compliance; do not edit without their written approval.
+    function tradingComCard(tag) {
+      return '<div class="tc-card">'
+        + '<div class="tc-top"><span class="tc-ad">Ad</span><span class="tc-tag">' + tag + '</span></div>'
+        + '<div class="tc-name">Trading.com Invest</div>'
+        + '<p>£0 commission on shares and ETFs. *Other fees apply</p>'
+        + '<p>Customer offer: Investing credit of 5% on deposits (up to £5,000 in shares and ETFs). T&amp;Cs apply.</p>'
+        + '<p>*0.25% currency conversion fee on trades in a currency different from your account currency. Taxes and levies such as UK Stamp Duty and PTM Levy may apply. Minimum deposit £50.</p>'
+        + '<a class="tc-btn" href="/invest/trading-com/" data-umami-event="trading-card-guide">See full terms and guide</a>'
+        + '<p class="tc-risk">Risk warning: Investing in shares involves risks. The value of your investments may increase and decrease and this may result in losing all your invested capital. Any references to past performance are no guarantee of future returns or future performance.</p>'
+        + '<p class="tc-small">Trading.com Markets UK Limited operates under the trading name trading.com. Authorised and regulated by the Financial Conduct Authority (FRN 705428). Incorporated in England and Wales (no. 09436004), registered address: Coppergate House, 10 Whites Row, Spitalfields, London, E1 7NF.</p>'
+        + '<p class="tc-small">Ad: Money Hunters is paid a commission by Trading.com if you open an account. Not financial advice.</p>'
+        + '</div>';
+    }
+
     function renderSearchResults() {
       const grid = document.getElementById('offersGrid');
       const count = document.getElementById('offerCount');
@@ -7020,9 +7045,10 @@ function initTheme() {
       });
 
       if (count) count.textContent = filtered.length + ' offers';
-      grid.innerHTML = filtered.length
+      const tcLead = (currentFilter === 'invest' && !currentSearch) ? tradingComCard('Investing') : '';
+      grid.innerHTML = tcLead + (filtered.length
         ? filtered.map(buildOfferCard).join('')
-        : '<div class="empty">No offers match your search.</div>';
+        : '<div class="empty">No offers match your search.</div>');
     }
 
     function renderNetflix() {
@@ -7065,7 +7091,7 @@ function initTheme() {
       const el = document.getElementById('categoryRows');
       if (!el) return;
 
-      el.innerHTML = CATEGORY_ROWS.map(function(row) {
+      el.innerHTML = tradingComCard('Featured') + CATEGORY_ROWS.map(function(row) {
         const rowOffers = offers.filter(function(o) { return getOfferCategory(o) === row.cat; });
         if (rowOffers.length === 0) return '';
         let html = '<div class="cat-section">';

@@ -127,6 +127,9 @@ jobs:
       - name: Affiliate disclosure (Ad labels)
         run: python3 tests/check_disclosure.py
 
+      - name: Trading.com wording
+        run: python3 tests/check_trading.py
+
       - name: All tests passed
         run: echo "✅ All checks passed — deploying..."
 
@@ -157,6 +160,7 @@ jobs:
           cp 9ba589cb48714f42873c1a25a4e74641.txt _site/
           cp -r fonts _site/fonts
           [ -d guides ] && cp -r guides _site/guides || true
+          [ -d invest ] && cp -r invest _site/invest || true
           mkdir -p _site/data
           [ -d data ] && cp -r data/. _site/data/ || true
           mkdir -p _site/play
