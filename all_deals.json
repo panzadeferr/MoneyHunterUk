@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-03 00:04:35",
+  "last_updated": "2026-12-03 00:07:20",
   "total_deals": 89,
   "manual_count": 86,
   "supermarket_count": 4,
   "reddit_count": 0,
-  "news_count": 0,
+  "news_count": 20,
   "hotukdeals_count": 0,
   "megalist_count": 0,
   "scrimpr_count": 0,
@@ -42,8 +42,8 @@
       "stacked_price": 2.39,
       "best_payment_method": "Airtime Rewards (4%) + Asda Rewards",
       "stacking_rate": 4.5,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Sainsbury's",
@@ -58,8 +58,8 @@
       "stacked_price": 3.35,
       "best_payment_method": "JamDoughnut (4.1%) + Nectar",
       "stacking_rate": 4.4,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Tesco",
@@ -74,8 +74,8 @@
       "stacked_price": 6.63,
       "best_payment_method": "EverUp (4.9%) + Clubcard",
       "stacking_rate": 5.3,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Iceland",
@@ -90,8 +90,8 @@
       "stacked_price": 9.5,
       "best_payment_method": "TopCashback (3.5%) + Bonus Card",
       "stacking_rate": 5.0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Barclays Premier",
@@ -114,8 +114,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35",
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20",
       "last_verified": "2026-10-06"
     },
     {
@@ -139,8 +139,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35",
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20",
       "last_verified": "2026-12-01"
     },
     {
@@ -164,8 +164,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35",
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20",
       "last_verified": "2026-12-01"
     },
     {
@@ -189,8 +189,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35",
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20",
       "last_verified": "2026-12-01"
     },
     {
@@ -213,8 +213,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35",
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20",
       "last_verified": "2026-12-01"
     },
     {
@@ -236,8 +236,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35",
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20",
       "last_verified": "2026-12-01"
     },
     {
@@ -261,8 +261,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Investengine",
@@ -285,8 +285,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Nationwide",
@@ -308,8 +308,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35",
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20",
       "last_verified": "2026-12-01"
     },
     {
@@ -331,8 +331,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Fidelity",
@@ -353,8 +353,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Tide",
@@ -376,8 +376,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Trading212",
@@ -399,8 +399,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Lightyear",
@@ -422,8 +422,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Raisin UK",
@@ -445,8 +445,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Sky",
@@ -468,8 +468,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Community Fibre",
@@ -491,8 +491,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Youfibre",
@@ -514,8 +514,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Vitality",
@@ -537,8 +537,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "AJ Bell",
@@ -559,8 +559,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Three Mobile",
@@ -582,8 +582,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Edf Energy",
@@ -606,8 +606,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Scottish Power",
@@ -631,8 +631,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Chase UK",
@@ -653,8 +653,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Wealthify",
@@ -675,8 +675,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Worldfirst",
@@ -697,8 +697,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Octopus Energy",
@@ -719,8 +719,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Pensionbee",
@@ -740,8 +740,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Pensionbee",
@@ -763,8 +763,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Eon Next",
@@ -786,8 +786,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Good Energy",
@@ -809,8 +809,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "So Energy",
@@ -832,8 +832,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Virgin Media",
@@ -855,8 +855,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Talktalk",
@@ -878,8 +878,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Vodafone",
@@ -901,8 +901,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Oaknorth Bank",
@@ -926,8 +926,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Rakuten",
@@ -948,8 +948,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Starling Bank",
@@ -971,8 +971,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Hyperoptic",
@@ -994,8 +994,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Gousto",
@@ -1018,8 +1018,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Expedia",
@@ -1041,8 +1041,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Penfold",
@@ -1063,8 +1063,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Xe Money Transfer",
@@ -1085,8 +1085,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Zopa (biscuit)",
@@ -1108,8 +1108,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Voxi",
@@ -1131,8 +1131,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Hello Fresh",
@@ -1155,8 +1155,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Gohenry",
@@ -1178,8 +1178,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Rooster Money",
@@ -1201,8 +1201,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Currensea",
@@ -1224,8 +1224,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Yougov",
@@ -1248,8 +1248,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Freetrade",
@@ -1270,8 +1270,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Topcashback",
@@ -1291,8 +1291,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Quidco",
@@ -1313,8 +1313,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Measure (msr)",
@@ -1337,8 +1337,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Ribbon",
@@ -1360,8 +1360,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Uber Eats",
@@ -1383,8 +1383,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Deliveroo",
@@ -1406,8 +1406,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Remitly",
@@ -1429,8 +1429,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Klarna",
@@ -1452,8 +1452,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Clearpay",
@@ -1475,8 +1475,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Everup",
@@ -1497,8 +1497,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Zilch",
@@ -1519,8 +1519,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Giffgaff",
@@ -1542,8 +1542,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Cashback.co.uk",
@@ -1565,8 +1565,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Caffe Nero",
@@ -1589,8 +1589,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Cheddar",
@@ -1610,8 +1610,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Trainpal",
@@ -1632,8 +1632,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Airtime",
@@ -1654,8 +1654,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Custard",
@@ -1677,8 +1677,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Yonder",
@@ -1699,8 +1699,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Monzo",
@@ -1721,8 +1721,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Revolut",
@@ -1745,8 +1745,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Robinhood",
@@ -1766,8 +1766,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Plum",
@@ -1788,8 +1788,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Webull",
@@ -1810,8 +1810,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Moneybox",
@@ -1831,8 +1831,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Jam Doughnut",
@@ -1852,8 +1852,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Lebara",
@@ -1873,8 +1873,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Costa",
@@ -1895,8 +1895,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Waitrose",
@@ -1917,8 +1917,8 @@
       "stacked_price": 0,
       "best_payment_method": "JamDoughnut (3.5%) + MyWaitrose",
       "stacking_rate": 3.5,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Wise",
@@ -1939,8 +1939,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Monzo",
@@ -1962,8 +1962,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Fuse Energy",
@@ -1987,8 +1987,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Worldremit",
@@ -2010,8 +2010,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     },
     {
       "store": "Tembo",
@@ -2032,8 +2032,8 @@
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
-      "last_scraped": "2026-12-03 00:04:35",
-      "last_updated": "2026-12-03 00:04:35"
+      "last_scraped": "2026-12-03 00:07:20",
+      "last_updated": "2026-12-03 00:07:20"
     }
   ]
 }

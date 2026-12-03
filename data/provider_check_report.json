@@ -1,11 +1,11 @@
 {
  "_doc": "Report only. Written by scripts/offer_autoupdate.py on each scraper run. Never edits offers.",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "counts": {
-  "matched": 14,
-  "differs": 28,
+  "matched": 15,
+  "differs": 12,
   "gone": 2,
-  "error": 13
+  "error": 27
  },
  "no_provider_page": [
   "Airtime",
@@ -80,7 +80,7 @@
    "provider": "Caffe Nero",
    "our_amount": "£4",
    "page_amounts": [],
-   "verdict": "differs",
+   "verdict": "error",
    "url": "https://www.caffenero.com/uk/"
   },
   {
@@ -157,7 +157,7 @@
    "provider": "Deliveroo",
    "our_amount": "£10",
    "page_amounts": [],
-   "verdict": "differs",
+   "verdict": "error",
    "url": "https://www.deliveroo.co.uk/"
   },
   {
@@ -195,16 +195,6 @@
    "url": "https://www.expedia.co.uk/"
   },
   {
-   "provider": "First Direct",
-   "our_amount": "£210",
-   "page_amounts": [
-    175.0,
-    1000.0
-   ],
-   "verdict": "differs",
-   "url": "https://www.firstdirect.com/banking/switching-bank-accounts/"
-  },
-  {
    "provider": "Giffgaff",
    "our_amount": "£5",
    "page_amounts": [
@@ -226,7 +216,7 @@
    "provider": "Good Energy",
    "our_amount": "£50",
    "page_amounts": [],
-   "verdict": "differs",
+   "verdict": "error",
    "url": "https://www.goodenergy.co.uk/"
   },
   {
@@ -243,7 +233,7 @@
    "provider": "Hello Fresh",
    "our_amount": "£20",
    "page_amounts": [],
-   "verdict": "differs",
+   "verdict": "error",
    "url": "https://www.hellofresh.co.uk/"
   },
   {
@@ -277,7 +267,7 @@
    "provider": "Iceland",
    "our_amount": "£10.00",
    "page_amounts": [],
-   "verdict": "differs",
+   "verdict": "error",
    "url": "https://www.iceland.co.uk/offers"
   },
   {
@@ -294,21 +284,21 @@
    "provider": "Lloyds Bank",
    "our_amount": "£200",
    "page_amounts": [],
-   "verdict": "differs",
+   "verdict": "error",
    "url": "https://www.lloydsbank.com/current-accounts/switch.html"
   },
   {
    "provider": "Measure (msr)",
    "our_amount": "£10",
    "page_amounts": [],
-   "verdict": "differs",
+   "verdict": "error",
    "url": "https://themsr.app/"
   },
   {
    "provider": "Monzo",
    "our_amount": "Varies",
    "page_amounts": [],
-   "verdict": "differs",
+   "verdict": "error",
    "url": "https://monzo.com/refer-a-friend"
   },
   {
@@ -345,7 +335,7 @@
    "provider": "Remitly",
    "our_amount": "£10",
    "page_amounts": [],
-   "verdict": "differs",
+   "verdict": "error",
    "url": "https://www.remitly.com/gb/en/"
   },
   {
@@ -392,7 +382,7 @@
    "provider": "Sky",
    "our_amount": "£100",
    "page_amounts": [],
-   "verdict": "differs",
+   "verdict": "error",
    "url": "https://www.sky.com/refer-a-friend"
   },
   {
@@ -420,8 +410,12 @@
   {
    "provider": "Talktalk",
    "our_amount": "£50",
-   "page_amounts": [],
-   "verdict": "error",
+   "page_amounts": [
+    3.0,
+    6.0,
+    28.0
+   ],
+   "verdict": "differs",
    "url": "https://www.talktalk.co.uk/"
   },
   {
@@ -469,7 +463,7 @@
    "provider": "Uber Eats",
    "our_amount": "£10",
    "page_amounts": [],
-   "verdict": "differs",
+   "verdict": "error",
    "url": "https://www.ubereats.com/gb"
   },
   {
@@ -531,7 +525,7 @@
    "provider": "Voxi",
    "our_amount": "£20",
    "page_amounts": [],
-   "verdict": "differs",
+   "verdict": "error",
    "url": "https://www.voxi.co.uk/"
   },
   {
@@ -545,30 +539,28 @@
    "provider": "Worldremit",
    "our_amount": "Discount",
    "page_amounts": [],
-   "verdict": "differs",
+   "verdict": "error",
    "url": "https://www.worldremit.com/en/"
   },
   {
    "provider": "Xe Money Transfer",
    "our_amount": "Up to £25",
    "page_amounts": [],
-   "verdict": "differs",
+   "verdict": "error",
    "url": "https://www.xe.com/"
   },
   {
    "provider": "Yonder",
    "our_amount": "1 extra month",
-   "page_amounts": [
-    5990.0
-   ],
-   "verdict": "differs",
+   "page_amounts": [],
+   "verdict": "error",
    "url": "https://www.yonder.co.uk/"
   },
   {
    "provider": "Youfibre",
    "our_amount": "Up to £100",
    "page_amounts": [],
-   "verdict": "differs",
+   "verdict": "error",
    "url": "https://www.youfibre.com/"
   },
   {
@@ -606,8 +598,13 @@
   {
    "provider": "Co-operative Bank",
    "our_amount": "£200",
-   "page_amounts": [],
-   "verdict": "error",
+   "page_amounts": [
+    12.0,
+    100.0,
+    125.0,
+    200.0
+   ],
+   "verdict": "matched",
    "url": "https://www.co-operativebank.co.uk/products/bank-accounts/switch-offer/"
   }
  ]
