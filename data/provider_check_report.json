@@ -386,7 +386,7 @@
    "provider": "So Energy",
    "our_amount": "£50",
    "page_amounts": [
-    376.0,
+    356.0,
     443.0,
     2166.0,
     9000.0,
@@ -409,8 +409,7 @@
    "our_amount": "£50",
    "page_amounts": [
     3.0,
-    6.0,
-    28.0
+    6.0
    ],
    "verdict": "differs",
    "url": "https://www.talktalk.co.uk/"
@@ -448,6 +447,7 @@
    "provider": "Tide",
    "our_amount": "£100",
    "page_amounts": [
+    11.0,
     24.99,
     100.0,
     200.0
