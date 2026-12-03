@@ -169,7 +169,9 @@ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import build_partner_slots as _bps
 for _p in _bps.enabled_partners():
     _pg=_p["page"];_slug=_p["guide_slug"];_url=f"{SITE}/guides/{_slug}/"
-    _secs="".join(f"<h2>{E(x['h'])}</h2><p>{E(x['p'])}</p>" for x in _pg["sections"])
+    _secs="".join(f"<h2>{E(x['h'])}</h2>"+(("<ul>"+"".join(f"<li>{E(i)}</li>" for i in x["items"])+"</ul>") if x.get("items") else f"<p>{E(x['p'])}</p>") for x in _pg["sections"])
+    _foot="".join(f'<p class="disc">{E(t)}</p>' for t in _pg.get("footer",[]))
+    _riskline="" if _pg.get("risk_in_sections") else f"<p><strong>{E(_p['card']['risk'])}</strong></p>"
     _draft=not _p.get("approved_copy")
     _robots='<meta name="robots" content="noindex">' if _draft else ""
     _cta=""
@@ -184,6 +186,7 @@ for _p in _bps.enabled_partners():
 <meta name="description" content="Ad. {E(_pg['intro'])}">
 <link rel="canonical" href="{_url}">
 {_robots}
+<script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"WebPage","name":_pg["title"],"url":_url,"publisher":{"@type":"Organization","name":"Money Hunters UK"}},ensure_ascii=False)}</script>
 <meta name="theme-color" content="#080b10">
 <link rel="icon" type="image/png" href="/icon-192.png">
 {HEAD_FONTS}
@@ -195,11 +198,12 @@ for _p in _bps.enabled_partners():
 <main class="wrap">
 <p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / {E(_p['provider'])}</p>
 <h1>{E(_pg['title'])}</h1>
-<p><strong>Ad.</strong> {E(_pg['intro'])}</p>
+<p><strong>Ad:</strong> {E(_pg['intro'])}</p>
 <p class="meta">{'Draft page, not approved by the provider yet' if _draft else 'Provider-approved wording'}</p>
 {_secs}
-<p><strong>{E(_p['card']['risk'])}</strong></p>
+{_riskline}
 {_cta}
+{_foot}
 {DISC}
 </main>
 <!-- partner-draft -->

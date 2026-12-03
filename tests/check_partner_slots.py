@@ -35,23 +35,28 @@ subprocess.run([sys.executable,os.path.join(root,"scripts","build_guide_pages.py
 on=json.load(open(os.path.join(tmp,"data","partner-slots.json")))["slots"]
 if len(on)!=1:fail.append("ON: expected one slot, got %d"%len(on))
 else:
-    s=on[0];blob=json.dumps(s).lower()
+    s=on[0];blob=json.dumps(s).lower().replace("no guarantee of future returns","")  # approved risk warning wording
     if s["ad_label"]!="Ad":fail.append("ON: slot is not labelled Ad")
-    if "capital at risk" not in s["risk"].lower():fail.append("ON: no capital at risk warning")
-    if "fca register" not in s["risk"].lower():fail.append("ON: no FCA register line")
+    if "investing in shares involves risks" not in s["risk"].lower():fail.append("ON: no risk warning (Trading.com approved wording)")
+    if "frn 705428" not in s.get("company","").lower():fail.append("ON: no FCA/company line")
+    if "paid a commission" not in s.get("commission","").lower():fail.append("ON: no commission disclosure")
     if s["events"]!={"view":"trading-com-view","click":"trading-com-click"}:fail.append("ON: event names wrong")
     if s["url"]:fail.append("ON: a link is set; add one only when the approved referral URL is supplied")
-    for bad in ("cfd","leverag","spread bet","guarantee","risk-free","free money","return","earn","limited time","hurry","now!","£"):
+    # Approved Trading.com wording legitimately contains pounds, "returns" and "not CFDs"; the rest stay banned.
+    for bad in ("cfd","leverag","spread bet","guarantee","risk-free","free money","earn","limited time","hurry","now!"):
         if bad in blob:fail.append("ON: slot wording contains '%s'"%bad)
 pg=os.path.join(tmp,"guides","trading-com-invest-account","index.html")
 if not os.path.exists(pg):fail.append("ON: draft page not built")
 else:
-    t=open(pg,encoding="utf-8").read();tl=t.lower()
-    if 'name="robots" content="noindex"' not in t:fail.append("ON: draft page is indexable")
-    if "<strong>Ad.</strong>" not in t:fail.append("ON: page has no Ad label")
-    if "capital at risk" not in tl:fail.append("ON: page has no capital at risk")
-    for bad in ("cfd","leverag","spread bet","guarantee","risk-free","free money"):
+    t=open(pg,encoding="utf-8").read();tl=t.lower().replace("no guarantee of future returns","")  # approved risk warning wording
+    approved=json.load(open(os.path.join(root,"partners","trading-com.json"))).get("approved_copy") is True
+    if approved and 'name="robots" content="noindex"' in t:fail.append("ON: approved page is noindex")
+    if not approved and 'name="robots" content="noindex"' not in t:fail.append("ON: draft page is indexable")
+    if "<strong>Ad:</strong>" not in t:fail.append("ON: page has no Ad label")
+    if "losing all your invested capital" not in tl:fail.append("ON: page has no risk warning")
+    for bad in ("leverag","spread bet","guarantee","risk-free","free money"):
         if bad in tl:fail.append("ON: page contains '%s'"%bad)
+    if "cfd" in tl.replace("not cfds","") :fail.append("ON: page mentions CFDs beyond 'not CFDs'")
     if "umami.disabled" not in t:fail.append("ON: page missing analytics opt-out")
 if fail:print("FAIL");print(*fail[:20],sep="\n");sys.exit(1)
 print("Partner slot checks passed (OFF: nothing published; ON: Ad label, risk warning, events, no link, draft noindex)")

@@ -1,3 +1,32 @@
 {
-  "slots": []
+  "slots": [
+    {
+      "id": "trading-com",
+      "placements": [
+        "home",
+        "app-invest",
+        "guide"
+      ],
+      "ad_label": "Ad",
+      "provider": "Trading.com",
+      "headline": "Invest",
+      "body": "£0 commission on shares and ETFs. *Other fees apply\nCustomer offer: Investing credit of 5% on deposits (up to £5,000 in shares and ETFs). T&Cs apply.\n*0.25% currency conversion fee on trades in a currency different from your account currency. Taxes and levies such as UK Stamp Duty and PTM Levy may apply. Minimum deposit £50.",
+      "risk": "Risk warning: Investing in shares involves risks. The value of your investments may increase and decrease and this may result in losing all your invested capital. Any references to past performance are no guarantee of future returns or future performance.",
+      "company": "Trading.com Markets UK Limited operates under the trading name trading.com. Authorised and regulated by the Financial Conduct Authority (FRN 705428). Incorporated in England and Wales (no. 09436004), registered address: Coppergate House, 10 Whites Row, Spitalfields, London, E1 7NF.",
+      "commission": "Ad: Money Hunters is paid a commission by Trading.com if you open an account. Not financial advice.",
+      "cta": "Visit provider",
+      "url": "",
+      "utm": {
+        "utm_source": "moneyhunters",
+        "utm_medium": "referral",
+        "utm_campaign": "trading-com-invest"
+      },
+      "events": {
+        "view": "trading-com-view",
+        "click": "trading-com-click"
+      },
+      "guide_url": "/guides/trading-com-invest-account/",
+      "guide_cta": "See full terms and guide"
+    }
+  ]
 }
