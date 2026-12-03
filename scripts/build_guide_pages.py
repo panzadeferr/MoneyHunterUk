@@ -199,7 +199,7 @@ for _p in _bps.enabled_partners():
 <p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / {E(_p['provider'])}</p>
 <h1>{E(_pg['title'])}</h1>
 <p><strong>Ad:</strong> {E(_pg['intro'])}</p>
-<p class="meta">{'Draft page, not approved by the provider yet' if _draft else 'Provider-approved wording'}</p>
+<p class="meta">{'Draft page, not approved by the provider yet' if _draft else 'Wording supplied by Trading.com'}</p>
 {_secs}
 {_riskline}
 {_cta}

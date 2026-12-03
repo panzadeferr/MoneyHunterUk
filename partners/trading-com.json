@@ -22,16 +22,16 @@
   "card": {
     "ad_label": "Ad",
     "headline": "Invest",
-    "body": "£0 commission on shares and ETFs. *Other fees apply\nCustomer offer: Investing credit of 5% on deposits (up to £5,000 in shares and ETFs). T&Cs apply.\n*0.25% currency conversion fee on trades in a currency different from your account currency. Taxes and levies such as UK Stamp Duty and PTM Levy may apply. Minimum deposit £50.",
+    "body": "£0 commission on shares and ETFs. *Other fees apply.\nCustomer offer: Investing credit of 5% on deposits (up to £5,000 in shares and ETFs). T&Cs apply.\nNo custody fees, no withdrawal fees and no inactivity fees apply to the Trading.com Investment Account. A 0.25% currency conversion fee applies when trading securities in a currency different from your account currency. Government taxes and levies, including UK Stamp Duty and PTM Levy where applicable, may also apply.\nThe minimum deposit for the Investment Account is £50.",
     "risk": "Risk warning: Investing in shares involves risks. The value of your investments may increase and decrease and this may result in losing all your invested capital. Any references to past performance are no guarantee of future returns or future performance.",
-    "company": "Trading.com Markets UK Limited operates under the trading name trading.com. Authorised and regulated by the Financial Conduct Authority (FRN 705428). Incorporated in England and Wales (no. 09436004), registered address: Coppergate House, 10 Whites Row, Spitalfields, London, E1 7NF.",
+    "company": "Trading.com Markets UK Limited operates under the trading name trading.com. © 2026 Trading.com. All rights reserved. Trading.com Markets UK Limited is authorised and regulated by the Financial Conduct Authority (FRN 705428). Trading.com Markets UK Limited is incorporated in England and Wales (no. 09436004) with the following registered address: Coppergate House, 10 Whites Row, Spitalfields, London, E1 7NF.",
     "commission": "Ad: Money Hunters is paid a commission by Trading.com if you open an account. Not financial advice.",
     "cta": "Visit provider",
     "guide_cta": "See full terms and guide"
   },
   "page": {
     "title": "Trading.com Invest: what it is, what it costs, what to watch",
-    "intro": "this page contains an affiliate link. Money Hunters is paid a commission by Trading.com if you open an account. Investing involves risk. Not financial advice.",
+    "intro": "Money Hunters is paid a commission by Trading.com if you open an account. Investing involves risk. Not financial advice.",
     "risk_in_sections": true,
     "sections": [
       {
@@ -66,7 +66,7 @@
       }
     ],
     "footer": [
-      "Trading.com Markets UK Limited operates under the trading name trading.com. Authorised and regulated by the Financial Conduct Authority (FRN 705428). Incorporated in England and Wales (no. 09436004), registered address: Coppergate House, 10 Whites Row, Spitalfields, London, E1 7NF.",
+      "Trading.com Markets UK Limited operates under the trading name trading.com. © 2026 Trading.com. All rights reserved. Trading.com Markets UK Limited is authorised and regulated by the Financial Conduct Authority (FRN 705428). Trading.com Markets UK Limited is incorporated in England and Wales (no. 09436004) with the following registered address: Coppergate House, 10 Whites Row, Spitalfields, London, E1 7NF.",
       "Source: Trading.com Compliance, wording supplied 27 Nov 2026. Last checked date: 27/11/2026. Money Hunters UK is not FCA authorised and gives no financial advice."
     ]
   }
