@@ -44,6 +44,8 @@ def slots_json(force=()):
             "headline": c["headline"],
             "body": c["body"],
             "risk": c["risk"],
+            "company": c.get("company", ""),
+            "commission": c.get("commission", ""),
             "cta": c["cta"],
             "url": p.get("referral_url", ""),
             "utm": p.get("utm", {}),

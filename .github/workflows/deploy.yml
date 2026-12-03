@@ -137,8 +137,11 @@ jobs:
       - name: Moved pages redirect
         run: python3 tests/check_redirects.py
 
-      - name: Partner slots off unless flagged
+      - name: Partner slots (flag, wording, labels)
         run: python3 tests/check_partner_slots.py
+
+      - name: Trading.com wording locked
+        run: python3 tests/check_trading.py
 
       - name: All tests passed
         run: echo "✅ All checks passed — deploying..."

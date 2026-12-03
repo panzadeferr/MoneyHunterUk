@@ -8309,8 +8309,9 @@ window.mhRenderPartnerSlots=function(placement,containerId){
         var t=document.createElement('div');t.style.cssText='font-weight:700;margin-bottom:4px';
         var ad=document.createElement('span');ad.textContent=s.ad_label||'Ad';ad.style.cssText='font-size:10px;font-weight:800;border:1px solid currentColor;border-radius:4px;padding:0 5px;margin-right:8px;vertical-align:middle';
         t.appendChild(ad);t.appendChild(document.createTextNode(s.provider+' · '+s.headline));c.appendChild(t);
-        var b=document.createElement('div');b.textContent=s.body;c.appendChild(b);
+        var b=document.createElement('div');b.style.whiteSpace='pre-line';b.textContent=s.body;c.appendChild(b);
         var r=document.createElement('div');r.style.cssText='margin-top:6px;font-weight:600';r.textContent=s.risk;c.appendChild(r);
+        [s.company,s.commission].forEach(function(x){if(!x)return;var q=document.createElement('div');q.style.cssText='margin-top:6px;font-size:11px;opacity:.8';q.textContent=x;c.appendChild(q)});
         var row=document.createElement('div');row.style.cssText='margin-top:10px;display:flex;gap:12px;flex-wrap:wrap';
         if(s.url){
           var a=document.createElement('a');a.textContent=s.cta;a.target='_blank';a.rel='sponsored nofollow noopener';
