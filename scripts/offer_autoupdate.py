@@ -232,6 +232,8 @@ def write_report(observations, state, current_amounts, today):
             verdict = "error"
         elif o.get("matched"):
             verdict = "matched"
+        elif not o.get("amounts"):
+            verdict = "error"  # page loaded but shows no £ amount (JavaScript page): cannot judge, not a difference
         else:
             verdict = "differs"
         counts[verdict] += 1
