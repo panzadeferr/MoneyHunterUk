@@ -3321,7 +3321,7 @@ body.light #gameReturn{color:#fff}
         </div>
 
         <!-- Filter pills -->
-        <div id="partnerSlotApp" style="display:none"></div>
+        <div id="partnerSlotApp"></div>
         <div class="filter-pills" id="filterPills">
           <button class="pill active" data-cat="all" onclick="setFilter('all')">All</button>
           <button class="pill" data-cat="bank" onclick="setFilter('bank')">🏦 Bank</button>
@@ -7017,7 +7017,7 @@ function initTheme() {
 
     function setFilter(cat) {
       currentFilter = cat;
-      (function(){var b=document.getElementById('partnerSlotApp');if(b)b.style.display=(cat==='invest')?'block':'none'})();
+      (function(){var b=document.getElementById('partnerSlotApp');if(b)b.style.display=(cat==='invest'||cat==='all')?'block':'none'})();
       // Update pills
       document.querySelectorAll('.pill').forEach(p => {
         p.classList.toggle('active', p.dataset.cat === cat);
@@ -8304,32 +8304,44 @@ window.mhRenderPartnerSlots=function(placement,containerId){
     fetch('/data/partner-slots.json?v='+Date.now()).then(function(r){return r.ok?r.json():{slots:[]}}).then(function(d){
       box.textContent='';
       (d.slots||[]).filter(function(s){return (s.placements||[]).indexOf(placement)>-1}).forEach(function(s){
-        var c=document.createElement('div');
-        c.style.cssText='border:1px solid rgba(128,128,128,.35);border-radius:14px;padding:14px;margin:0 0 12px;font-size:13px;line-height:1.5';
-        var t=document.createElement('div');t.style.cssText='font-weight:700;margin-bottom:4px';
-        var ad=document.createElement('span');ad.textContent=s.ad_label||'Ad';ad.style.cssText='font-size:12px;font-weight:800;border:1px solid currentColor;border-radius:4px;padding:0 5px;margin-right:8px;vertical-align:middle';
-        t.appendChild(ad);t.appendChild(document.createTextNode(s.provider+' · '+s.headline));c.appendChild(t);
-        var b=document.createElement('div');b.style.whiteSpace='pre-line';b.textContent=s.body;c.appendChild(b);
-        var r=document.createElement('div');r.style.cssText='margin-top:6px;font-weight:600';r.textContent=s.risk;c.appendChild(r);
-        [s.company,s.commission].forEach(function(x){if(!x)return;var q=document.createElement('div');q.style.cssText='margin-top:6px;font-size:12px;opacity:.9';q.textContent=x;c.appendChild(q)});
-        var row=document.createElement('div');row.style.cssText='margin-top:10px;display:flex;gap:12px;flex-wrap:wrap';
+        var c=document.createElement('article');c.className='offer-card offer-card-featured';
+        var bd=document.createElement('div');bd.className='offer-featured-badge';bd.textContent=(s.tag||'Featured')+' · '+(s.ad_label||'Ad');c.appendChild(bd);
+        var top=document.createElement('div');top.className='offer-card-top';
+        if(s.logo){var lg=document.createElement('div');lg.className='offer-logo';lg.style.background='#0f172a';var im=document.createElement('img');im.src=s.logo;im.alt='';lg.appendChild(im);top.appendChild(lg)}
+        var mid=document.createElement('div');mid.style.cssText='min-width:0;flex:1';
+        var cl=document.createElement('div');cl.className='offer-cat-label';cl.textContent=s.cat||'';mid.appendChild(cl);
+        var h=document.createElement('h3');h.className='offer-name';h.style.margin='2px 0 3px';h.appendChild(document.createTextNode(s.provider+' '));
+        var ad=document.createElement('span');ad.className='ad-pill';ad.style.fontSize='12px';ad.textContent=s.ad_label||'Ad';h.appendChild(ad);mid.appendChild(h);
+        var ef=document.createElement('div');ef.className='offer-effort';ef.textContent=s.sub||'';mid.appendChild(ef);top.appendChild(mid);
+        var rt=document.createElement('div');rt.style.cssText='display:flex;flex-direction:column;align-items:flex-end;gap:5px;flex-shrink:0;min-width:80px';
+        var rw=document.createElement('div');rw.className='reward';rw.style.whiteSpace='nowrap';rw.appendChild(document.createTextNode(s.reward||''));var mt=document.createElement('div');mt.style.cssText='font-size:11px;font-weight:700;opacity:.85;margin-top:2px';mt.textContent='Details ▾';rw.appendChild(mt);rt.appendChild(rw);
+        top.appendChild(rt);c.appendChild(top);var hd=top;hd.style.cursor='pointer';hd.setAttribute('role','button');hd.setAttribute('tabindex','0');hd.setAttribute('aria-expanded','false');
+        var txt=document.createElement('div');txt.style.cssText='display:none;padding:4px 14px 14px;font-size:13px;line-height:1.5';
+        function line(t,css){if(!t)return;var q=document.createElement('div');q.style.cssText=css||'margin-top:8px';q.textContent=t;txt.appendChild(q)}
+        line(s.body,'white-space:pre-line');
+        line(s.risk,'margin-top:10px;font-weight:700');
+        line(s.company,'margin-top:10px;font-size:12px;opacity:.9');
+        line(s.commission,'margin-top:8px;font-size:12px;opacity:.9');
+        if(s.guide_url){var g=document.createElement('a');g.href=s.guide_url;g.textContent=s.guide_cta||'Guide';g.style.cssText='display:inline-block;margin-top:10px;font-weight:700;color:var(--g)';txt.appendChild(g)}
+        c.appendChild(txt);
+        var open=false;function tog(){open=!open;txt.style.display=open?'block':'none';mt.textContent=open?'Hide ▴':'Details ▾';hd.setAttribute('aria-expanded',open?'true':'false')}
+        hd.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))return;tog()});
+        hd.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tog()}});
         if(s.url){
           var a=document.createElement('a');a.textContent=s.cta;a.target='_blank';a.rel='sponsored nofollow noopener';
           try{var u=new URL(s.url);Object.keys(s.utm||{}).forEach(function(k){u.searchParams.set(k,s.utm[k])});u.searchParams.set('utm_content',placement);a.href=u.toString();}catch(e){a.href=s.url}
-          a.style.fontWeight='700';
+          a.style.cssText='display:inline-block;margin-top:10px;font-weight:700';
           a.addEventListener('click',function(){if(window.mhTrack)mhTrack(s.events.click,{placement:placement})});
-          row.appendChild(a);
+          txt.appendChild(a);
         }
-        if(s.guide_url){var g=document.createElement('a');g.textContent=s.guide_cta;g.href=s.guide_url;row.appendChild(g);}
-        c.appendChild(row);box.appendChild(c);
+        box.appendChild(c);
         var fired=false;
         function view(){if(fired)return;fired=true;if(window.mhTrack)mhTrack(s.events.view,{placement:placement})}
         if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){view();io.disconnect()}})});io.observe(c)}else{view()}
       });
     }).catch(function(){});
   }catch(e){}
-};
-</script>
+};</script>
 <script>window.mhRenderPartnerSlots("app-invest","partnerSlotApp");</script>
 </body>
 </html>
