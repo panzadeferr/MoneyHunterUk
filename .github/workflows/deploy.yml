@@ -183,6 +183,8 @@ jobs:
           cp play/og.png _site/play/og.png
           mkdir -p _site/game
           cp game/index.html _site/game/index.html
+          mkdir -p _site/after-christmas
+          cp after-christmas/index.html _site/after-christmas/index.html
           mkdir -p _site/beat
           cp beat/index.html _site/beat/index.html
           mkdir -p _site/shots
