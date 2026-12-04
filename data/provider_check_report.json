@@ -5,7 +5,7 @@
   "matched": 15,
   "differs": 12,
   "gone": 2,
-  "error": 27
+  "error": 21
  },
  "no_provider_page": [
   "Airtime",
@@ -44,13 +44,6 @@
   "iFAST Global Bank"
  ],
  "checked": [
-  {
-   "provider": "Asda",
-   "our_amount": "£2.50",
-   "page_amounts": [],
-   "verdict": "error",
-   "url": "https://groceries.asda.com/deals/fresh-food"
-  },
   {
    "provider": "Barclays",
    "our_amount": "£300",
@@ -116,7 +109,6 @@
    "provider": "Community Fibre",
    "our_amount": "£100",
    "page_amounts": [
-    20.0,
     300.0
    ],
    "verdict": "differs",
@@ -145,13 +137,6 @@
    ],
    "verdict": "differs",
    "url": "https://www.currensea.com/"
-  },
-  {
-   "provider": "Custard",
-   "our_amount": "£1",
-   "page_amounts": [],
-   "verdict": "error",
-   "url": "https://www.custard.co.uk/"
   },
   {
    "provider": "Deliveroo",
@@ -207,7 +192,7 @@
   },
   {
    "provider": "Gohenry",
-   "our_amount": "£20",
+   "our_amount": "£10",
    "page_amounts": [],
    "verdict": "error",
    "url": "https://www.gohenry.com/uk/"
@@ -272,7 +257,7 @@
   },
   {
    "provider": "Klarna",
-   "our_amount": "£10",
+   "our_amount": "Varies",
    "page_amounts": [],
    "verdict": "error",
    "url": "https://www.klarna.com/uk/"
@@ -283,13 +268,6 @@
    "page_amounts": [],
    "verdict": "error",
    "url": "https://www.lloydsbank.com/current-accounts/switch.html"
-  },
-  {
-   "provider": "Measure (msr)",
-   "our_amount": "£10",
-   "page_amounts": [],
-   "verdict": "error",
-   "url": "https://themsr.app/"
   },
   {
    "provider": "Monzo",
@@ -369,13 +347,6 @@
    "url": "https://www.roostermoney.com/"
   },
   {
-   "provider": "Sainsbury's",
-   "our_amount": "£3.50",
-   "page_amounts": [],
-   "verdict": "error",
-   "url": "https://www.sainsburys.co.uk/meal-deal"
-  },
-  {
    "provider": "Sky",
    "our_amount": "£100",
    "page_amounts": [],
@@ -415,13 +386,6 @@
    "url": "https://www.talktalk.co.uk/"
   },
   {
-   "provider": "Tesco",
-   "our_amount": "£7.00",
-   "page_amounts": [],
-   "verdict": "error",
-   "url": "https://www.tesco.com/groceries/en-GB/shop/fresh-food/all"
-  },
-  {
    "provider": "Three Mobile",
    "our_amount": "Up to £80",
    "page_amounts": [
@@ -447,6 +411,7 @@
    "provider": "Tide",
    "our_amount": "£100",
    "page_amounts": [
+    11.0,
     24.99,
     100.0,
     200.0
@@ -518,7 +483,7 @@
   },
   {
    "provider": "Voxi",
-   "our_amount": "£20",
+   "our_amount": "Up to £20",
    "page_amounts": [],
    "verdict": "error",
    "url": "https://www.voxi.co.uk/"
@@ -552,13 +517,6 @@
    ],
    "verdict": "differs",
    "url": "https://www.yonder.co.uk/"
-  },
-  {
-   "provider": "Youfibre",
-   "our_amount": "Up to £100",
-   "page_amounts": [],
-   "verdict": "error",
-   "url": "https://www.youfibre.com/"
   },
   {
    "provider": "Yougov",

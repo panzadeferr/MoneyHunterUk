@@ -1,1 +1,14 @@
-[]
+[
+ {
+  "key": "communityfibre",
+  "source_url": "https://www.communityfibre.co.uk/",
+  "observed_at": "2026-12-04",
+  "kind": "amount",
+  "field": "amount_override",
+  "before": "£100",
+  "after": "£300",
+  "pct": 200.0,
+  "decision": "queue",
+  "reason": "amount read from provider page, change 200.0% is over the 30% limit"
+ }
+]
