@@ -1,7 +1,7 @@
 """Partner ad slots (Trading.com): switched OFF by default and invisible when off.
 OFF (repo state): data/partner-slots.json is empty, no partner page, and no deployable file mentions the partner.
 ON  (simulated in a temp dir): the slot is labelled Ad, carries a risk warning and the two event names,
-no link is present until a referral URL is supplied, the draft page is noindex, and no leveraged-product wording appears.
+no link is present until a referral URL is supplied, an unapproved draft page is noindex (an approved one is indexable), and no leveraged-product wording appears.
 Run: python3 tests/check_partner_slots.py"""
 import json,os,re,subprocess,sys,tempfile
 root=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..")
@@ -59,4 +59,4 @@ else:
     if "cfd" in tl.replace("not cfds","") :fail.append("ON: page mentions CFDs beyond 'not CFDs'")
     if "umami.disabled" not in t:fail.append("ON: page missing analytics opt-out")
 if fail:print("FAIL");print(*fail[:20],sep="\n");sys.exit(1)
-print("Partner slot checks passed (OFF: nothing published; ON: Ad label, risk warning, events, no link, draft noindex)")
+print("Partner slot checks passed (OFF: nothing published when flag off; ON: Ad label, risk warning, events, no link; draft noindex unless approved)")
