@@ -1,11 +1,11 @@
 {
  "_doc": "Report only. Written by scripts/offer_autoupdate.py on each scraper run. Never edits offers.",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "counts": {
   "matched": 15,
-  "differs": 12,
+  "differs": 13,
   "gone": 2,
-  "error": 21
+  "error": 20
  },
  "no_provider_page": [
   "Airtime",
@@ -84,7 +84,7 @@
     100.0,
     150.0,
     400.0,
-    3447773.0
+    3450786.0
    ],
    "verdict": "matched",
    "url": "https://www.cashback.co.uk/"
@@ -258,8 +258,11 @@
   {
    "provider": "Klarna",
    "our_amount": "Varies",
-   "page_amounts": [],
-   "verdict": "error",
+   "page_amounts": [
+    5.0,
+    5000.0
+   ],
+   "verdict": "differs",
    "url": "https://www.klarna.com/uk/"
   },
   {
