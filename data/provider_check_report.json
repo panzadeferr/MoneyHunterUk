@@ -258,8 +258,11 @@
   {
    "provider": "Klarna",
    "our_amount": "Varies",
-   "page_amounts": [],
-   "verdict": "error",
+   "page_amounts": [
+    5.0,
+    5000.0
+   ],
+   "verdict": "differs",
    "url": "https://www.klarna.com/uk/"
   },
   {
@@ -512,10 +515,8 @@
   {
    "provider": "Yonder",
    "our_amount": "1 extra month",
-   "page_amounts": [
-    5990.0
-   ],
-   "verdict": "differs",
+   "page_amounts": [],
+   "verdict": "error",
    "url": "https://www.yonder.co.uk/"
   },
   {
