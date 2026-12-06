@@ -1,6 +1,6 @@
 {
  "_doc": "Report only. Written by scripts/offer_autoupdate.py on each scraper run. Never edits offers.",
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "counts": {
   "matched": 15,
   "differs": 12,
