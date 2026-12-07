@@ -146,7 +146,7 @@
      "existing_guide": "guide-bankswitch",
      "status": "written",
      "read_minutes": 6,
-     "reviewed": "2026-10-11",
+     "reviewed": "2026-12-07",
      "body": [
       {
        "type": "p",
@@ -206,7 +206,7 @@
       },
       {
        "type": "table",
-       "caption": "Conditions as shown on the Money Hunters bank switch page. Check each bank's own page before you apply.",
+       "caption": "Conditions as shown on the Money Hunters bank switch page. Bank names link to each bank's own site (verified links only). Rows marked needs re-check were last checked more than 14 days before 7 December 2026. Check each bank's own page before you apply.",
        "head": [
         "Bank",
         "Bonus",
@@ -220,65 +220,69 @@
          "up to £300",
          "3 active direct debits moved, £2,000 paid in, 10 debit card payments a month",
          "Not open if you held a Barclays current account on or before 1 Oct 2026",
-         "Page checked 2 Nov 2026"
+         "Checked 7 December 2026"
         ],
         [
          "Santander",
          "£240",
          "2 qualifying household direct debits, £1,500 paid in, £200 in a Regular Saver within 60 days",
          "Switch on or after 27 Oct 2026, completed within 60 days",
-         "Checked 1 Nov 2026"
+         "Checked 7 December 2026"
         ],
         [
          "HSBC",
          "£220",
          "2 direct debits, £2,000 paid in, £500 debit card spend, switch within 60 days",
-         "Limited time, no end date shown",
-         "Page checked 2 Nov 2026"
+         "Ends 10 Dec 2026",
+         "Checked 7 December 2026"
         ],
         [
          "first direct",
          "£175",
          "See first direct's own page for pay-in conditions",
          "Offer ends 11 Dec 2026",
-         "Page checked 2 Nov 2026"
+         "Page checked 2 Nov 2026 · Needs re-check"
         ],
         [
          "Lloyds / Club Lloyds",
          "£200",
          "At least 3 active direct debits moved",
-         "Open 17 Sep 2026 to 9 Dec 2026, start the switch by 9 Dec 2026",
-         "Checked 21 Nov 2026"
+         "Open 17 Sep 2026 to 9 Dec 2026, start the switch by 9 Dec 2026 (Lloyds page, checked 4 Dec 2026)",
+         "Checked 4 December 2026"
         ],
         [
          "NatWest",
          "£200",
          "£1,250 paid in and log in to the app",
          "Limited time, no end date shown",
-         "Page checked 2 Nov 2026"
+         "Checked 7 December 2026"
         ],
         [
-         "Royal Bank of Scotland",
+         "Royal Bank of Scotland · No verified page yet",
          "£200",
          "£1,250 paid in and log in to the app",
          "Limited time, no end date shown",
-         "Page checked 2 Nov 2026"
+         "Page checked 2 Nov 2026 · Needs re-check"
         ],
         [
          "Nationwide FlexDirect",
          "£175",
          "Full CASS switch from a non-Nationwide, non-Virgin Money account",
          "Limited time, no end date shown",
-         "Page checked 2 Nov 2026"
+         "Checked 7 December 2026"
         ],
         [
          "Co-operative Bank",
          "£200 (£125 + 3 x £25)",
          "£1,500 deposited, 5 debit card payments, 2 active direct debits, online or mobile banking",
          "Switch applications from 16 Nov 2026",
-         "Checked 20 Nov 2026"
+         "Checked 7 December 2026"
         ]
        ]
+      },
+      {
+       "type": "warn",
+       "text": "Several offers end this week: HSBC on 10 December 2026, first direct on 11 December 2026, and Lloyds needs the switch started by 9 December 2026. Check each bank's own page for the exact terms before you apply."
       },
       {
        "type": "tip",
@@ -289,7 +293,37 @@
       "https://www.currentaccountswitch.co.uk/",
       "https://moneyhunters.co.uk/bank-switch.html"
      ],
-     "question_count": 7
+     "question_count": 7,
+     "seo_title": "Bank switch bonuses UK: the rules (2026)",
+     "seo_description": "The rules behind UK bank switch bonuses: pay-in minimums, active Direct Debits, eligibility windows, clawbacks and the current offers, checked and dated.",
+     "faq": [
+      {
+       "q": "Are bank switch bonuses legitimate?",
+       "a": "Yes. Banks pay bonuses because they are competing for customers. The catch is the rules: miss one condition and the bonus is not paid."
+      },
+      {
+       "q": "What are the usual conditions?",
+       "a": "Usually a full CASS switch by a deadline, a minimum pay-in from an external account, a set number of active Direct Debits, and not having held an account with that bank group recently. Some offers also require app logins, debit card use or keeping the account open."
+      },
+      {
+       "q": "Can a bank take the bonus back?",
+       "a": "Some can. Look for words like “reclaim” or “withdraw the payment” in the small print: some offers let the bank take the bonus back if you close the account within a set time."
+      },
+      {
+       "q": "Does switching affect your credit file?",
+       "a": "Many current account applications involve a hard credit search, especially with an overdraft. A few spaced-out switches are fine for most people, but avoid stacking applications before a mortgage or big loan."
+      }
+     ],
+     "table_links": {
+      "Barclays": "https://www.barclays.co.uk/current-accounts/switch-offer/",
+      "Santander": "https://www.santander.co.uk/personal/support/current-accounts/eligible-to-switch",
+      "HSBC": "https://www.hsbc.co.uk/current-accounts/switching-to-hsbc/",
+      "first direct": "https://www.firstdirect.com/banking/switching-bank-accounts/",
+      "Lloyds / Club Lloyds": "https://www.lloydsbank.com/current-accounts/switch.html",
+      "NatWest": "https://www.natwest.com/current-accounts.html",
+      "Nationwide FlexDirect": "https://www.nationwide.co.uk/current-accounts/flexdirect",
+      "Co-operative Bank": "https://www.co-operativebank.co.uk/products/bank-accounts/switch-offer/"
+     }
     },
     {
      "id": "pb-bank-direct-debits",

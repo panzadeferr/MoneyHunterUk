@@ -71,7 +71,16 @@ def render_body(body):
         elif t=="warn":o.append(f'<div class="box warn"><div class="lbl">Watch out</div><p>{E(b["text"])}</p></div>')
         elif t=="table":
             head="".join(f"<th>{E(h)}</th>" for h in b["head"])
-            rows="".join("<tr>"+"".join(f"<td>{E(c)}</td>" for c in r)+"</tr>" for r in b["rows"])
+            def cell(c,ci):
+                x=str(c);note=""
+                m=re.match(r"^(.*?) · (Needs re-check|No verified page yet)$",x)
+                if m:x,note=m.group(1),m.group(2)
+                x=E(x)
+                href=(a.get("table_links") or {}).get(str(c).split(" · ")[0]) if ci==0 else None
+                if href:x=f'<a href="{E(href)}" rel="noopener" target="_blank">{x}</a>'
+                if note:x+=("<br>" if note=="Needs re-check" else " ")+f'<span class="stale">{E(note)}</span>'
+                return x
+            rows="".join("<tr>"+"".join(f"<td>{cell(c,ci)}</td>" for ci,c in enumerate(r))+"</tr>" for r in b["rows"])
             cap=f"<caption>{E(b['caption'])}</caption>" if b.get("caption") else ""
             o.append(f'<div class="tablewrap"><table>{cap}<thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>')
         else:raise SystemExit("unknown block type "+t)
@@ -88,8 +97,15 @@ def w(path,txt):
     full=os.path.join(out,path);os.makedirs(os.path.dirname(full),exist_ok=True);open(full,"w",encoding="utf-8").write(txt)
 for c,a,s in pages:
     url=f"{SITE}/guides/{s}/"
-    desc=a["summary"]
-    ld=json.dumps({"@context":"https://schema.org","@type":"Article","headline":a["title"],"description":desc,"dateModified":a["reviewed"],"mainEntityOfPage":url,"author":{"@type":"Organization","name":"Money Hunters UK"},"publisher":{"@type":"Organization","name":"Money Hunters UK"}},ensure_ascii=False)
+    desc=a.get("seo_description") or a["summary"]
+    ttl=a.get("seo_title") or a["title"]
+    ld=json.dumps({"@context":"https://schema.org","@type":"Article","headline":ttl,"description":desc,"dateModified":a["reviewed"],"mainEntityOfPage":url,"author":{"@type":"Organization","name":"Money Hunters UK"},"publisher":{"@type":"Organization","name":"Money Hunters UK"}},ensure_ascii=False)
+    faq=a.get("faq") or []
+    FAQHTML="";FAQLD=""
+    if faq:
+        FAQHTML="\n<h2>FAQ</h2>\n<dl>\n"+"\n".join(f"<dt>{E(q['q'])}</dt><dd>{E(q['a'])}</dd>" for q in faq)+"\n</dl>"
+        FAQLD='\n<script type="application/ld+json">'+json.dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q["q"],"acceptedAnswer":{"@type":"Answer","text":q["a"]}} for q in faq]},ensure_ascii=False)+"</script>"
+    STALECSS=".stale{color:var(--warn);font-weight:700;font-size:12px;letter-spacing:.03em;text-transform:uppercase}" if any(re.search(r" · (Needs re-check|No verified page yet)$",str(c)) for b in a["body"] if b["type"]=="table" for r in b["rows"] for c in r) else ""
     rel=[x for x in c["articles"] if x["id"]!=a["id"] and x.get("body")][:4]
     relhtml="".join(f'<a href="/guides/{slugs[x["id"]]}/">{E(x["title"])}<span>{E(x["summary"])}</span></a>' for x in rel)
     def short(u):return re.sub(r"^https?://(www\.)?","",u)
@@ -102,29 +118,29 @@ for c,a,s in pages:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{E(a['title'])} | Money Hunters UK</title>
+<title>{E(ttl)} | Money Hunters UK</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{url}">
 <meta name="theme-color" content="#080b10">
 <meta property="og:type" content="article">
-<meta property="og:title" content="{E(a['title'])}">
+<meta property="og:title" content="{E(ttl)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{url}">
 <link rel="icon" type="image/png" href="/icon-192.png">
 {HEAD_FONTS}
-<style>{CSS}</style>
-<script type="application/ld+json">{ld}</script>
+<style>{CSS}{STALECSS}</style>
+<script type="application/ld+json">{ld}</script>{FAQLD}
 {UMAMI}
 </head>
 <body>
 {NAV_PLAIN if a.get('no_offers') else NAV}
 <main class="wrap">
 <p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / {E(c['title'])}</p>
-<h1>{E(a['title'])}</h1>
+<h1>{E(ttl)}</h1>
 <p class="lede">{E(desc)}</p>
 <p class="meta">{E(c['title'])} · {a['read_minutes']} min read · Last reviewed {nice(a['reviewed'])}</p>
 {render_body(a['body'])}
-{CTA}
+{CTA}{FAQHTML}
 <h2>Sources</h2>
 <ul class="src">{srcs}</ul>
 {"" if a.get("no_offers") else NEWS}
