@@ -20,12 +20,8 @@
       "reward": "5% investing credit",
       "commission": "Ad: Money Hunters is paid a commission by Trading.com if you open an account. Not financial advice.",
       "cta": "Visit provider",
-      "url": "",
-      "utm": {
-        "utm_source": "moneyhunters",
-        "utm_medium": "referral",
-        "utm_campaign": "trading-com-invest"
-      },
+      "url": "https://partners.trading.com/click?campaign_id=3&ref_id=312",
+      "utm": {},
       "events": {
         "view": "trading-com-view",
         "click": "trading-com-click"

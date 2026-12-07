@@ -8331,7 +8331,7 @@ window.mhRenderPartnerSlots=function(placement,containerId){
         hd.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tog()}});
         if(s.url){
           var a=document.createElement('a');a.textContent=s.cta;a.target='_blank';a.rel='sponsored nofollow noopener';
-          try{var u=new URL(s.url);Object.keys(s.utm||{}).forEach(function(k){u.searchParams.set(k,s.utm[k])});u.searchParams.set('utm_content',placement);a.href=u.toString();}catch(e){a.href=s.url}
+          a.href=s.url;if(s.utm&&Object.keys(s.utm).length){try{var u=new URL(s.url);Object.keys(s.utm).forEach(function(k){u.searchParams.set(k,s.utm[k])});u.searchParams.set('utm_content',placement);a.href=u.toString();}catch(e){}}
           a.style.cssText='display:inline-block;margin-top:10px;font-weight:700';
           a.addEventListener('click',function(){if(window.mhTrack)mhTrack(s.events.click,{placement:placement})});
           txt.appendChild(a);
