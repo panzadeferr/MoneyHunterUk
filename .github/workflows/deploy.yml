@@ -187,6 +187,8 @@ jobs:
           cp after-christmas/index.html _site/after-christmas/index.html
           mkdir -p _site/beat
           cp beat/index.html _site/beat/index.html
+          mkdir -p _site/scam-spotter
+          cp scam-spotter/index.html scam-spotter/og.png _site/scam-spotter/
           mkdir -p _site/shots
           cp shots/*.webp _site/shots/
 
