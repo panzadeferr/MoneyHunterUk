@@ -216,120 +216,72 @@
        ],
        "rows": [
         [
-         {
-          "text": "Barclays",
-          "href": "https://www.barclays.co.uk/current-accounts/switch-offer/"
-         },
+         "Barclays",
          "up to £300",
          "3 active direct debits moved, £2,000 paid in, 10 debit card payments a month",
          "Not open if you held a Barclays current account on or before 1 Oct 2026",
-         {
-          "text": "Checked 7 December 2026"
-         }
+         "Checked 7 December 2026"
         ],
         [
-         {
-          "text": "Santander",
-          "href": "https://www.santander.co.uk/personal/support/current-accounts/eligible-to-switch"
-         },
+         "Santander",
          "£240",
          "2 qualifying household direct debits, £1,500 paid in, £200 in a Regular Saver within 60 days",
          "Switch on or after 27 Oct 2026, completed within 60 days",
-         {
-          "text": "Checked 7 December 2026"
-         }
+         "Checked 7 December 2026"
         ],
         [
-         {
-          "text": "HSBC",
-          "href": "https://www.hsbc.co.uk/current-accounts/switching-to-hsbc/"
-         },
+         "HSBC",
          "£220",
          "2 direct debits, £2,000 paid in, £500 debit card spend, switch within 60 days",
          "Ends 10 Dec 2026",
-         {
-          "text": "Checked 7 December 2026"
-         }
+         "Checked 7 December 2026"
         ],
         [
-         {
-          "text": "first direct",
-          "href": "https://www.firstdirect.com/banking/switching-bank-accounts/"
-         },
+         "first direct",
          "£175",
          "See first direct's own page for pay-in conditions",
          "Offer ends 11 Dec 2026",
-         {
-          "text": "Page checked 2 Nov 2026",
-          "flag": "Needs re-check"
-         }
+         "Page checked 2 Nov 2026 · Needs re-check"
         ],
         [
-         {
-          "text": "Lloyds / Club Lloyds",
-          "href": "https://www.lloydsbank.com/current-accounts/switch.html"
-         },
+         "Lloyds / Club Lloyds",
          "£200",
          "At least 3 active direct debits moved",
          "Open 17 Sep 2026 to 9 Dec 2026, start the switch by 9 Dec 2026 (Lloyds page, checked 4 Dec 2026)",
-         {
-          "text": "Checked 21 November 2026",
-          "flag": "Needs re-check"
-         }
+         "Checked 4 December 2026"
         ],
         [
-         {
-          "text": "NatWest",
-          "href": "https://www.natwest.com/current-accounts.html"
-         },
+         "NatWest",
          "£200",
          "£1,250 paid in and log in to the app",
          "Limited time, no end date shown",
-         {
-          "text": "Checked 7 December 2026"
-         }
+         "Checked 7 December 2026"
         ],
         [
-         {
-          "text": "Royal Bank of Scotland",
-          "note": "No verified page yet"
-         },
+         "Royal Bank of Scotland · No verified page yet",
          "£200",
          "£1,250 paid in and log in to the app",
          "Limited time, no end date shown",
-         {
-          "text": "Page checked 2 Nov 2026",
-          "flag": "Needs re-check"
-         }
+         "Page checked 2 Nov 2026 · Needs re-check"
         ],
         [
-         {
-          "text": "Nationwide FlexDirect",
-          "href": "https://www.nationwide.co.uk/current-accounts/flexdirect"
-         },
+         "Nationwide FlexDirect",
          "£175",
          "Full CASS switch from a non-Nationwide, non-Virgin Money account",
          "Limited time, no end date shown",
-         {
-          "text": "Checked 7 December 2026"
-         }
+         "Checked 7 December 2026"
         ],
         [
-         {
-          "text": "Co-operative Bank",
-          "href": "https://www.co-operativebank.co.uk/products/bank-accounts/switch-offer/"
-         },
+         "Co-operative Bank",
          "£200 (£125 + 3 x £25)",
          "£1,500 deposited, 5 debit card payments, 2 active direct debits, online or mobile banking",
          "Switch applications from 16 Nov 2026",
-         {
-          "text": "Checked 7 December 2026"
-         }
+         "Checked 7 December 2026"
         ]
        ]
       },
       {
-       "type": "soon",
+       "type": "warn",
        "text": "Several offers end this week: HSBC on 10 December 2026, first direct on 11 December 2026, and Lloyds needs the switch started by 9 December 2026. Check each bank's own page for the exact terms before you apply."
       },
       {
@@ -361,7 +313,17 @@
        "q": "Does switching affect your credit file?",
        "a": "Many current account applications involve a hard credit search, especially with an overdraft. A few spaced-out switches are fine for most people, but avoid stacking applications before a mortgage or big loan."
       }
-     ]
+     ],
+     "table_links": {
+      "Barclays": "https://www.barclays.co.uk/current-accounts/switch-offer/",
+      "Santander": "https://www.santander.co.uk/personal/support/current-accounts/eligible-to-switch",
+      "HSBC": "https://www.hsbc.co.uk/current-accounts/switching-to-hsbc/",
+      "first direct": "https://www.firstdirect.com/banking/switching-bank-accounts/",
+      "Lloyds / Club Lloyds": "https://www.lloydsbank.com/current-accounts/switch.html",
+      "NatWest": "https://www.natwest.com/current-accounts.html",
+      "Nationwide FlexDirect": "https://www.nationwide.co.uk/current-accounts/flexdirect",
+      "Co-operative Bank": "https://www.co-operativebank.co.uk/products/bank-accounts/switch-offer/"
+     }
     },
     {
      "id": "pb-bank-direct-debits",

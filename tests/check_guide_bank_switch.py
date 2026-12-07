@@ -87,7 +87,7 @@ def main():
         else:
             check(f"{name} not flagged", "Needs re-check" not in date_cell, date_cell)
 
-    check("ends-soon box", "Ends soon" in s and "11 December 2026" in s and "10 December 2026" in s)
+    check("ends-soon box", "Several offers end this week" in s and "11 December 2026" in s and "10 December 2026" in s)
     check("first direct deadline is 11 Dec", "Offer ends 11 Dec 2026" in s)
     check("caption explains flags", "needs re-check" in s and "verified links only" in s)
 

@@ -69,17 +69,18 @@ def render_body(body):
         elif t=="key":o.append('<div class="box"><div class="lbl">Key points</div><ul>'+"".join(f"<li>{E(i)}</li>" for i in b["items"])+"</ul></div>")
         elif t=="tip":o.append(f'<div class="box"><div class="lbl">Tip</div><p>{E(b["text"])}</p></div>')
         elif t=="warn":o.append(f'<div class="box warn"><div class="lbl">Watch out</div><p>{E(b["text"])}</p></div>')
-        elif t=="soon":o.append(f'<div class="box warn"><div class="lbl">Ends soon</div><p>{E(b["text"])}</p></div>')
         elif t=="table":
             head="".join(f"<th>{E(h)}</th>" for h in b["head"])
-            def cell(c):
-                if not isinstance(c,dict):return E(c)
-                x=E(c["text"])
-                if c.get("href"):x=f'<a href="{E(c["href"])}" rel="noopener" target="_blank">{x}</a>'
-                if c.get("note"):x+=f' <span class="stale">{E(c["note"])}</span>'
-                if c.get("flag"):x+=f'<br><span class="stale">{E(c["flag"])}</span>'
+            def cell(c,ci):
+                x=str(c);note=""
+                m=re.match(r"^(.*?) · (Needs re-check|No verified page yet)$",x)
+                if m:x,note=m.group(1),m.group(2)
+                x=E(x)
+                href=(a.get("table_links") or {}).get(str(c).split(" · ")[0]) if ci==0 else None
+                if href:x=f'<a href="{E(href)}" rel="noopener" target="_blank">{x}</a>'
+                if note:x+=("<br>" if note=="Needs re-check" else " ")+f'<span class="stale">{E(note)}</span>'
                 return x
-            rows="".join("<tr>"+"".join(f"<td>{cell(c)}</td>" for c in r)+"</tr>" for r in b["rows"])
+            rows="".join("<tr>"+"".join(f"<td>{cell(c,ci)}</td>" for ci,c in enumerate(r))+"</tr>" for r in b["rows"])
             cap=f"<caption>{E(b['caption'])}</caption>" if b.get("caption") else ""
             o.append(f'<div class="tablewrap"><table>{cap}<thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>')
         else:raise SystemExit("unknown block type "+t)
@@ -104,7 +105,7 @@ for c,a,s in pages:
     if faq:
         FAQHTML="\n<h2>FAQ</h2>\n<dl>\n"+"\n".join(f"<dt>{E(q['q'])}</dt><dd>{E(q['a'])}</dd>" for q in faq)+"\n</dl>"
         FAQLD='\n<script type="application/ld+json">'+json.dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q["q"],"acceptedAnswer":{"@type":"Answer","text":q["a"]}} for q in faq]},ensure_ascii=False)+"</script>"
-    STALECSS=".stale{color:var(--warn);font-weight:700;font-size:12px;letter-spacing:.03em;text-transform:uppercase}" if any(isinstance(c,dict) and (c.get("flag") or c.get("note")) for b in a["body"] if b["type"]=="table" for r in b["rows"] for c in r) else ""
+    STALECSS=".stale{color:var(--warn);font-weight:700;font-size:12px;letter-spacing:.03em;text-transform:uppercase}" if any(re.search(r" · (Needs re-check|No verified page yet)$",str(c)) for b in a["body"] if b["type"]=="table" for r in b["rows"] for c in r) else ""
     rel=[x for x in c["articles"] if x["id"]!=a["id"] and x.get("body")][:4]
     relhtml="".join(f'<a href="/guides/{slugs[x["id"]]}/">{E(x["title"])}<span>{E(x["summary"])}</span></a>' for x in rel)
     def short(u):return re.sub(r"^https?://(www\.)?","",u)
