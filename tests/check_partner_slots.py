@@ -1,7 +1,7 @@
 """Partner ad slots (Trading.com): switched OFF by default and invisible when off.
 OFF (repo state): data/partner-slots.json is empty, no partner page, and no deployable file mentions the partner.
 ON  (simulated in a temp dir): the slot is labelled Ad, carries a risk warning and the two event names,
-no link is present until a referral URL is supplied, an unapproved draft page is noindex (an approved one is indexable), and no leveraged-product wording appears.
+the only link allowed is the Trading.com partner-portal tracking link, an unapproved draft page is noindex (an approved one is indexable), and no leveraged-product wording appears.
 Run: python3 tests/check_partner_slots.py"""
 import json,os,re,subprocess,sys,tempfile
 root=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..")
@@ -41,7 +41,7 @@ else:
     if "frn 705428" not in s.get("company","").lower():fail.append("ON: no FCA/company line")
     if "paid a commission" not in s.get("commission","").lower():fail.append("ON: no commission disclosure")
     if s["events"]!={"view":"trading-com-view","click":"trading-com-click"}:fail.append("ON: event names wrong")
-    if s["url"]:fail.append("ON: a link is set; add one only when the approved referral URL is supplied")
+    if s["url"] and not s["url"].startswith("https://partners.trading.com/click?"):fail.append("ON: link is not a Trading.com partner-portal tracking link")
     # Approved Trading.com wording legitimately contains pounds, "returns" and "not CFDs"; the rest stay banned.
     for bad in ("cfd","leverag","spread bet","guarantee","risk-free","free money","earn","limited time","hurry","now!"):
         if bad in blob:fail.append("ON: slot wording contains '%s'"%bad)
@@ -59,4 +59,4 @@ else:
     if "cfd" in tl.replace("not cfds","") :fail.append("ON: page mentions CFDs beyond 'not CFDs'")
     if "umami.disabled" not in t:fail.append("ON: page missing analytics opt-out")
 if fail:print("FAIL");print(*fail[:20],sep="\n");sys.exit(1)
-print("Partner slot checks passed (OFF: nothing published when flag off; ON: Ad label, risk warning, events, no link; draft noindex unless approved)")
+print("Partner slot checks passed (OFF: nothing published when flag off; ON: Ad label, risk warning, events, only the approved tracking link; draft noindex unless approved)")

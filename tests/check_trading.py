@@ -20,6 +20,7 @@ OFFER_LONG="Customer offer: Eligible new Trading.com Investment Account clients 
 RAF="Existing Trading.com clients may be eligible to receive a referral reward when an invited friend opens, verifies and funds a Trading.com Investment Account and invests at least once. Terms and eligibility requirements apply."
 RISK="Risk warning: Investing in shares involves risks. The value of your investments may increase and decrease and this may result in losing all your invested capital. Any references to past performance are no guarantee of future returns or future performance."
 COMPANY="Trading.com Markets UK Limited operates under the trading name trading.com. © 2026 Trading.com. All rights reserved. Trading.com Markets UK Limited is authorised and regulated by the Financial Conduct Authority (FRN 705428). Trading.com Markets UK Limited is incorporated in England and Wales (no. 09436004) with the following registered address: Coppergate House, 10 Whites Row, Spitalfields, London, E1 7NF."
+TRACK="https://partners.trading.com/click?campaign_id=3&ref_id=312"
 COMM="Money Hunters is paid a commission by Trading.com if you open an account."
 if len(slot)!=1:fail.append("expected one Trading.com slot in data/partner-slots.json, found %d"%len(slot))
 else:
@@ -28,14 +29,21 @@ else:
     for r in [OTHER,OFFER_SHORT,NOFEES,FX,TAX,MIN,RISK,COMPANY,COMM,"Not financial advice."]:
         if r not in card:fail.append("card missing required wording: "+r[:70])
     if s["ad_label"]!="Ad":fail.append("card is not labelled Ad")
-    if s["url"]:fail.append("card has a link; add one only when Trading.com send the tracking link")
+    if s["url"]!=TRACK:fail.append("card link must be exactly the tracking link from the Trading.com portal")
+    if s.get("utm"):fail.append("no utm parameters may be added to the Trading.com tracking link")
 for r in [OTHER,NOFEES,FX,TAX,MIN,OFFER_LONG.replace("Customer offer: ",""),RAF,"This guide promotes the Investment Account only, not CFDs.",
           RISK.replace("Risk warning: ",""),COMPANY,COMM,"Last checked date: 27/11/2026"]:
     if r not in P:fail.append("page missing required wording: "+r[:70])
 if "affiliate link" in P and not re.search(r'href="https?://(?!moneyhunters)',pg):fail.append("page says it contains an affiliate link but no link is present")
 if "[Trading.com to" in P or "Placeholder" in P:fail.append("placeholder text left on page")
-if re.search(r'href="https?://[^"]*trading\.com',pg,re.I):fail.append("page links out to Trading.com before a tracking link was supplied")
+links=re.findall(r'<a [^>]*href="(https?://[^"]*trading\.com[^"]*)"[^>]*>',pg,re.I)
+for l in links:
+    if l.replace("&amp;","&")!=TRACK:fail.append("page links to Trading.com somewhere other than the tracking link: "+l[:80])
+if not any(l.replace("&amp;","&")==TRACK for l in links):fail.append("guide page has no tracking link")
+m=re.search(r'<a [^>]*href="[^"]*partners\.trading\.com[^"]*"[^>]*>',pg)
+if m and 'rel="sponsored nofollow noopener"' not in m.group(0):fail.append("tracking link on the guide page is not rel=sponsored")
+if not re.search(r'class="ad">Ad</span>',pg):fail.append("guide link has no Ad label")
 if re.search(r"(?i)free money|guaranteed|risk[- ]free|\bearn £",P):fail.append("banned claim wording on page")
 if fail:
     print("Trading.com check FAILED:");print(*fail,sep="\n  - ");sys.exit(1)
-print("Trading.com check passed: Trading.com's own wording present on card and page, Ad label, no tracking link yet")
+print("Trading.com check passed: Trading.com's own wording present on card and page, Ad label, only the exact tracking link, rel=sponsored")
