@@ -4162,7 +4162,7 @@ body.light #gameReturn{color:#fff}
     function offerState(o){var k=mhKey(o&&o.name);if(OFFER_STATE[k])return OFFER_STATE[k];if(k.length>=4){for(var sk in OFFER_STATE){if(k.indexOf(sk)===0||sk.indexOf(k)===0)return OFFER_STATE[sk]}}return {}}
     function stateSaysInvesting(o){var v=offerState(o).investing;return v==='yes'||v==='borderline'}
     function stateFetchVerified(st){return !!(st&&st.source_is_provider_page&&st.source_url&&st.last_checked&&st.checked_by==='fetch')}
-    function offerVerLabel(o){var st=offerState(o);if(!stateFetchVerified(st))return 'not verified by a person';var d=new Date(st.last_checked),txt='last checked '+st.last_checked+' · provider page';return (Date.now()-d.getTime())>30*864e5?txt+' (over 30 days ago, so verify on the provider\'s page)':txt}
+    function offerVerLabel(o){var st=offerState(o);if(!stateFetchVerified(st))return 'not verified by a person';var d=new Date(st.last_checked),txt='last checked '+st.last_checked+' · provider page';return (Date.now()-d.getTime())>14*864e5?txt+' · needs re-check (over 14 days ago, so verify on the provider\'s page)':txt}
     function offerIsInvesting(o){if(stateSaysInvesting(o))return true;var b=((o&&o.badge)||'')+' '+((o&&o.category)||'')+' '+((o&&o.id)||'');return /INVEST|PENSION|invest|plum|moneybox|wealth|webull|freetrade|robinhood|ig-trading|nutmeg|lightyear|chip|raisin|tembo|aj-bell|fidelity|penfold|pensionbee/i.test(b)}
     // Investing offers whose amount a person has not checked show no figure (rule: quote only verified figures).
     function neutraliseUnverifiedInvesting(o){
@@ -4914,12 +4914,14 @@ body.light #gameReturn{color:#fff}
 
       // Ending soon — offers known to be time-limited (update dates as needed)
       const expiryDate = (OFFER_REVIEW[offer.id] || {}).end;
-      const isEndingSoon = expiryDate && status === 'none' && new Date(expiryDate) > new Date();
-      const daysLeft = isEndingSoon ? Math.ceil((new Date(expiryDate) - new Date()) / (1000*60*60*24)) : 0;
+      const endOfDay = expiryDate ? new Date(expiryDate + 'T23:59:59') : null;
+      const isEndingSoon = endOfDay && status === 'none' && endOfDay > new Date();
+      const daysLeft = isEndingSoon ? Math.ceil((new Date(expiryDate + 'T23:59:59') - new Date()) / (1000*60*60*24)) : 0;
+      const endsToday = isEndingSoon && expiryDate === new Date().toISOString().slice(0, 10);
 
       return `
         <article class="offer-card ${cardClass}${isFeatured ? ' offer-card-featured' : ''}">
-          ${isEndingSoon ? `<div class="offer-ending-badge">⏰ Ends in ${daysLeft} day${daysLeft !== 1 ? 's' : ''}</div>` : isFeatured ? '<div class="offer-featured-badge">🔥 Highest bonus' + (catLabel ? ' in ' + String(catLabel).replace(/^[^A-Za-z]+/, '') : '') + '</div>' : ''}
+          ${isEndingSoon ? `<div class="offer-ending-badge">⏰ ${endsToday ? 'Ends today' : 'Ends in ' + daysLeft + ' day' + (daysLeft !== 1 ? 's' : '')}</div>` : isFeatured ? '<div class="offer-featured-badge">🔥 Highest bonus' + (catLabel ? ' in ' + String(catLabel).replace(/^[^A-Za-z]+/, '') : '') + '</div>' : ''}
           <div class="offer-card-top" data-offer-id="${offer.id}" style="cursor:pointer">
             ${logoHtml}
             <div style="min-width:0;flex:1">
@@ -8235,7 +8237,7 @@ function initTheme() {
     var txt=[o.desc||''].concat(o.steps||[]).join('. ');
     var m=txt.match(/within (\d+) days/i);
     if(m)return {label:'Meet the conditions',days:Number(m[1])};
-    try{var en=(OFFER_REVIEW[o.id]||{}).end;if(en&&new Date(en)>new Date())return {label:'Offer ends',date:en}}catch(x){}
+    try{var en=(OFFER_REVIEW[o.id]||{}).end;if(en&&new Date(en+'T23:59:59')>new Date())return {label:'Offer ends',date:en}}catch(x){}
     return null;
   }
   window.tkAutoTrack=function(o){
