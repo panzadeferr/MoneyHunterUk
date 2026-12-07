@@ -3,9 +3,9 @@
  "date": "2026-12-07",
  "counts": {
   "matched": 15,
-  "differs": 11,
+  "differs": 12,
   "gone": 2,
-  "error": 22
+  "error": 21
  },
  "no_provider_page": [
   "Airtime",
@@ -378,8 +378,11 @@
   {
    "provider": "Talktalk",
    "our_amount": "£50",
-   "page_amounts": [],
-   "verdict": "error",
+   "page_amounts": [
+    3.0,
+    6.0
+   ],
+   "verdict": "differs",
    "url": "https://www.talktalk.co.uk/"
   },
   {
