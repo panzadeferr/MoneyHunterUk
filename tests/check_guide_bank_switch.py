@@ -12,12 +12,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PAGE = ROOT / "guides/bank-switch-bonuses-the-rules/index.html"
 STATE = ROOT / "data/offer_state.json"
-REF = date(2026, 11, 29)
+REF = date(2026, 12, 7)
 
 TITLE = "Bank switch bonuses UK: the rules (2026) | Money Hunters UK"
 DESC = "The rules behind UK bank switch bonuses: pay-in minimums, active Direct Debits, eligibility windows, clawbacks and the current offers, checked and dated."
-LAST_REVIEWED = "Last reviewed 21 November 2026"
-DATE_MODIFIED = "2026-11-21"
+LAST_REVIEWED = "Last reviewed 7 December 2026"
+DATE_MODIFIED = "2026-12-07"
 STALE_ROWS = {"Barclays", "Santander", "HSBC", "first direct", "NatWest", "Royal Bank of Scotland", "Nationwide FlexDirect"}
 FRESH_ROWS = {"Lloyds / Club Lloyds", "Co-operative Bank"}
 
@@ -87,8 +87,8 @@ def main():
         else:
             check(f"{name} not flagged", "Needs re-check" not in date_cell, date_cell)
 
-    check("first direct deadline emphasised", "<strong>Ends 2 Dec 2026:</strong>" in s)
-    check("first direct warn box", "2 December 2026" in s and "Ends soon" in s)
+    check("ends-soon box", "Ends soon" in s and "11 December 2026" in s and "10 December 2026" in s)
+    check("first direct deadline is 11 Dec", "Offer ends 11 Dec 2026" in s)
     check("caption explains flags", "needs re-check" in s and "verified links only" in s)
 
     # FAQ: JSON-LD answers must match page text
@@ -109,7 +109,7 @@ def main():
 
     # sitemap lastmod follows the reviewed date
     sm = (ROOT / "sitemap.xml").read_text()
-    check("sitemap lastmod", re.search(r"bank-switch-bonuses-the-rules/</loc>\s*<lastmod>2026-11-21</lastmod>", sm) is not None)
+    check("sitemap lastmod", re.search(r"bank-switch-bonuses-the-rules/</loc>\s*<lastmod>2026-12-07</lastmod>", sm) is not None)
 
     # house rules the page must never break
     low = s.lower()

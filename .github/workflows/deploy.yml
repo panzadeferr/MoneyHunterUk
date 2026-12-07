@@ -137,8 +137,11 @@ jobs:
       - name: Moved pages redirect
         run: python3 tests/check_redirects.py
 
-      - name: Partner slots off unless flagged
+      - name: Partner slots (flag, wording, labels)
         run: python3 tests/check_partner_slots.py
+
+      - name: Trading.com wording locked
+        run: python3 tests/check_trading.py
 
       - name: All tests passed
         run: echo "✅ All checks passed — deploying..."
@@ -167,6 +170,7 @@ jobs:
           mkdir _site
           cp index.html app.html bank-switch.html offers.html newsletter.html newsletter-thanks.html privacy.html sw.js manifest.json all_deals.json robots.txt llms.txt sitemap.xml feed.xml CNAME _site/
           cp *.png googlecc*.html _site/
+          cp logo-trading-com.svg _site/
           cp UK-rewards-stacking-toolkit.xlsx _site/
           cp 9ba589cb48714f42873c1a25a4e74641.txt _site/
           cp -r fonts _site/fonts
@@ -179,6 +183,8 @@ jobs:
           cp play/og.png _site/play/og.png
           mkdir -p _site/game
           cp game/index.html _site/game/index.html
+          mkdir -p _site/after-christmas
+          cp after-christmas/index.html _site/after-christmas/index.html
           mkdir -p _site/beat
           cp beat/index.html _site/beat/index.html
           mkdir -p _site/shots

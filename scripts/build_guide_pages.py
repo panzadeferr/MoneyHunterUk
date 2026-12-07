@@ -56,6 +56,7 @@ th{color:var(--g);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
 """
 HEAD_FONTS='<link href="/fonts/fonts.css" rel="stylesheet">'
 NAV='<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">All guides</a><a href="/app.html">App</a><a href="/play/">Game</a></div>'
+NAV_PLAIN='<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">All guides</a><a href="/play/">Game</a></div>'
 DISC='<p class="disc">This is general information, not financial advice. Offers and rules change, so check the provider\'s own terms before you act. Some links on Money Hunters UK are referral links; see our <a href="/privacy.html">privacy and affiliate disclosure</a>.</p>'
 def render_body(body):
     o=[]
@@ -95,6 +96,7 @@ for c,a,s in pages:
     srcs="".join(f'<li><a href="{E(u)}" rel="noopener" target="_blank">{E(short(u))}</a></li>' for u in a.get("sources",[]))
     qn=a.get("question_count") or 0
     PRACTICE=(f"There are {qn} practice questions on this topic in the free Coinsworth game. " if qn else "Test yourself with short questions in the free Coinsworth game. ")+"Or open this guide in the app to see live offers and tools."
+    CTA="" if a.get("no_offers") else f'''<div class="cta"><h2>Put it into practice</h2><p>{PRACTICE}</p><div class="btns"><a class="btn" href="/play/?utm_source=guide&amp;utm_medium={E(s)}">Play the game</a><a class="btn alt" href="/app.html?guide={E(a['id'])}">Open in the app</a></div></div>'''
     page=f"""<!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -115,17 +117,17 @@ for c,a,s in pages:
 {UMAMI}
 </head>
 <body>
-{NAV}
+{NAV_PLAIN if a.get('no_offers') else NAV}
 <main class="wrap">
 <p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / {E(c['title'])}</p>
 <h1>{E(a['title'])}</h1>
 <p class="lede">{E(desc)}</p>
 <p class="meta">{E(c['title'])} · {a['read_minutes']} min read · Last reviewed {nice(a['reviewed'])}</p>
 {render_body(a['body'])}
-<div class="cta"><h2>Put it into practice</h2><p>{PRACTICE}</p><div class="btns"><a class="btn" href="/play/?utm_source=guide&amp;utm_medium={E(s)}">Play the game</a><a class="btn alt" href="/app.html?guide={E(a['id'])}">Open in the app</a></div></div>
+{CTA}
 <h2>Sources</h2>
 <ul class="src">{srcs}</ul>
-{NEWS}
+{"" if a.get("no_offers") else NEWS}
 <h2>More in {E(c['title'])}</h2>
 <div class="rel">{relhtml or '<p>More guides are on the <a href="/guides/">guides page</a>.</p>'}</div>
 {DISC}
@@ -169,7 +171,9 @@ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import build_partner_slots as _bps
 for _p in _bps.enabled_partners():
     _pg=_p["page"];_slug=_p["guide_slug"];_url=f"{SITE}/guides/{_slug}/"
-    _secs="".join(f"<h2>{E(x['h'])}</h2><p>{E(x['p'])}</p>" for x in _pg["sections"])
+    _secs="".join(f"<h2>{E(x['h'])}</h2>"+(("<ul>"+"".join(f"<li>{E(i)}</li>" for i in x["items"])+"</ul>") if x.get("items") else f"<p>{E(x['p'])}</p>") for x in _pg["sections"])
+    _foot="".join(f'<p class="disc">{E(t)}</p>' for t in _pg.get("footer",[]))
+    _riskline="" if _pg.get("risk_in_sections") else f"<p><strong>{E(_p['card']['risk'])}</strong></p>"
     _draft=not _p.get("approved_copy")
     _robots='<meta name="robots" content="noindex">' if _draft else ""
     _cta=""
@@ -184,6 +188,7 @@ for _p in _bps.enabled_partners():
 <meta name="description" content="Ad. {E(_pg['intro'])}">
 <link rel="canonical" href="{_url}">
 {_robots}
+<script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"WebPage","name":_pg["title"],"url":_url,"publisher":{"@type":"Organization","name":"Money Hunters UK"}},ensure_ascii=False)}</script>
 <meta name="theme-color" content="#080b10">
 <link rel="icon" type="image/png" href="/icon-192.png">
 {HEAD_FONTS}
@@ -195,11 +200,12 @@ for _p in _bps.enabled_partners():
 <main class="wrap">
 <p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / {E(_p['provider'])}</p>
 <h1>{E(_pg['title'])}</h1>
-<p><strong>Ad.</strong> {E(_pg['intro'])}</p>
-<p class="meta">{'Draft page, not approved by the provider yet' if _draft else 'Provider-approved wording'}</p>
+<p><strong>Ad:</strong> {E(_pg['intro'])}</p>
+<p class="meta">{'Draft page, not approved by the provider yet' if _draft else 'Wording supplied by Trading.com'}</p>
 {_secs}
-<p><strong>{E(_p['card']['risk'])}</strong></p>
+{_riskline}
 {_cta}
+{_foot}
 {DISC}
 </main>
 <!-- partner-draft -->

@@ -1,6 +1,7 @@
 {
   "_doc": "Auto-update policy. The scraper is the only writer; Wajo, Fo, Instinct and Claude only report. Not deployed.",
   "auto_apply": false,
+  "stamp_last_checked": true,
   "kill_switch": false,
   "max_change_pct": 30,
   "writer": "scraper",

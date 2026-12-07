@@ -146,7 +146,12 @@ def apply(changes, state, cfg, writer, today, log, ci_check=run_ci_checks, now=N
     if kill_switch_on(cfg):
         return [], queued, ["kill switch is on: nothing applied"]
     if not cfg.get("auto_apply"):
-        return [], queued, ["auto_apply is false: dry run, nothing applied"]
+        if not cfg.get("stamp_last_checked"):
+            return [], queued, ["auto_apply is false: dry run, nothing applied"]
+        # Narrow mode: only record "last checked" after a real fetch matched the provider's own page.
+        # Amounts, status, wording and links are never touched in this mode.
+        changes = [c for c in changes if c.get("kind") == "last_checked"]
+        notes.append("stamp_last_checked only: amounts and status are dry run")
     snapshot = json.dumps(state)
     run_id = (now or datetime.now(timezone.utc)).strftime("%Y%m%dT%H%M%SZ")
     for c in changes:
@@ -219,6 +224,33 @@ def send_digest(text, env=None, sender=None):
         return False
 
 
+def write_report(observations, state, current_amounts, today):
+    """Report only: what the last provider-page read saw. Changes nothing on the site.
+    Written to data/provider_check_report.json so a person can see it (the digest needs Telegram)."""
+    rows, counts = [], {"matched": 0, "differs": 0, "gone": 0, "error": 0}
+    for o in observations:
+        key = o["key"]; rec = state.get(key) or {}
+        cur = current_amounts.get(key)
+        if o["status"] == "gone":
+            verdict = "gone"
+        elif o["status"] != "ok":
+            verdict = "error"
+        elif o.get("matched"):
+            verdict = "matched"
+        elif not o.get("amounts"):
+            verdict = "error"  # page loaded but shows no £ amount (JavaScript page): cannot judge, not a difference
+        else:
+            verdict = "differs"
+        counts[verdict] += 1
+        rows.append({"provider": rec.get("provider", key), "our_amount": cur, "page_amounts": o.get("amounts", []),
+                     "verdict": verdict, "url": o.get("url", "")})
+    no_page = sorted(r.get("provider", k) for k, r in state.items()
+                     if not r.get("hidden") and r.get("status") != "ended" and not (r.get("source_is_provider_page") and r.get("source_url")))
+    doc = {"_doc": "Report only. Written by scripts/offer_autoupdate.py on each scraper run. Never edits offers.",
+           "date": today, "counts": counts, "no_provider_page": no_page, "checked": rows}
+    (ROOT / "data" / "provider_check_report.json").write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
 def run_from_scraper(today=None):
     """Called after the scraper has written all_deals.json. Report-only unless auto_apply is true."""
     cfg = load_cfg()
@@ -238,6 +270,7 @@ def run_from_scraper(today=None):
         if cur:
             obs.append(fetch_observation(k, rec, cur))
     changes = plan(obs, state, {k: ((state[k].get("amount_override") or {}).get("value") or v) for k, v in amounts.items() if k in state}, cfg, today)
+    write_report(obs, state, {k: ((state[k].get("amount_override") or {}).get("value") or v) for k, v in amounts.items() if k in state}, today)
     log_path = ROOT / cfg["log_path"]
     log = json.loads(log_path.read_text(encoding="utf-8")) if log_path.exists() else []
     applied, queued, notes = apply(changes, state, cfg, "scraper", today, log)

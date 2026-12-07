@@ -238,16 +238,16 @@
         ],
         [
          "first direct",
-         "£210 (£175 + £35)",
+         "£175",
          "See first direct's own page for pay-in conditions",
-         "£35 boost for accounts opened 14 Sep to 2 Dec 2026",
+         "Offer ends 11 Dec 2026",
          "Page checked 2 Nov 2026"
         ],
         [
          "Lloyds / Club Lloyds",
          "£200",
          "At least 3 active direct debits moved",
-         "Open 17 Sep 2026 to 8 Jan 2027, start the switch by 8 Jan 2027",
+         "Open 17 Sep 2026 to 9 Dec 2026, start the switch by 9 Dec 2026",
          "Checked 21 Nov 2026"
         ],
         [
@@ -1018,6 +1018,44 @@
       "https://www.fca.org.uk/scamsmart"
      ],
      "question_count": 1
+    },
+    {
+     "id": "pb-inv-first-steps",
+     "slug": "investing-first-steps",
+     "title": "Investing first steps: the basics before anything else",
+     "summary": "Seven plain steps to think through before you invest anything: debt, savings, risk, ISAs, funds and who to check.",
+     "existing_guide": null,
+     "status": "written",
+     "read_minutes": 3,
+     "reviewed": "2026-12-04",
+     "no_offers": true,
+     "body": [
+      {
+       "type": "p",
+       "text": "Money from a clear-out is not a reason to invest. If you are curious, these are the basics to understand first. This guide has no provider links and no offers on purpose."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "First things first: pay off expensive debt and keep some savings for surprises.",
+        "Saving or investing: savings are for money you may need soon. Investing is usually for five years or more.",
+        "Risk: investments go up and down. You could get back less than you put in.",
+        "ISA: a UK account where growth and income are not taxed, within yearly limits. A Stocks and Shares ISA still carries risk.",
+        "Fund: many investments bundled together. Fees reduce what you keep.",
+        "Before using any firm, check it on the FCA Register (link in the sources below).",
+        "Free, impartial help: MoneyHelper (link in the sources below)."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "General information, not financial advice. Adults only (18+)."
+      }
+     ],
+     "sources": [
+      "https://register.fca.org.uk/",
+      "https://www.moneyhelper.org.uk/"
+     ],
+     "question_count": 0
     }
    ]
   },
