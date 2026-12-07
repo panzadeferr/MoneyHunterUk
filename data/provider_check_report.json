@@ -1,11 +1,11 @@
 {
  "_doc": "Report only. Written by scripts/offer_autoupdate.py on each scraper run. Never edits offers.",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "counts": {
   "matched": 15,
-  "differs": 12,
+  "differs": 11,
   "gone": 2,
-  "error": 21
+  "error": 22
  },
  "no_provider_page": [
   "Airtime",
@@ -378,11 +378,8 @@
   {
    "provider": "Talktalk",
    "our_amount": "£50",
-   "page_amounts": [
-    3.0,
-    6.0
-   ],
-   "verdict": "differs",
+   "page_amounts": [],
+   "verdict": "error",
    "url": "https://www.talktalk.co.uk/"
   },
   {
@@ -447,14 +444,14 @@
     37.94,
     40.24,
     41.79,
-    45.99,
+    49.44,
     49.99,
-    61.19,
-    64.39,
     66.69,
-    70.39,
+    66.94,
     72.44,
-    85.89,
+    78.44,
+    83.94,
+    95.94,
     300.0
    ],
    "verdict": "differs",
