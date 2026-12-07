@@ -1,8 +1,8 @@
 {
-  "_note": "PLACEHOLDER copy only. Final wording must come from Trading.com's approved copy. Do not add a referral_url until Alberto supplies the approved referral URL. Not deployed: scripts/build_partner_slots.py publishes data/partner-slots.json only when TRADING_COM_ENABLED is true.",
+  "_note": "Wording supplied by Trading.com Compliance on 27 Nov 2026 (Invest account only, no CFDs); written approval to publish from Trading.com on 30 Nov 2026 (Christos Georghiou). Do not edit the wording without their written approval. Do not add a referral_url until Trading.com send the tracking link after checking the live pages. Published only when TRADING_COM_ENABLED is true.",
   "id": "trading-com",
   "provider": "Trading.com",
-  "approved_copy": false,
+  "approved_copy": true,
   "referral_url": "",
   "utm": {
     "utm_source": "moneyhunters",
@@ -13,24 +13,66 @@
     "view": "trading-com-view",
     "click": "trading-com-click"
   },
-  "placements": ["home", "app-invest", "guide"],
+  "placements": [
+    "home",
+    "app-invest",
+    "guide"
+  ],
   "guide_slug": "trading-com-invest-account",
   "card": {
     "ad_label": "Ad",
-    "headline": "Invest account",
-    "body": "Placeholder text. Trading.com's approved wording replaces this before launch.",
-    "risk": "Capital at risk. Not advice or a recommendation. Check the firm on the FCA register.",
+    "headline": "Invest",
+    "body": "£0 commission on shares and ETFs. *Other fees apply.\nCustomer offer: Investing credit of 5% on deposits (up to £5,000 in shares and ETFs). T&Cs apply.\nNo custody fees, no withdrawal fees and no inactivity fees apply to the Trading.com Investment Account. A 0.25% currency conversion fee applies when trading securities in a currency different from your account currency. Government taxes and levies, including UK Stamp Duty and PTM Levy where applicable, may also apply.\nThe minimum deposit for the Investment Account is £50.",
+    "risk": "Risk warning: Investing in shares involves risks. The value of your investments may increase and decrease and this may result in losing all your invested capital. Any references to past performance are no guarantee of future returns or future performance.",
+    "company": "Trading.com Markets UK Limited operates under the trading name trading.com. © 2026 Trading.com. All rights reserved. Trading.com Markets UK Limited is authorised and regulated by the Financial Conduct Authority (FRN 705428). Trading.com Markets UK Limited is incorporated in England and Wales (no. 09436004) with the following registered address: Coppergate House, 10 Whites Row, Spitalfields, London, E1 7NF.",
+    "commission": "Ad: Money Hunters is paid a commission by Trading.com if you open an account. Not financial advice.",
     "cta": "Visit provider",
-    "guide_cta": "Read our page"
+    "guide_cta": "See full terms and guide",
+    "logo": "/logo-trading-com.svg",
+    "tag": "Featured",
+    "cat": "📈 Invest",
+    "sub": "On deposits (up to £5,000 in shares and ETFs). T&Cs apply. Capital at risk.",
+    "reward": "5% investing credit"
   },
   "page": {
-    "title": "Trading.com Invest account",
-    "intro": "Placeholder page. Trading.com's approved wording replaces this before launch.",
+    "title": "Trading.com Invest: what it is, what it costs, what to watch",
+    "intro": "Money Hunters is paid a commission by Trading.com if you open an account. Investing involves risk. Not financial advice.",
+    "risk_in_sections": true,
     "sections": [
-      {"h": "What this is", "p": "An Invest account from Trading.com. [Approved description goes here.]"},
-      {"h": "Before you decide", "p": "Capital at risk. The value of investments can fall as well as rise and you may get back less than you put in. Nothing on this page is advice or a personal recommendation."},
-      {"h": "Check the firm", "p": "Check that the firm and the product are on the FCA register before you use them. We have not checked this for you."},
-      {"h": "How we are paid", "p": "This is an advertisement. If you use our link, Money Hunters UK may earn a commission, at no extra cost to you."}
+      {
+        "h": "What it is",
+        "p": "The Trading.com Investment Account, from Trading.com Markets UK Limited, authorised and regulated by the FCA (FRN 705428). You can buy shares and ETFs. This guide covers the Investment Account only, not CFDs."
+      },
+      {
+        "h": "What it costs",
+        "items": [
+          "£0 commission on shares and ETFs. *Other fees apply.",
+          "No custody fees, no withdrawal fees and no inactivity fees apply to the Trading.com Investment Account.",
+          "A 0.25% currency conversion fee applies when trading securities in a currency different from your account currency.",
+          "Government taxes and levies, including UK Stamp Duty and PTM Levy where applicable, may also apply.",
+          "The minimum deposit for the Investment Account is £50."
+        ]
+      },
+      {
+        "h": "Customer offer",
+        "p": "Eligible new Trading.com Investment Account clients may receive investment credit equal to 5% of qualifying deposits, up to a cumulative maximum credit value of £5,000. The investment credit can only be used for investment purposes and is subject to eligibility requirements and Terms & Conditions."
+      },
+      {
+        "h": "Refer a Friend Programme",
+        "p": "Existing Trading.com clients may be eligible to receive a referral reward when an invited friend opens, verifies and funds a Trading.com Investment Account and invests at least once. Terms and eligibility requirements apply."
+      },
+      {
+        "h": "Other products",
+        "p": "This guide promotes the Investment Account only, not CFDs."
+      },
+      {
+        "h": "Know the risks",
+        "p": "Investing in shares involves risks. The value of your investments may increase and decrease and this may result in losing all your invested capital. Any references to past performance are no guarantee of future returns or future performance. Money Hunters is paid for promoting Trading.com."
+      }
+    ],
+    "footer": [
+      "Trading.com Markets UK Limited operates under the trading name trading.com. © 2026 Trading.com. All rights reserved. Trading.com Markets UK Limited is authorised and regulated by the Financial Conduct Authority (FRN 705428). Trading.com Markets UK Limited is incorporated in England and Wales (no. 09436004) with the following registered address: Coppergate House, 10 Whites Row, Spitalfields, London, E1 7NF.",
+      "Source: Trading.com Compliance, wording supplied 27 Nov 2026. Last checked date: 27/11/2026. Money Hunters UK is not FCA authorised and gives no financial advice."
     ]
   }
 }
