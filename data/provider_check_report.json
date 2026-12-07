@@ -2,10 +2,10 @@
  "_doc": "Report only. Written by scripts/offer_autoupdate.py on each scraper run. Never edits offers.",
  "date": "2026-12-07",
  "counts": {
-  "matched": 14,
+  "matched": 15,
   "differs": 12,
   "gone": 2,
-  "error": 22
+  "error": 21
  },
  "no_provider_page": [
   "Airtime",
@@ -59,8 +59,14 @@
   {
    "provider": "Barclays Premier",
    "our_amount": "£600",
-   "page_amounts": [],
-   "verdict": "error",
+   "page_amounts": [
+    30.0,
+    150.0,
+    450.0,
+    600.0,
+    5000.0
+   ],
+   "verdict": "matched",
    "url": "https://www.barclays.co.uk/current-accounts/premier-switch-offer/"
   },
   {
@@ -153,8 +159,10 @@
    "provider": "Eon Next",
    "our_amount": "£50",
    "page_amounts": [
+    25.0,
     50.0,
-    75.0
+    75.0,
+    100.0
    ],
    "verdict": "matched",
    "url": "https://www.eonnext.com/"
@@ -252,8 +260,11 @@
   {
    "provider": "Klarna",
    "our_amount": "Varies",
-   "page_amounts": [],
-   "verdict": "error",
+   "page_amounts": [
+    5.0,
+    5000.0
+   ],
+   "verdict": "differs",
    "url": "https://www.klarna.com/uk/"
   },
   {
@@ -506,10 +517,8 @@
   {
    "provider": "Yonder",
    "our_amount": "1 extra month",
-   "page_amounts": [
-    5990.0
-   ],
-   "verdict": "differs",
+   "page_amounts": [],
+   "verdict": "error",
    "url": "https://www.yonder.co.uk/"
   },
   {
