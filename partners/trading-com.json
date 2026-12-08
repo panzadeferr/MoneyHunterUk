@@ -1,9 +1,9 @@
 {
-  "_note": "Wording supplied by Trading.com Compliance on 27 Nov 2026 (Invest account only, no CFDs); written approval to publish from Trading.com on 30 Nov 2026 (Christos Georghiou). Do not edit the wording without their written approval. referral_url is the tracking link from the Trading.com partner portal (7 Dec 2026). Do not add utm parameters to it. Published only when TRADING_COM_ENABLED is true.",
+  "_note": "Wording supplied by Trading.com Compliance on 27 Nov 2026 (Invest account only, no CFDs); written approval to publish from Trading.com on 30 Nov 2026 (Christos Georghiou). Do not edit the wording without their written approval. referral_url is the referral link Christos Georghiou (Trading.com) emailed on 8 Dec 2026 when he approved the live links. Do not add utm parameters to it. Published only when TRADING_COM_ENABLED is true.",
   "id": "trading-com",
   "provider": "Trading.com",
   "approved_copy": true,
-  "referral_url": "https://partners.trading.com/click?campaign_id=3&ref_id=312",
+  "referral_url": "https://www.trading.com/r/gw?gid=10001640",
   "utm": {},
   "events": {
     "view": "trading-com-view",
