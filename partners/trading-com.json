@@ -10,8 +10,9 @@
     "click": "trading-com-click"
   },
   "placements": [
-    "home",
+    "home-top",
     "app-invest",
+    "app-top",
     "guide"
   ],
   "guide_slug": "trading-com-invest-account",

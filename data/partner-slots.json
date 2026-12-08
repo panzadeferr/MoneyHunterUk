@@ -3,8 +3,9 @@
     {
       "id": "trading-com",
       "placements": [
-        "home",
+        "home-top",
         "app-invest",
+        "app-top",
         "guide"
       ],
       "ad_label": "Ad",
