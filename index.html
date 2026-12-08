@@ -941,7 +941,7 @@ window.mhRenderPartnerSlots=function(placement,containerId){
         line(s.risk,'margin-top:10px;font-weight:700');
         line(s.company,'margin-top:10px;font-size:12px;opacity:.9');
         line(s.commission,'margin-top:8px;font-size:12px;opacity:.9');
-        if(s.guide_url){var g=document.createElement('a');g.href=s.guide_url;g.textContent=s.guide_cta;g.style.cssText='display:inline-block;margin-top:10px;font-weight:700;color:var(--g)';txt.appendChild(g)}
+        if(s.guide_url){var g=document.createElement('a');g.href=s.guide_url;g.textContent=s.guide_cta;g.style.cssText='display:block;margin-top:12px;font-weight:700;color:var(--g)';txt.appendChild(g)}
         c.appendChild(txt);
         var open=false;function tog(){open=!open;txt.style.display=open?'block':'none';mt.textContent=open?'Hide ▴':'Details ▾';hd.setAttribute('aria-expanded',open?'true':'false')}
         hd.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))return;tog()});
@@ -949,9 +949,9 @@ window.mhRenderPartnerSlots=function(placement,containerId){
         if(s.url){
           var a=document.createElement('a');a.textContent=s.cta;a.target='_blank';a.rel='sponsored nofollow noopener';
           a.href=s.url;if(s.utm&&Object.keys(s.utm).length){try{var u=new URL(s.url);Object.keys(s.utm).forEach(function(k){u.searchParams.set(k,s.utm[k])});u.searchParams.set('utm_content',placement);a.href=u.toString();}catch(e){}}
-          a.style.cssText='display:inline-block;margin-top:10px;font-weight:700';
+          a.style.cssText='display:block;width:100%;box-sizing:border-box;text-align:center;padding:14px 16px;border-radius:12px;background:#078a4b;color:#fff;font-weight:800;font-size:16px;text-decoration:none';
           a.addEventListener('click',function(){if(window.mhTrack)mhTrack(s.events.click,{placement:placement})});
-          txt.appendChild(a);
+          var w=document.createElement('div');w.style.cssText='padding:4px 14px 14px';w.appendChild(a);c.appendChild(w);
         }
         box.appendChild(c);
         var fired=false;
