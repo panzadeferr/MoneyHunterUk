@@ -12,6 +12,7 @@
   "placements": [
     "home",
     "app-invest",
+    "app-top",
     "guide"
   ],
   "guide_slug": "trading-com-invest-account",
