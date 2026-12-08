@@ -10,7 +10,7 @@
     "click": "trading-com-click"
   },
   "placements": [
-    "home",
+    "home-top",
     "app-invest",
     "app-top",
     "guide"
