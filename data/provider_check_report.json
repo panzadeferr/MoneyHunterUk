@@ -5,7 +5,7 @@
   "matched": 14,
   "differs": 11,
   "gone": 2,
-  "error": 22
+  "error": 21
  },
  "no_provider_page": [
   "Airtime",
@@ -224,13 +224,6 @@
    "url": "https://www.hellofresh.co.uk/"
   },
   {
-   "provider": "HSBC",
-   "our_amount": "£220",
-   "page_amounts": [],
-   "verdict": "error",
-   "url": "https://www.hsbc.co.uk/current-accounts/switching-to-hsbc/"
-  },
-  {
    "provider": "Hyperoptic",
    "our_amount": "£25-£75",
    "page_amounts": [
@@ -408,6 +401,7 @@
    "provider": "Tide",
    "our_amount": "£100",
    "page_amounts": [
+    11.0,
     24.99,
     100.0,
     200.0
