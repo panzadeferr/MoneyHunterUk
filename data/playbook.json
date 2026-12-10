@@ -222,8 +222,6 @@
          "Not open if you held a Barclays current account on or before 1 Oct 2026",
          "Checked 7 December 2026"
         ],
-
-
         [
          "first direct",
          "£175",
@@ -538,67 +536,154 @@
     {
      "id": "pb-save-isas",
      "title": "ISAs",
-     "summary": "Cash and Stocks & Shares ISAs, the annual allowance and flexible ISAs.",
+     "summary": "ISA allowance 2026/27, how many ISAs you can have, withdrawals and flexible ISAs, checked on GOV.UK.",
      "existing_guide": null,
      "status": "written",
-     "read_minutes": 6,
-     "reviewed": "2026-10-11",
+     "read_minutes": 5,
+     "reviewed": "2026-12-10",
      "body": [
       {
        "type": "p",
-       "text": "An ISA (Individual Savings Account) is a tax-free wrapper. Interest, dividends and gains inside it are free of UK tax, and you don't need to declare them."
-      },
-      {
-       "type": "key",
-       "items": [
-        "Overall ISA allowance: £20,000 per tax year (6 April to 5 April)",
-        "From 6 April 2027, under-65s can put a maximum of £12,000 a year into Cash ISAs (the overall £20,000 stays)",
-        "Unused allowance can't be carried forward"
-       ]
+       "text": "Short answers first. Each one was checked on GOV.UK on 10 December 2026, and the date and source sit under it."
       },
       {
        "type": "h",
-       "text": "The main types"
-      },
-      {
-       "type": "list",
-       "items": [
-        "Cash ISA: savings, with interest tax-free.",
-        "Stocks & Shares ISA: investments, with gains and dividends tax-free. Value can go up or down.",
-        "Lifetime ISA: for a first home or retirement, with a government bonus. It has strict rules and penalties, so read the details first.",
-        "Innovative Finance ISA: higher-risk lending products."
-       ]
-      },
-      {
-       "type": "h",
-       "text": "Rules that catch people out"
-      },
-      {
-       "type": "list",
-       "items": [
-        "The £20,000 limit is for all your ISAs combined.",
-        "Moving an ISA? Use an ISA transfer. Withdrawing it yourself can lose the tax-free status.",
-        "With a non-flexible ISA, money you withdraw and put back counts again towards your allowance. Flexible ISAs let you replace it in the same tax year."
-       ]
-      },
-      {
-       "type": "h",
-       "text": "Do you even need one?"
+       "text": "How much can I put in an ISA in 2026/27?"
       },
       {
        "type": "p",
-       "text": "Most people get a Personal Savings Allowance (£1,000 of interest tax-free for basic-rate taxpayers, £500 for higher-rate). If your interest is below that, a normal savings account paying more may beat a Cash ISA. For investments, a Stocks & Shares ISA is almost always worth it."
+       "text": "£20,000 in total, across all your ISAs, between 6 April 2026 and 5 April 2027. You can use it all in one account or split it. If you use a Lifetime ISA, you can pay in up to £4,000 a year, and that counts towards the same £20,000."
+      },
+      {
+       "type": "p",
+       "text": "Checked 10 December 2026. Source: GOV.UK (how ISAs work). Allowances can change, so check GOV.UK at the start of each tax year."
+      },
+      {
+       "type": "h",
+       "text": "How many ISAs can I have?"
+      },
+      {
+       "type": "p",
+       "text": "GOV.UK does not set a number. You can pay into several ISAs in the same tax year, including more than one cash ISA, as long as everything you pay in stays within the £20,000. The exception is the Lifetime ISA: you can only pay into one of those in a tax year."
+      },
+      {
+       "type": "p",
+       "text": "Checked 10 December 2026. Source: GOV.UK (how ISAs work)."
+      },
+      {
+       "type": "h",
+       "text": "Can I take money out of an ISA?"
+      },
+      {
+       "type": "p",
+       "text": "Yes, at any time, and GOV.UK says you do not lose the tax benefits by doing so. What happens to your allowance depends on whether your ISA is flexible. Lifetime ISAs have their own withdrawal rules, so read them before you use one."
+      },
+      {
+       "type": "p",
+       "text": "Checked 10 December 2026. Source: GOV.UK (withdrawing your money)."
+      },
+      {
+       "type": "h",
+       "text": "Do I pay tax when I take money out?"
+      },
+      {
+       "type": "p",
+       "text": "No. Interest on cash in an ISA, and income and gains on investments in one, are outside UK tax, and you do not need to put them on a tax return. Taking money out does not create a tax bill. If you hold investments in an ISA, their value can go down as well as up, and you may get back less than you put in."
+      },
+      {
+       "type": "p",
+       "text": "Checked 10 December 2026. Source: GOV.UK (how ISAs work, withdrawing your money)."
+      },
+      {
+       "type": "h",
+       "text": "Is the cash ISA limit falling in April 2027?"
+      },
+      {
+       "type": "p",
+       "text": "No. In 2025 the government planned to cut the cash ISA limit to £12,000 a year for under-65s from 6 April 2027. A GOV.UK policy paper published on 19 November 2026 says that cut will not go ahead: the regulations that would have introduced it are being revoked from 6 April 2027. The cash ISA limit stays inside the same £20,000 overall allowance."
+      },
+      {
+       "type": "p",
+       "text": "Checked 10 December 2026. Source: GOV.UK, Individual Savings Account: changes to reporting (published 19 November 2026). Older pages, including some from banks, may still show the £12,000 plan."
+      },
+      {
+       "type": "h",
+       "text": "Flexible and non-flexible ISAs: an example"
+      },
+      {
+       "type": "p",
+       "text": "Say you pay £8,000 into your ISA this tax year and later take out £2,000. If your ISA is flexible, you can put that £2,000 back in the same tax year and it does not use up more of your allowance, so you could still pay in £14,000 more. If it is not flexible, the £2,000 you replace counts again, and you could pay in £12,000 more. Your provider can tell you which kind you have."
+      },
+      {
+       "type": "p",
+       "text": "The rule is from GOV.UK (withdrawing your money, checked 10 December 2026). The figures are our own example."
+      },
+      {
+       "type": "h",
+       "text": "The four types of ISA"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Cash ISA: a savings account where the interest is outside UK tax.",
+        "Stocks and shares ISA: investments held in the ISA. Capital at risk: the value can go down as well as up.",
+        "Lifetime ISA: separate rules, a £4,000 yearly limit inside the £20,000, and its own withdrawal rules. Read the rules on GOV.UK before you use one.",
+        "Innovative finance ISA: the fourth type GOV.UK lists. It carries different risks, so read the provider's terms first."
+       ]
+      },
+      {
+       "type": "h",
+       "text": "Do I even need an ISA for my savings?"
+      },
+      {
+       "type": "p",
+       "text": "Maybe not for the interest alone. Outside an ISA, most people have a Personal Savings Allowance: £1,000 of savings interest a year before tax if you are a basic-rate taxpayer, £500 if you are a higher-rate taxpayer, and nothing for additional-rate taxpayers. If your interest stays under your allowance, a normal savings account may be enough, so compare the rates. An ISA matters more if you expect your interest or gains to go above it."
+      },
+      {
+       "type": "p",
+       "text": "Checked 10 December 2026. Source: GOV.UK, how much savings interest is tax free."
+      },
+      {
+       "type": "h",
+       "text": "Moving an ISA"
+      },
+      {
+       "type": "p",
+       "text": "If you want to move an ISA to another provider, ask the new provider about an ISA transfer rather than taking the cash out yourself. Money you take out and keep outside an ISA is no longer inside the tax-free account."
       },
       {
        "type": "warn",
-       "text": "ISA rules change. Figures were checked in October 2026. Check gov.uk before each new tax year."
+       "text": "ISA rules change, and this page is general information, not advice about what to do with your money. Check GOV.UK before each new tax year."
       }
      ],
      "sources": [
-      "https://www.gov.uk/individual-savings-accounts",
-      "https://www.closesavings.co.uk/personal/news/cash-isas-how-they-work-and-whats-changing-in-april-2027"
+      "https://www.gov.uk/individual-savings-accounts/how-isas-work",
+      "https://www.gov.uk/individual-savings-accounts/withdrawing-your-money",
+      "https://www.gov.uk/government/publications/changes-to-individual-savings-account-reporting/individual-savings-account-changes-to-reporting",
+      "https://www.gov.uk/apply-tax-free-interest-on-savings/how-much-is-tax-free"
      ],
-     "question_count": 7
+     "question_count": 7,
+     "seo_title": "ISA allowance 2026/27: how much, how many, withdrawals",
+     "seo_description": "The ISA allowance for 2026/27 is £20,000. How many ISAs you can have, how withdrawals work and the April 2027 cash ISA limit. Checked on GOV.UK.",
+     "no_offers": true,
+     "faq": [
+      {
+       "q": "What is the ISA allowance for 2026/27?",
+       "a": "£20,000 in total across all your ISAs, from 6 April 2026 to 5 April 2027 (GOV.UK, checked 10 December 2026)."
+      },
+      {
+       "q": "Can I have more than one cash ISA?",
+       "a": "You can pay into more than one cash ISA in the same tax year, as long as your total payments across all ISAs stay within £20,000. You can only pay into one Lifetime ISA a year (GOV.UK, checked 10 December 2026)."
+      },
+      {
+       "q": "Can you take money out of an ISA?",
+       "a": "Yes, at any time without losing the tax benefits. Whether you can put it back in the same tax year without using more allowance depends on whether your ISA is flexible (GOV.UK, checked 10 December 2026)."
+      },
+      {
+       "q": "Is the cash ISA limit changing in April 2027?",
+       "a": "No. The planned cut to £12,000 for under-65s is not going ahead, according to a GOV.UK policy paper published on 19 November 2026."
+      }
+     ]
     },
     {
      "id": "pb-save-premium-bonds",
@@ -833,7 +918,14 @@
       "https://www.fca.org.uk/investsmart",
       "https://www.moneyhelper.org.uk/en/savings/investing"
      ],
-     "question_count": 16
+     "question_count": 16,
+     "see_also": [
+      {
+       "href": "/guides/isas/",
+       "title": "ISAs: allowance, how many, withdrawals",
+       "note": "The 2026/27 ISA rules, checked on GOV.UK."
+      }
+     ]
     },
     {
      "id": "pb-inv-funds-fees",
@@ -1077,7 +1169,14 @@
       "https://register.fca.org.uk/",
       "https://www.moneyhelper.org.uk/"
      ],
-     "question_count": 0
+     "question_count": 0,
+     "see_also": [
+      {
+       "href": "/guides/isas/",
+       "title": "ISAs: allowance, how many, withdrawals",
+       "note": "The 2026/27 ISA rules, checked on GOV.UK."
+      }
+     ]
     }
    ]
   },
