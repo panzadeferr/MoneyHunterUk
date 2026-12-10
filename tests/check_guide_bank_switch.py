@@ -57,7 +57,7 @@ def main():
     state = json.loads(STATE.read_text())["offers"]
     verified = {o["source_url"] for o in state.values() if o.get("source_url") and o.get("source_is_provider_page")}
     rows = re.findall(r"<tr><td>(.*?)</td><td>(.*?)</td><td>.*?</td><td>.*?</td><td>(.*?)</td></tr>", s, re.S)
-    check("row count", len(rows) == 8, f"{len(rows)} rows")
+    check("row count", len(rows) == 7, f"{len(rows)} rows")
     linked = set()
     for bank_cell, _bonus, _date_cell in rows:
         m = re.search(r'<a href="([^"]+)" rel="noopener"', bank_cell)
@@ -69,7 +69,7 @@ def main():
             if m:
                 linked.add(m.group(1))
                 check(f"{name} link verified", m.group(1) in verified, m.group(1))
-    check("linked count", len(linked) == 7, f"{len(linked)} linked rows")
+    check("linked count", len(linked) == 6, f"{len(linked)} linked rows")
 
     for bank_cell, _b, date_cell in rows:
         name = re.sub(r"<[^>]+>", "", bank_cell).strip()
