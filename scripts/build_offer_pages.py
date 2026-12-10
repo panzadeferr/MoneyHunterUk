@@ -246,12 +246,16 @@ footer { color: var(--tl); font-size: 13px; border-top: 1px solid var(--line); m
 """
 
 
+# Pages Google skipped as thin; kept for visitors but marked noindex until they have more than a stub.
+FORCE_NOINDEX = {"fidelity-invest", "scottish-power-utilities"}
+
+
 def build_page(store_label, t, rows, today, slug, markers):
     """rows: list of (deal, st). One page per store+type."""
     st = rows[0][1]
     amt = amount_text(rows[0][0], st, t)
     label = TYPE_LABELS.get(t, "offer")
-    verified = bool(st.get("last_checked"))
+    verified = bool(st.get("last_checked")) and slug not in FORCE_NOINDEX
     h1 = "{} {}".format(store_label, label)
     if amt and "value varies" not in amt and len(amt) <= 18:
         h1 += ": " + amt
@@ -388,7 +392,7 @@ def main():
         rows = [(d, pol.state_for(mop.STATE, d.get("store"))) for d in ds]
         build_page(store_label, t, rows, today, slug, markers)
         st = rows[0][1]
-        (indexed if st.get("last_checked") else noindex).append(slug)
+        (indexed if st.get("last_checked") and slug not in FORCE_NOINDEX else noindex).append(slug)
     (OUT / "index.json").write_text(json.dumps(
         {"checked": today, "pages": sorted(indexed), "noindex": sorted(noindex)}, indent=1), encoding="utf-8")
     print("pages: {} ({} indexed, {} noindex)".format(len(indexed) + len(noindex), len(indexed), len(noindex)))
