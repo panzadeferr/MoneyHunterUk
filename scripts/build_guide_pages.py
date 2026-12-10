@@ -69,6 +69,9 @@ def render_body(body):
         elif t=="key":o.append('<div class="box"><div class="lbl">Key points</div><ul>'+"".join(f"<li>{E(i)}</li>" for i in b["items"])+"</ul></div>")
         elif t=="tip":o.append(f'<div class="box"><div class="lbl">Tip</div><p>{E(b["text"])}</p></div>')
         elif t=="warn":o.append(f'<div class="box warn"><div class="lbl">Watch out</div><p>{E(b["text"])}</p></div>')
+        elif t=="ads":
+            li="".join(f'<li><a href="{E(i["href"])}" rel="sponsored nofollow noopener" target="_blank">{E(i["name"])}</a>: {E(i["note"])}</li>' for i in b["items"])
+            o.append(f'<div class="box"><div class="lbl"><span style="display:inline-block;font-size:11px;font-weight:800;background:#ffb454;color:#1a1000;border-radius:4px;padding:1px 6px;margin-right:4px">Ad</span> {E(b["label"])}</div><p>{E(b["text"])}</p><ul>{li}</ul><p>{E(b["foot"])}</p></div>')
         elif t=="table":
             head="".join(f"<th>{E(h)}</th>" for h in b["head"])
             def cell(c,ci):

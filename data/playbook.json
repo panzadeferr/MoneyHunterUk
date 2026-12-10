@@ -644,6 +644,29 @@
        "text": "Checked 10 December 2026. Source: GOV.UK, how much savings interest is tax free."
       },
       {
+       "type": "ads",
+       "label": "Apps that offer a Stocks and Shares ISA",
+       "text": "If you decide a Stocks and Shares ISA is right for you, these apps offer one. They are examples, not a ranking or a recommendation, and I have not compared their fees or investments for you. Compare the charges and the funds on offer before you open anything.",
+       "items": [
+        {
+         "name": "Wealthify",
+         "href": "https://invest.wealthify.com/refer/81122944",
+         "note": "managed Stocks and Shares ISA"
+        },
+        {
+         "name": "Moneybox",
+         "href": "https://go.onelink.me/5M0L?pid=share&c=EN8YW8",
+         "note": "Stocks and Shares ISA with funds and US stocks"
+        },
+        {
+         "name": "Plum",
+         "href": "https://friends.withplum.com/r/RxK7c2fUNa",
+         "note": "Stocks and Shares ISA, which needs a paid Plum plan"
+        }
+       ],
+       "foot": "Ad: these are referral links, and Money Hunters UK may earn a reward if you join, at no cost to you. Capital at risk: investments can go down as well as up and you may get back less than you put in. Check that any firm is on the FCA Register before you use it. This is general information, not advice."
+      },
+      {
        "type": "h",
        "text": "Moving an ISA"
       },
