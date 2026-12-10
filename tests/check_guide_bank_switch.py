@@ -57,7 +57,7 @@ def main():
     state = json.loads(STATE.read_text())["offers"]
     verified = {o["source_url"] for o in state.values() if o.get("source_url") and o.get("source_is_provider_page")}
     rows = re.findall(r"<tr><td>(.*?)</td><td>(.*?)</td><td>.*?</td><td>.*?</td><td>(.*?)</td></tr>", s, re.S)
-    check("row count", len(rows) == 9, f"{len(rows)} rows")
+    check("row count", len(rows) == 8, f"{len(rows)} rows")
     linked = set()
     for bank_cell, _bonus, _date_cell in rows:
         m = re.search(r'<a href="([^"]+)" rel="noopener"', bank_cell)
@@ -69,7 +69,7 @@ def main():
             if m:
                 linked.add(m.group(1))
                 check(f"{name} link verified", m.group(1) in verified, m.group(1))
-    check("linked count", len(linked) == 8, f"{len(linked)} linked rows")
+    check("linked count", len(linked) == 7, f"{len(linked)} linked rows")
 
     for bank_cell, _b, date_cell in rows:
         name = re.sub(r"<[^>]+>", "", bank_cell).strip()
@@ -87,7 +87,7 @@ def main():
         else:
             check(f"{name} not flagged", "Needs re-check" not in date_cell, date_cell)
 
-    check("ends-soon box", "Several offers end this week" in s and "11 December 2026" in s and "10 December 2026" in s)
+    check("ends-soon box", "Some offers end soon" in s and "11 December 2026" in s and "8 January 2027" in s)
     check("first direct deadline is 11 Dec", "Offer ends 11 Dec 2026" in s)
     check("caption explains flags", "needs re-check" in s and "verified links only" in s)
 

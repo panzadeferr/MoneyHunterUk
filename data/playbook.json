@@ -222,18 +222,12 @@
          "Not open if you held a Barclays current account on or before 1 Oct 2026",
          "Checked 7 December 2026"
         ],
-        [
-         "Santander",
-         "£240",
-         "2 qualifying household direct debits, £1,500 paid in, £200 in a Regular Saver within 60 days",
-         "Switch on or after 27 Oct 2026, completed within 60 days",
-         "Checked 7 December 2026"
-        ],
+
         [
          "HSBC",
          "£220",
          "2 direct debits, £2,000 paid in, £500 debit card spend, switch within 60 days",
-         "Ends 10 Dec 2026",
+         "Check HSBC for the end date",
          "Checked 7 December 2026"
         ],
         [
@@ -247,8 +241,8 @@
          "Lloyds / Club Lloyds",
          "£200",
          "At least 3 active direct debits moved",
-         "Open 17 Sep 2026 to 9 Dec 2026, start the switch by 9 Dec 2026 (Lloyds page, checked 4 Dec 2026)",
-         "Checked 4 December 2026"
+         "Start the switch by 8 Jan 2027; switches started from 6 Dec are paid after Christmas (Lloyds landing page, checked 10 Dec 2026; some Lloyds pages still show 9 Dec)",
+         "Checked 10 December 2026"
         ],
         [
          "NatWest",
@@ -282,7 +276,7 @@
       },
       {
        "type": "warn",
-       "text": "Several offers end this week: HSBC on 10 December 2026, first direct on 11 December 2026, and Lloyds needs the switch started by 9 December 2026. Check each bank's own page for the exact terms before you apply."
+       "text": "Some offers end soon: first direct ends on 11 December 2026 and Lloyds shows a start-by date of 8 January 2027. Some bank pages show different dates, so check each bank's own page for the exact terms before you apply."
       },
       {
        "type": "tip",
