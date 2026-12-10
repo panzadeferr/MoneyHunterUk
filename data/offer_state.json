@@ -826,10 +826,10 @@
    "source_is_provider_page": true,
    "last_checked": "2026-12-10",
    "checked_by": "fetch",
-   "status": "check",
+   "status": "ended",
    "fca_priority": 2,
-   "hidden": false,
-   "hidden_reason": "",
+   "hidden": true,
+   "hidden_reason": "Removed 2026-12-10: HSBC's own Bank Account page (fetched 10 Dec 2026) says the £220 offer ends 10 December 2026.",
    "notes": "2026-11-25 HSBC's own switching page read in the owner's browser: £220 and £500 Premier shown as current. MSE's link deadline of 4pm 25 Nov applied to MSE's link only."
   },
   "hsbcpremier": {
