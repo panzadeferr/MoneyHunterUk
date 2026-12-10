@@ -113,7 +113,7 @@ for c,a,s in pages:
     srcs="".join(f'<li><a href="{E(u)}" rel="noopener" target="_blank">{E(short(u))}</a></li>' for u in a.get("sources",[]))
     qn=a.get("question_count") or 0
     PRACTICE=(f"There are {qn} practice questions on this topic in the free Coinsworth game. " if qn else "Test yourself with short questions in the free Coinsworth game. ")+"Or open this guide in the app to see live offers and tools."
-    CTA="" if a.get("no_offers") else f'''<div class="cta"><h2>Put it into practice</h2><p>{PRACTICE}</p><div class="btns"><a class="btn" href="/play/?utm_source=guide&amp;utm_medium={E(s)}">Play the game</a><a class="btn alt" href="/app.html?guide={E(a['id'])}">Open in the app</a></div></div>'''
+    CTA="" if a.get("no_offers") else f'''<div class="cta"><h2>Put it into practice</h2><p>{PRACTICE}</p><div class="btns"><a class="btn" href="/play/">Play the game</a><a class="btn alt" href="/app.html?guide={E(a['id'])}">Open in the app</a></div></div>'''
     page=f"""<!DOCTYPE html>
 <html lang="en-GB">
 <head>

@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /data/
+Disallow: /all_deals.json
 
 Sitemap: https://moneyhunters.co.uk/sitemap.xml
