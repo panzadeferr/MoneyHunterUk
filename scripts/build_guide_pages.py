@@ -107,6 +107,7 @@ for c,a,s in pages:
         FAQLD='\n<script type="application/ld+json">'+json.dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q["q"],"acceptedAnswer":{"@type":"Answer","text":q["a"]}} for q in faq]},ensure_ascii=False)+"</script>"
     STALECSS=".stale{color:var(--warn);font-weight:700;font-size:12px;letter-spacing:.03em;text-transform:uppercase}" if any(re.search(r" · (Needs re-check|No verified page yet)$",str(c)) for b in a["body"] if b["type"]=="table" for r in b["rows"] for c in r) else ""
     rel=[x for x in c["articles"] if x["id"]!=a["id"] and x.get("body")][:4]
+    seealso="".join(f'<a href="{E(x["href"])}">{E(x["title"])}<span>{E(x["note"])}</span></a>' for x in (a.get("see_also") or []))
     relhtml="".join(f'<a href="/guides/{slugs[x["id"]]}/">{E(x["title"])}<span>{E(x["summary"])}</span></a>' for x in rel)
     def short(u):return re.sub(r"^https?://(www\.)?","",u)
     srcs="".join(f'<li><a href="{E(u)}" rel="noopener" target="_blank">{E(short(u))}</a></li>' for u in a.get("sources",[]))
@@ -144,7 +145,7 @@ for c,a,s in pages:
 <h2>Sources</h2>
 <ul class="src">{srcs}</ul>
 {"" if a.get("no_offers") else NEWS}
-<h2>More in {E(c['title'])}</h2>
+{('<h2>Related guides</h2><div class="rel">'+seealso+'</div>'+chr(10)) if seealso else ''}<h2>More in {E(c['title'])}</h2>
 <div class="rel">{relhtml or '<p>More guides are on the <a href="/guides/">guides page</a>.</p>'}</div>
 {DISC}
 </main>
