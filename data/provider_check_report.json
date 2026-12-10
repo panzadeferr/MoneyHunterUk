@@ -2,10 +2,10 @@
  "_doc": "Report only. Written by scripts/offer_autoupdate.py on each scraper run. Never edits offers.",
  "date": "2026-12-10",
  "counts": {
-  "matched": 15,
-  "differs": 11,
+  "matched": 14,
+  "differs": 10,
   "gone": 2,
-  "error": 21
+  "error": 23
  },
  "no_provider_page": [
   "Airtime",
@@ -226,13 +226,8 @@
   {
    "provider": "HSBC",
    "our_amount": "£220",
-   "page_amounts": [
-    100.0,
-    220.0,
-    500.0,
-    2000.0
-   ],
-   "verdict": "matched",
+   "page_amounts": [],
+   "verdict": "error",
    "url": "https://www.hsbc.co.uk/current-accounts/switching-to-hsbc/"
   },
   {
@@ -381,11 +376,8 @@
   {
    "provider": "Talktalk",
    "our_amount": "£50",
-   "page_amounts": [
-    3.0,
-    6.0
-   ],
-   "verdict": "differs",
+   "page_amounts": [],
+   "verdict": "error",
    "url": "https://www.talktalk.co.uk/"
   },
   {
@@ -413,7 +405,6 @@
    "provider": "Tide",
    "our_amount": "£100",
    "page_amounts": [
-    11.0,
     24.99,
     100.0,
     200.0
