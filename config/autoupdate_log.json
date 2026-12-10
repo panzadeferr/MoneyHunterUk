@@ -8529,5 +8529,290 @@
   "reason": "real fetch matched the provider page",
   "run_id": "20261209T112650Z",
   "timestamp": "2026-12-09T11:26:50+00:00"
+ },
+ {
+  "key": "barclays",
+  "source_url": "https://www.barclays.co.uk/current-accounts/switch-offer/",
+  "observed_at": "2026-12-10",
+  "kind": "last_checked",
+  "field": "last_checked",
+  "before": {
+   "last_checked": "2026-12-09",
+   "checked_by": "fetch"
+  },
+  "after": {
+   "last_checked": "2026-12-10",
+   "checked_by": "fetch"
+  },
+  "decision": "auto",
+  "reason": "real fetch matched the provider page",
+  "run_id": "20261210T014600Z",
+  "timestamp": "2026-12-10T01:46:00+00:00"
+ },
+ {
+  "key": "barclayspremier",
+  "source_url": "https://www.barclays.co.uk/current-accounts/premier-switch-offer/",
+  "observed_at": "2026-12-10",
+  "kind": "last_checked",
+  "field": "last_checked",
+  "before": {
+   "last_checked": "2026-12-09",
+   "checked_by": "fetch"
+  },
+  "after": {
+   "last_checked": "2026-12-10",
+   "checked_by": "fetch"
+  },
+  "decision": "auto",
+  "reason": "real fetch matched the provider page",
+  "run_id": "20261210T014600Z",
+  "timestamp": "2026-12-10T01:46:00+00:00"
+ },
+ {
+  "key": "cashbackcouk",
+  "source_url": "https://www.cashback.co.uk/",
+  "observed_at": "2026-12-10",
+  "kind": "last_checked",
+  "field": "last_checked",
+  "before": {
+   "last_checked": "2026-12-09",
+   "checked_by": "fetch"
+  },
+  "after": {
+   "last_checked": "2026-12-10",
+   "checked_by": "fetch"
+  },
+  "decision": "auto",
+  "reason": "real fetch matched the provider page",
+  "run_id": "20261210T014600Z",
+  "timestamp": "2026-12-10T01:46:00+00:00"
+ },
+ {
+  "key": "chaseuk",
+  "source_url": "https://www.chase.co.uk/legal/refer-a-friend-2-terms-and-conditions/",
+  "observed_at": "2026-12-10",
+  "kind": "last_checked",
+  "field": "last_checked",
+  "before": {
+   "last_checked": "2026-12-09",
+   "checked_by": "fetch"
+  },
+  "after": {
+   "last_checked": "2026-12-10",
+   "checked_by": "fetch"
+  },
+  "decision": "auto",
+  "reason": "real fetch matched the provider page",
+  "run_id": "20261210T014600Z",
+  "timestamp": "2026-12-10T01:46:00+00:00"
+ },
+ {
+  "key": "edfenergy",
+  "source_url": "https://www.edfenergy.com/refer-a-friend",
+  "observed_at": "2026-12-10",
+  "kind": "last_checked",
+  "field": "last_checked",
+  "before": {
+   "last_checked": "2026-12-09",
+   "checked_by": "fetch"
+  },
+  "after": {
+   "last_checked": "2026-12-10",
+   "checked_by": "fetch"
+  },
+  "decision": "auto",
+  "reason": "real fetch matched the provider page",
+  "run_id": "20261210T014600Z",
+  "timestamp": "2026-12-10T01:46:00+00:00"
+ },
+ {
+  "key": "eonnext",
+  "source_url": "https://www.eonnext.com/",
+  "observed_at": "2026-12-10",
+  "kind": "last_checked",
+  "field": "last_checked",
+  "before": {
+   "last_checked": "2026-12-09",
+   "checked_by": "fetch"
+  },
+  "after": {
+   "last_checked": "2026-12-10",
+   "checked_by": "fetch"
+  },
+  "decision": "auto",
+  "reason": "real fetch matched the provider page",
+  "run_id": "20261210T014600Z",
+  "timestamp": "2026-12-10T01:46:00+00:00"
+ },
+ {
+  "key": "hsbc",
+  "source_url": "https://www.hsbc.co.uk/current-accounts/switching-to-hsbc/",
+  "observed_at": "2026-12-10",
+  "kind": "last_checked",
+  "field": "last_checked",
+  "before": {
+   "last_checked": "2026-12-09",
+   "checked_by": "fetch"
+  },
+  "after": {
+   "last_checked": "2026-12-10",
+   "checked_by": "fetch"
+  },
+  "decision": "auto",
+  "reason": "real fetch matched the provider page",
+  "run_id": "20261210T014600Z",
+  "timestamp": "2026-12-10T01:46:00+00:00"
+ },
+ {
+  "key": "hyperoptic",
+  "source_url": "https://www.hyperoptic.com/",
+  "observed_at": "2026-12-10",
+  "kind": "last_checked",
+  "field": "last_checked",
+  "before": {
+   "last_checked": "2026-12-09",
+   "checked_by": "fetch"
+  },
+  "after": {
+   "last_checked": "2026-12-10",
+   "checked_by": "fetch"
+  },
+  "decision": "auto",
+  "reason": "real fetch matched the provider page",
+  "run_id": "20261210T014600Z",
+  "timestamp": "2026-12-10T01:46:00+00:00"
+ },
+ {
+  "key": "nationwide",
+  "source_url": "https://www.nationwide.co.uk/current-accounts/flexdirect",
+  "observed_at": "2026-12-10",
+  "kind": "last_checked",
+  "field": "last_checked",
+  "before": {
+   "last_checked": "2026-12-09",
+   "checked_by": "fetch"
+  },
+  "after": {
+   "last_checked": "2026-12-10",
+   "checked_by": "fetch"
+  },
+  "decision": "auto",
+  "reason": "real fetch matched the provider page",
+  "run_id": "20261210T014600Z",
+  "timestamp": "2026-12-10T01:46:00+00:00"
+ },
+ {
+  "key": "natwest",
+  "source_url": "https://www.natwest.com/current-accounts.html",
+  "observed_at": "2026-12-10",
+  "kind": "last_checked",
+  "field": "last_checked",
+  "before": {
+   "last_checked": "2026-12-09",
+   "checked_by": "fetch"
+  },
+  "after": {
+   "last_checked": "2026-12-10",
+   "checked_by": "fetch"
+  },
+  "decision": "auto",
+  "reason": "real fetch matched the provider page",
+  "run_id": "20261210T014600Z",
+  "timestamp": "2026-12-10T01:46:00+00:00"
+ },
+ {
+  "key": "ribbon",
+  "source_url": "https://www.ribbonrewards.io/",
+  "observed_at": "2026-12-10",
+  "kind": "last_checked",
+  "field": "last_checked",
+  "before": {
+   "last_checked": "2026-12-09",
+   "checked_by": "fetch"
+  },
+  "after": {
+   "last_checked": "2026-12-10",
+   "checked_by": "fetch"
+  },
+  "decision": "auto",
+  "reason": "real fetch matched the provider page",
+  "run_id": "20261210T014600Z",
+  "timestamp": "2026-12-10T01:46:00+00:00"
+ },
+ {
+  "key": "roostermoney",
+  "source_url": "https://www.roostermoney.com/",
+  "observed_at": "2026-12-10",
+  "kind": "last_checked",
+  "field": "last_checked",
+  "before": {
+   "last_checked": null,
+   "checked_by": null
+  },
+  "after": {
+   "last_checked": "2026-12-10",
+   "checked_by": "fetch"
+  },
+  "decision": "auto",
+  "reason": "real fetch matched the provider page",
+  "run_id": "20261210T014600Z",
+  "timestamp": "2026-12-10T01:46:00+00:00"
+ },
+ {
+  "key": "starlingbank",
+  "source_url": "https://www.starlingbank.com/referral/",
+  "observed_at": "2026-12-10",
+  "kind": "last_checked",
+  "field": "last_checked",
+  "before": {
+   "last_checked": "2026-12-09",
+   "checked_by": "fetch"
+  },
+  "after": {
+   "last_checked": "2026-12-10",
+   "checked_by": "fetch"
+  },
+  "decision": "auto",
+  "reason": "real fetch matched the provider page",
+  "run_id": "20261210T014600Z",
+  "timestamp": "2026-12-10T01:46:00+00:00"
+ },
+ {
+  "key": "tide",
+  "source_url": "https://www.tide.co/terms/referral-terms/",
+  "observed_at": "2026-12-10",
+  "kind": "last_checked",
+  "field": "last_checked",
+  "before": {
+   "last_checked": "2026-12-09",
+   "checked_by": "fetch"
+  },
+  "after": {
+   "last_checked": "2026-12-10",
+   "checked_by": "fetch"
+  },
+  "decision": "auto",
+  "reason": "real fetch matched the provider page",
+  "run_id": "20261210T014600Z",
+  "timestamp": "2026-12-10T01:46:00+00:00"
+ },
+ {
+  "key": "cooperativebank",
+  "source_url": "https://www.co-operativebank.co.uk/products/bank-accounts/switch-offer/",
+  "observed_at": "2026-12-10",
+  "kind": "last_checked",
+  "field": "last_checked",
+  "before": {
+   "last_checked": "2026-12-09",
+   "checked_by": "fetch"
+  },
+  "after": {
+   "last_checked": "2026-12-10",
+   "checked_by": "fetch"
+  },
+  "decision": "auto",
+  "reason": "real fetch matched the provider page",
+  "run_id": "20261210T014600Z",
+  "timestamp": "2026-12-10T01:46:00+00:00"
  }
 ]

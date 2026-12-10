@@ -1,9 +1,9 @@
 {
  "_doc": "Report only. Written by scripts/offer_autoupdate.py on each scraper run. Never edits offers.",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "counts": {
   "matched": 15,
-  "differs": 12,
+  "differs": 11,
   "gone": 2,
   "error": 21
  },
@@ -84,7 +84,7 @@
     100.0,
     150.0,
     400.0,
-    3460031.0
+    3463764.0
    ],
    "verdict": "matched",
    "url": "https://www.cashback.co.uk/"
@@ -343,9 +343,10 @@
    "our_amount": "£20",
    "page_amounts": [
     1.99,
-    19.99
+    19.99,
+    20.0
    ],
-   "verdict": "differs",
+   "verdict": "matched",
    "url": "https://www.roostermoney.com/"
   },
   {
@@ -540,17 +541,6 @@
    "page_amounts": [],
    "verdict": "error",
    "url": "https://www.scottishpower.co.uk/referral-offer"
-  },
-  {
-   "provider": "Santander",
-   "our_amount": "£240",
-   "page_amounts": [
-    200.0,
-    240.0,
-    1500.0
-   ],
-   "verdict": "matched",
-   "url": "https://www.santander.co.uk/personal/support/current-accounts/eligible-to-switch"
   },
   {
    "provider": "Co-operative Bank",
