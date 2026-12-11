@@ -18,6 +18,13 @@ ok('title is the Dilemma', /The After-Christmas Dilemma/.test(await p.textConten
 p = await open('?mh_date=2026-12-26');
 ok('main launch headline', /Beat the Clutter Monster/.test(await p.textContent('#lede')) && !(await p.isVisible('#softnote')));
 ok('offers visible in season', await p.isVisible('#vinted'));
+ok('Lloyds block shows, no referral, own switch page', await p.isVisible('#lloyds') && (await p.$$eval('#lloyds a', as => as.map(a => a.href))).every(h => h === 'https://www.lloydsbank.com/current-accounts/switch.html'));
+ok('Lloyds text keeps £200 and 3 direct debits', /£200/.test(await p.textContent('#lloyds')) && /3 active direct debits/.test(await p.textContent('#lloyds')));
+ok('Lebara link present, labelled Ad and sponsored', await p.evaluate(()=>{const a=[...document.querySelectorAll('a')].find(x=>/aklam\.io/.test(x.href));return !!a&&/Ad/.test(a.textContent)&&/sponsored/.test(a.rel)}));
+p = await open('?mh_date=2027-01-08');
+ok('Lloyds still shown on 8 Jan 2027', await p.isVisible('#lloyds'));
+p = await open('?mh_date=2027-01-09');
+ok('Lloyds removes itself from 9 Jan 2027', !(await p.isVisible('#lloyds')));
 p = await open('?mh_date=2027-03-01');
 ok('season ended message', await p.isVisible('#ended') && !(await p.isVisible('#vinted')));
 p = await open('?mh_date=2027-02-28');

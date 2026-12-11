@@ -36,6 +36,13 @@ p{margin-bottom:10px}
 .btn{display:inline-block;padding:11px 18px;border-radius:10px;background:var(--g);color:#04130b;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
 .btn.alt{background:transparent;color:var(--g);border:1px solid var(--g)}
 .btn.danger{background:transparent;color:var(--warn);border:1px solid var(--warn)}
+details.offer>summary{cursor:pointer;font-weight:700;list-style:none;display:flex;align-items:center;gap:8px;min-height:44px}
+details.offer>summary::-webkit-details-marker{display:none}
+details.offer>summary::after{content:"\25BE";margin-left:auto;color:var(--g);font-size:18px}
+details.offer[open]>summary::after{content:"\25B4"}
+details.offer>summary:focus-visible{outline:2px solid var(--g);outline-offset:4px;border-radius:6px}
+details.offer>summary .ad{margin-right:0}
+details.offer .body{margin-top:8px}
 .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
 form .row{display:flex;flex-direction:column;gap:4px;margin-bottom:12px}
 label{font-size:14px;color:var(--t)}
@@ -114,33 +121,39 @@ td button{background:none;border:1px solid var(--line);color:var(--tm);border-ra
 <div id="offers">
 <section aria-labelledby="sellh">
 <h2 id="sellh">Where to sell or swap</h2>
-<div class="box" id="vinted"><h3>Vinted</h3>
-<p><span class="ad">Ad</span>Sign up in a web browser with our referral link. List 3 items within 7 days of registering for £5 in vouchers. Sell an item to another member with Buy now within 30 days for £10 more in vouchers. Up to £15 in all. Vouchers are not cash and expire after 90 days. Terms apply. We may earn a commission. Checked 4 December 2026 on Vinted's referral terms.</p>
-<div class="btns"><a class="btn" data-ref="1" href="https://www.vinted.co.uk/invite/albertino23/FVvAn7iCzAHrz2sa1vxya3wdom7wopyvg" rel="sponsored nofollow noopener" target="_blank">Vinted with our referral link (Ad)</a><a class="btn alt" href="https://www.vinted.co.uk/" rel="nofollow noopener" target="_blank">Vinted without our link</a></div></div>
-<div class="box" id="ebay"><h3>eBay</h3>
-<p>No referral link. eBay says selling is free for UK private sellers, except motors. Some extra fees can apply, for example for optional upgrades or posting abroad. Checked 4 December 2026 on eBay's fees page.</p>
-<div class="btns"><a class="btn alt" href="https://www.ebay.co.uk/" rel="nofollow noopener" target="_blank">eBay</a></div></div>
-<div class="box" id="cardyard"><h3>Gift cards: Cardyard</h3>
+<details class="box offer" id="vinted"><summary><span class="st">Vinted</span><span class="ad">Ad</span></summary><div class="body">
+<p><span class="ad">Ad</span>Sign up in a web browser with our referral link. List 3 items within 7 days of registering for £5 in vouchers. Sell an item to another member with Buy now within 30 days for £10 more in vouchers. Up to £15 in all. Vouchers are not cash, expire after 90 days and only work on item prices of £15 or more. Terms apply. We may earn a commission. Checked 11 December 2026 on Vinted's referral terms.</p>
+<div class="btns"><a class="btn" data-ref="1" href="https://www.vinted.co.uk/invite/albertino23/FVvAn7iCzAHrz2sa1vxya3wdom7wopyvg" rel="sponsored nofollow noopener" target="_blank">Vinted with our referral link (Ad)</a><a class="btn alt" href="https://www.vinted.co.uk/" rel="nofollow noopener" target="_blank">Vinted without our link</a></div></div></details>
+<details class="box offer" id="ebay"><summary><span class="st">eBay</span></summary><div class="body">
+<p>No referral link. eBay says selling is free for UK private sellers, except motors. Some extra fees can apply, for example for optional upgrades or posting abroad. Checked 11 December 2026 on eBay's fees page.</p>
+<div class="btns"><a class="btn alt" href="https://www.ebay.co.uk/" rel="nofollow noopener" target="_blank">eBay</a></div></div></details>
+<details class="box offer" id="cardyard"><summary><span class="st">Gift cards: Cardyard</span></summary><div class="body">
 <p>No referral link. Buyers usually pay below face value, so you will get less than the card is worth. Check the payment time and the terms before you sell.</p>
-<div class="btns"><a class="btn alt" href="https://www.cardyard.co.uk/" rel="nofollow noopener" target="_blank">Cardyard</a></div></div>
-<div class="box"><h3>Keep it or donate it</h3>
-<p>Keep it: write the expiry date down and use it. Donate it: take it to a local charity shop.</p></div>
+<div class="btns"><a class="btn alt" href="https://www.cardyard.co.uk/" rel="nofollow noopener" target="_blank">Cardyard</a></div></div></details>
+<details class="box offer"><summary><span class="st">Keep it or donate it</span></summary><div class="body">
+<p>Keep it: write the expiry date down and use it. Donate it: take it to a local charity shop.</p></div></details>
 </section>
 
 <section aria-labelledby="bizh">
 <h2 id="bizh">Tell us what you do</h2>
 <div class="box"><div class="chk"><input type="checkbox" id="biz"><label for="biz">I buy or make things to sell</label></div></div>
-<div class="box hidden" id="tide"><h3>Tide business account</h3>
-<p><span class="ad">Ad</span>Your clear-out is becoming a side business? Give its money its own account. Tide: £100 when you open a business account with our referral link and spend £500 on the Tide card within 90 days of opening. The reward can differ by plan. Terms apply. We may earn a commission. Checked 4 December 2026 on Tide's referral terms.</p>
-<div class="btns"><a class="btn" data-ref="1" href="https://api.tide.co/su/kw1VE" rel="sponsored nofollow noopener" target="_blank">Tide with our referral link (Ad)</a></div></div>
+<details class="box offer hidden" id="tide"><summary><span class="st">Turning items into a business?</span><span class="ad">Ad</span></summary><div class="body">
+<p><span class="ad">Ad</span>Are you turning your unwanted items into a business? Open a business account and start the journey with a little extra. Tide pays £100 when you open a business account with our referral link and spend £500 on the Tide card within 90 days of opening. The reward can differ by plan. Terms apply. We may earn a commission. Checked 11 December 2026 on Tide's referral terms.</p>
+<div class="btns"><a class="btn" data-ref="1" href="https://api.tide.co/su/kw1VE" rel="sponsored nofollow noopener" target="_blank">Tide with our referral link (Ad)</a></div></div></details>
 </section>
 
 <section aria-labelledby="resh">
 <h2 id="resh">Reset January</h2>
-<div class="box"><p><span class="ad">Ad</span>Energy and mobile. Compare price and contract first. These are referral links and we may earn a commission.</p>
-<div class="btns"><a class="btn alt" data-ref="1" href="https://share.octopus.energy/ocean-quoll-258" rel="sponsored nofollow noopener" target="_blank">Octopus Energy (Ad)</a><a class="btn alt" data-ref="1" href="https://aklam.io/hgY3HOvR" rel="sponsored nofollow noopener" target="_blank">Lebara (Ad)</a></div></div>
-<div class="box"><p><span class="ad">Ad</span>Sales shopping. Cashback can be rejected or delayed, so do not buy extra to earn it. These are referral links and we may earn a commission.</p>
-<div class="btns"><a class="btn alt" data-ref="1" href="https://www.topcashback.co.uk/ref/Panzadeferr/?source_id=4" rel="sponsored nofollow noopener" target="_blank">TopCashback (Ad)</a><a class="btn alt" data-ref="1" href="https://quidco.onelink.me/nKzg/v2f3f7m0" rel="sponsored nofollow noopener" target="_blank">Quidco (Ad)</a><a class="btn alt" data-ref="1" href="https://get.cheddar.me/app/FVESBGB" rel="sponsored nofollow noopener" target="_blank">Cheddar (Ad)</a><a class="btn alt" data-ref="1" href="https://everup.onelink.me/9lgD/63eer6au" rel="sponsored nofollow noopener" target="_blank">Everup (Ad)</a><a class="btn alt" data-ref="1" href="https://www.jamdoughnut.com/" rel="sponsored nofollow noopener" target="_blank">Jam Doughnut (Ad) · code 8TGF</a></div></div>
+<details class="box offer"><summary><span class="st">Energy: Octopus and Lebara</span><span class="ad">Ad</span></summary><div class="body"><p><span class="ad">Ad</span>Energy. Compare price and contract first. This is a referral link and we may earn a commission.</p>
+<div class="btns"><a class="btn alt" data-ref="1" href="https://share.octopus.energy/ocean-quoll-258" rel="sponsored nofollow noopener" target="_blank">Octopus Energy (Ad)</a><a class="btn alt" data-ref="1" href="https://aklam.io/hgY3HOvR" rel="sponsored nofollow noopener" target="_blank">Lebara (Ad)</a></div></div></details>
+<details class="box offer"><summary><span class="st">Shopping the sales? Cashback sites</span><span class="ad">Ad</span></summary><div class="body">
+<p><span class="ad">Ad</span>Cashback sites can pay you a share of what you spend when you shop through them. These are our referral links, so we may earn a commission if you join. Cashback can be rejected or delayed, so do not buy extra just to earn it. Check each site's terms before you sign up.</p>
+<div class="btns"><a class="btn" data-ref="1" href="https://www.topcashback.co.uk/ref/Panzadeferr/?source_id=4" rel="sponsored nofollow noopener" target="_blank">TopCashback with our referral link (Ad)</a><a class="btn" data-ref="1" href="https://quidco.onelink.me/nKzg/v2f3f7m0" rel="sponsored nofollow noopener" target="_blank">Quidco with our referral link (Ad)</a></div></div></details>
+<details class="box offer"><summary><span class="st">More apps we use</span><span class="ad">Ad</span></summary><div class="body"><p><span class="ad">Ad</span>More apps we use. These are referral links and we may earn a commission. Terms apply.</p>
+<div class="btns"><a class="btn alt" data-ref="1" href="https://get.cheddar.me/app/FVESBGB" rel="sponsored nofollow noopener" target="_blank">Cheddar (Ad)</a><a class="btn alt" data-ref="1" href="https://everup.onelink.me/9lgD/63eer6au" rel="sponsored nofollow noopener" target="_blank">Everup (Ad)</a><a class="btn alt" data-ref="1" href="https://www.jamdoughnut.com/" rel="sponsored nofollow noopener" target="_blank">Jam Doughnut (Ad) · code 8TGF</a></div></div></details>
+<details class="box offer" id="lloyds" data-until="2027-01-08"><summary><span class="st">Bank switch: Lloyds</span></summary><div class="body">
+<p>No referral link. Lloyds offers £200 when you switch to a new Club Lloyds, Club Lloyds Silver, Club Lloyds Platinum or Lloyds Premier account with the Current Account Switch Service. The switch must include at least 3 active direct debits from your old account. Direct debits set up after the switch starts, standing orders and recurring card payments do not count. Lloyds says it pays within 14 working days of your switch starting. You cannot take part if you have had a switching offer from Lloyds, Halifax or Bank of Scotland since 1 January 2023. Monthly account fees can apply, and Lloyds can withdraw the offer without notice. Start your switch by 8 January 2027. Checked 11 December 2026 on Lloyds' switch page.</p>
+<div class="btns"><a class="btn alt" href="https://www.lloydsbank.com/current-accounts/switch.html" rel="nofollow noopener" target="_blank">Lloyds switch page</a></div></div></details>
 </section>
 
 <section aria-labelledby="learnh">
@@ -163,6 +176,7 @@ function today(){
   try{return new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date())}catch(e){return new Date().toISOString().slice(0,10)}
 }
 var d=today();
+var ll=document.getElementById('lloyds');if(ll&&d>ll.getAttribute('data-until'))ll.classList.add('hidden');
 var lede=document.getElementById('lede'),soft=document.getElementById('softnote');
 if(d<SOFT_END){
   lede.textContent='Get ready: clear some space first. Keep it, sell it or swap it? No sign-up needed.';
