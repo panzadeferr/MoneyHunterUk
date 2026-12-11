@@ -15,7 +15,7 @@ def nice(d):
 pb=json.load(open(os.path.join(ROOT,"data","playbook.json"),encoding="utf-8"))
 NEWS='<div class="box"><div class="lbl">Email</div><p>The Money Drop: a regular email with the freshest UK bank switches, cashback and share-bonus offers. Free, unsubscribe any time.</p><iframe loading="lazy" title="Subscribe to the Money Drop" width="540" height="305" src="https://74f208ba.sibforms.com/v2/serve/MUIFAFatJ19YBCgL_8OC4uZ5fBePkhu7SoQvYgtr0wdDAHDh8p3INb8HL95eBukwXmcw6eSy9l21fAZ9j904cUItf6li832Ro_b8bIkYS6DRWodkrhDtEnh_e_Uby_2jvxs6ApPdjg9-KI3K69aSvIwTx7GL_JoR-9iAg5078QebcnjT28u-EKbYoAA6YamSH3UvqHQA_Nj4w9bvyw==" frameborder="0" scrolling="auto" style="display:block;max-width:100%;border:0"></iframe></div>'
 UMAMI_OPTOUT="<script>try{var q=new URLSearchParams(location.search).get('mh_me');if(q==='1')localStorage.setItem('umami.disabled','1');else if(q==='0')localStorage.removeItem('umami.disabled')}catch(e){}</script>"
-UMAMI=UMAMI_OPTOUT+'<script defer src="https://cloud.umami.is/script.js" data-website-id="f9d2c068-643f-4cfc-847e-c22fec24bafe"></script>'
+UMAMI=UMAMI_OPTOUT+'<script defer src="https://cloud.umami.is/script.js" data-website-id="f9d2c068-643f-4cfc-847e-c22fec24bafe"></script>'+'<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-mhad]");if(a&&window.mhTrack)mhTrack("guide-ad-click",{provider:(a.getAttribute("data-mhad")||"").slice(0,60)})},{passive:true});</script>'
 CSS="""
 :root{--bg:#080b10;--bg2:#0d1219;--bg3:#131b26;--g:#1fe887;--gl:rgba(31,232,135,.12);--t:#f0f4f8;--tm:#a3b2c4;--tl:#6b7d92;--line:rgba(255,255,255,.08);--warn:#ffb454;--fh:'Inter',system-ui,sans-serif;--fb:'DM Sans',system-ui,sans-serif}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -70,7 +70,7 @@ def render_body(body):
         elif t=="tip":o.append(f'<div class="box"><div class="lbl">Tip</div><p>{E(b["text"])}</p></div>')
         elif t=="warn":o.append(f'<div class="box warn"><div class="lbl">Watch out</div><p>{E(b["text"])}</p></div>')
         elif t=="ads":
-            li="".join(f'<li><a href="{E(i["href"])}" rel="sponsored nofollow noopener" target="_blank">{E(i["name"])}</a>: {E(i["note"])}</li>' for i in b["items"])
+            li="".join(f'<li><a href="{E(i["href"])}" rel="sponsored nofollow noopener" target="_blank" data-mhad="{E(i["name"])}">{E(i["name"])}</a>: {E(i["note"])}</li>' for i in b["items"])
             o.append(f'<div class="box"><div class="lbl"><span style="display:inline-block;font-size:11px;font-weight:800;background:#ffb454;color:#1a1000;border-radius:4px;padding:1px 6px;margin-right:4px">Ad</span> {E(b["label"])}</div><p>{E(b["text"])}</p><ul>{li}</ul><p>{E(b["foot"])}</p></div>')
         elif t=="table":
             head="".join(f"<th>{E(h)}</th>" for h in b["head"])
