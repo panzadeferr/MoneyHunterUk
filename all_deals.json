@@ -216,19 +216,19 @@
     },
     {
       "store": "Fidelity",
-      "item": "Refer a Friend — £150 Amazon Gift Card Each (friend invests £7,000+)",
-      "deal_price": "£150",
+      "item": "Refer a Friend — £100 Amazon Gift Card Each (friend invests £5,000+ in an ISA)",
+      "deal_price": "£100",
       "link": "https://www.fidelity.co.uk/",
       "type": "invest",
       "category": "invest",
       "badge": "📈 HIGH VALUE INVEST",
       "effort": "15 min · large investment needed",
       "steps": [
-        "Friend opens a Fidelity ISA, SIPP or Investment Account",
-        "Friend invests at least £7,000",
-        "Both get a £150 Amazon gift card"
+        "Friend opens a Fidelity Stocks & Shares ISA",
+        "Friend invests at least £5,000",
+        "Both get a £100 Amazon gift card"
       ],
-      "original_price": "£7000",
+      "original_price": "£5000",
       "saving_percent": 2,
       "stacked_price": 0,
       "best_payment_method": "N/A",
