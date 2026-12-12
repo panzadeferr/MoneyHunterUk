@@ -1,6 +1,6 @@
 {
  "_doc": "Report only. Written by scripts/offer_autoupdate.py on each scraper run. Never edits offers.",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "counts": {
   "matched": 14,
   "differs": 11,
@@ -84,7 +84,7 @@
     100.0,
     150.0,
     400.0,
-    3464570.0
+    3468101.0
    ],
    "verdict": "matched",
    "url": "https://www.cashback.co.uk/"
@@ -386,6 +386,7 @@
     17.5,
     21.0,
     24.5,
+    50.0,
     300.0,
     360.0,
     414.0,
