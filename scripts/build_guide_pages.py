@@ -157,9 +157,17 @@ for c,a,s in pages:
 """
     w(f"guides/{s}/index.html",page)
 # hub
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import build_partner_slots as _bps
+# Partner guides join the hub under their chapter when their feature flag is on (same source as the ad slots).
+phub="".join(
+    f'<a href="/guides/{E(_p["guide_slug"])}/">{E(_p["page"]["title"])}'
+    f'<span>Partner guide &middot; Ad: we may earn a fee</span></a>'
+    for _p in _bps.enabled_partners() if _p.get("guide_slug"))
 sec=""
 for c in chapters:
     items="".join(f'<a href="/guides/{slugs[a["id"]]}/">{E(a["title"])}<span>{E(a["summary"])}</span></a>' for a in c["articles"] if a.get("body"))
+    if c["id"]=="investing": items+=phub
     if items:sec+=f'<div class="ch"><h2>{c.get("icon","")} {E(c["title"])}</h2><div class="rel">{items}</div></div>'
 hub=f"""<!DOCTYPE html>
 <html lang="en-GB">
