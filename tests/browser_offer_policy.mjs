@@ -15,7 +15,8 @@ for (const c of cases.display_amount) {
   ok('display_amount: ' + c.name, got === c.expect, got);
 }
 for (const [a, e] of cases.plain) { const got = await p.evaluate(a => plainWording(a), a); ok('plain: ' + a, got === e, got); }
-for (const c of cases.verification_label) { const got = await p.evaluate(({c}) => { const save = JSON.stringify(OFFER_STATE); OFFER_STATE = {zzprov: c.state}; const r = offerVerLabel({name: 'Zzprov'}); OFFER_STATE = JSON.parse(save); return r; }, {c}); ok('verification: ' + c.name, got === c.expect, got); }
+const recent = new Date(Date.now() - 2*864e5).toISOString().slice(0,10); // fixture dates must stay recent or the 14-day rule makes them stale
+for (const c0 of cases.verification_label) { const c = JSON.parse(JSON.stringify(c0).replaceAll('2026-11-20', recent)); const got = await p.evaluate(({c}) => { const save = JSON.stringify(OFFER_STATE); OFFER_STATE = {zzprov: c.state}; const r = offerVerLabel({name: 'Zzprov'}); OFFER_STATE = JSON.parse(save); return r; }, {c}); ok('verification: ' + c.name, got === c.expect, got); }
 // rendered app
 const st = await p.evaluate(() => Object.keys(OFFER_STATE).length); ok('app loaded offer_state.json', st > 50, String(st));
 const bad = await p.evaluate(() => offers.filter(o => offerIsInvesting(o) && (/£\s?\d/.test(o.reward) && !/^up to/.test(o.reward))).map(o => o.id)); ok('investing offers show no £ in the reward', bad.length === 0, bad.join(','));

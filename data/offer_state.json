@@ -69,11 +69,11 @@
    "max_claim": {
     "amount": "£100",
     "source_url": "https://www.ajbell.co.uk/investment/accounts/offers/raf",
-    "date": "2026-11-21"
+    "date": "2026-12-12"
    },
    "source_url": "https://www.ajbell.co.uk/investment/accounts/offers/raf",
    "source_is_provider_page": true,
-   "last_checked": "2026-11-21",
+   "last_checked": "2026-12-12",
    "checked_by": "fetch",
    "status": "check",
    "fca_priority": 1,
@@ -313,10 +313,10 @@
    "source_is_provider_page": true,
    "last_checked": "2026-11-21",
    "checked_by": "fetch",
-   "status": "check",
+   "status": "ended",
    "fca_priority": 1,
-   "hidden": false,
-   "hidden_reason": "",
+   "hidden": true,
+   "hidden_reason": "Removed 2026-12-12: Chip's own referral terms (getchip.uk/legal/referral) say the £50 promotion ran from 11 November to 7 December 2026. Its promotions page still shows £50 with a £5,000 deposit, so the current offer is unclear.",
    "notes": "2026-11-21 provider promo page fetched: £50, window to 26 Nov 2026. Replaces earlier note (older referral50 page, ended 8 Mar 2026). Listing text still says £100: fix. Offer ends 26 Nov, remove or mark ended after that.",
    "conditions_source": "https://www.getchip.uk/promotions/refer-a-friend"
   },
@@ -550,7 +550,7 @@
    "fca_priority": 0,
    "hidden": false,
    "hidden_reason": "",
-   "notes": "2026-11-25 official Everup help article fetched: £5 per valid referral; page undated ('Updated over a week ago'). Friend reward not stated."
+   "notes": "2026-12-12: could not read the Everup referral help page; amount (£5) not re-verified."
   },
   "expedia": {
    "provider": "Expedia",
@@ -577,22 +577,22 @@
    "crypto": false,
    "reward_type": "other",
    "referral_product": "unknown",
-   "conditions": "Amazon.co.uk gift card for both. Friend opens a Stocks & Shares ISA, SIPP or Investment Account with a £7,000+ lump sum. Page states no end date.",
-   "listing_terms": "Refer a Friend — £150 Amazon Gift Card Each (friend invests £7k) | See provider page | Sign-up offer listed. The amount and conditions are on the provider's page. Capital at risk.",
+   "conditions": "Amazon.co.uk gift card for both. Friend opens a Stocks & Shares ISA online and invests £5,000 or more for the first time (Fidelity's ISA refer-a-friend terms). Referrer reward is capped at £3,000 of gift cards. Exclusions apply; check Fidelity's page for SIPP and Investment Account rules.",
+   "listing_terms": "Refer a Friend — £100 Amazon Gift Card Each (friend invests £5k+ in an ISA) | See provider page | Sign-up offer listed. The amount and conditions are on the provider's page. Capital at risk.",
    "max_claim": {
-    "amount": "£150",
+    "amount": "£100",
     "source_url": "https://fidelity.co.uk/refer-a-friend",
-    "date": "2026-12-04"
+    "date": "2026-12-12"
    },
    "source_url": "https://fidelity.co.uk/refer-a-friend",
    "source_is_provider_page": true,
-   "last_checked": "2026-11-21",
+   "last_checked": "2026-12-12",
    "checked_by": "fetch",
    "status": "check",
    "fca_priority": 1,
    "hidden": false,
    "hidden_reason": "",
-   "notes": "",
+   "notes": "2026-12-12: provider pages show £100 each and £5,000+ for the ISA; old entry said £150 and £7,000+.",
    "conditions_source": "https://fidelity.co.uk/refer-a-friend"
   },
   "firstdirect": {
@@ -608,10 +608,10 @@
    "source_is_provider_page": true,
    "last_checked": null,
    "checked_by": null,
-   "status": "check",
+   "status": "ended",
    "fca_priority": 2,
-   "hidden": false,
-   "hidden_reason": "",
+   "hidden": true,
+   "hidden_reason": "Removed 2026-12-12: first direct's own site says the offer ended on 11 December 2026.",
    "notes": ""
   },
   "freecash": {
@@ -1282,7 +1282,7 @@
    "fca_priority": 1,
    "hidden": false,
    "hidden_reason": "",
-   "notes": "",
+   "notes": "2026-12-12: getpenfold.com/refer-a-friend shows £25 each (pay in £25). Its referral-terms page (18 June 2025) shows £32 + £8 tax relief for a transfer programme. Amount kept at £25; needs a person to confirm.",
    "conditions_source": "https://getpenfold.com/refer-a-friend-terms"
   },
   "pensionbee": {
@@ -1296,11 +1296,11 @@
    "max_claim": {
     "amount": "£100",
     "source_url": "https://www.pensionbee.com/refer-a-friend",
-    "date": "2026-11-21"
+    "date": "2026-12-12"
    },
    "source_url": "https://www.pensionbee.com/refer-a-friend",
    "source_is_provider_page": true,
-   "last_checked": "2026-11-21",
+   "last_checked": "2026-12-12",
    "checked_by": "fetch",
    "status": "check",
    "fca_priority": 1,
@@ -1363,11 +1363,11 @@
    "max_claim": {
     "amount": "£100",
     "source_url": "https://raisin.com/en-gb/refer-friend-bonus/",
-    "date": "2026-11-21"
+    "date": "2026-12-12"
    },
    "source_url": "https://raisin.com/en-gb/refer-friend-bonus/",
    "source_is_provider_page": true,
-   "last_checked": "2026-11-21",
+   "last_checked": "2026-12-12",
    "checked_by": "fetch",
    "status": "check",
    "fca_priority": 1,
@@ -1900,11 +1900,11 @@
    "max_claim": {
     "amount": "£50",
     "source_url": "https://www.wealthify.com/offers/refer-a-friend-terms-and-conditions",
-    "date": "2026-11-21"
+    "date": "2026-12-11"
    },
    "source_url": "https://www.wealthify.com/offers/refer-a-friend-terms-and-conditions",
    "source_is_provider_page": true,
-   "last_checked": "2026-11-21",
+   "last_checked": "2026-12-11",
    "checked_by": "fetch",
    "status": "check",
    "fca_priority": 1,
@@ -2124,7 +2124,7 @@
    "fca_priority": 1,
    "hidden": false,
    "hidden_reason": "",
-   "notes": "22 Nov 2026 provider refer page fetched live: current reward is £50 per customer (page says £50 each if the referee joined on/after 17 Nov 2026; the older £100 campaign has ended). The Megalist's old £100 wording was outdated, so this re-adds the offer at £50.",
+   "notes": "2026-12-12: Fuse's own blog says £100 per referral; MoneySavingExpert says £50 each (£25 single fuel). Amount kept at £50; needs a person to confirm on Fuse's referral terms.",
    "conditions_source": "https://www.fuseenergy.com/blog/refer"
   },
   "scottishpower": {
@@ -2138,11 +2138,11 @@
    "max_claim": {
     "amount": "£60",
     "source_url": "https://www.scottishpower.co.uk/referral-offer",
-    "date": "2026-11-22"
+    "date": "2026-12-12"
    },
    "source_url": "https://www.scottishpower.co.uk/referral-offer",
    "source_is_provider_page": true,
-   "last_checked": "2026-11-22",
+   "last_checked": "2026-12-12",
    "checked_by": "fetch",
    "status": "check",
    "fca_priority": 1,
@@ -2162,11 +2162,11 @@
    "max_claim": {
     "amount": "£30",
     "source_url": "https://oaknorth.co.uk/personal-savings/refer-a-friend/",
-    "date": "2026-11-22"
+    "date": "2026-12-12"
    },
    "source_url": "https://oaknorth.co.uk/personal-savings/refer-a-friend/",
    "source_is_provider_page": true,
-   "last_checked": "2026-11-22",
+   "last_checked": "2026-12-12",
    "checked_by": "fetch",
    "status": "check",
    "fca_priority": 1,

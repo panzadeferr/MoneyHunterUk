@@ -18,7 +18,7 @@ STATE = pol.load_state()
 ROOT = Path(__file__).resolve().parent.parent
 TODAY = datetime(2026, 11, 20) if "--today" not in sys.argv else datetime.strptime(sys.argv[sys.argv.index("--today") + 1], "%Y-%m-%d")
 
-HOMEPAGE_STATIC = {"firstdirect", "barclays", "freetrade", "topcashback", "octopus"}  # cards on index.html
+HOMEPAGE_STATIC = {"barclays", "freetrade", "topcashback", "octopus"}  # cards on index.html
 HOMEPAGE_AD = {"freetrade", "topcashback", "octopus"}  # referral cards, each carrying an Ad tag
 
 RISKY = [
