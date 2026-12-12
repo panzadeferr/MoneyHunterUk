@@ -46,7 +46,7 @@ details.offer .body{margin-top:8px}
 .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
 form .row{display:flex;flex-direction:column;gap:4px;margin-bottom:12px}
 label{font-size:14px;color:var(--t)}
-input[type=text],input[type=number],select{background:var(--bg);color:var(--t);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:16px;font-family:inherit;width:100%}
+input[type=text],input[type=number],input[type=date],select{color-scheme:dark;background:var(--bg);color:var(--t);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:16px;font-family:inherit;width:100%}
 input[type=checkbox]{width:20px;height:20px;accent-color:#1fe887;margin-right:8px;vertical-align:middle}
 .chk{display:flex;align-items:center;gap:0}
 .tablewrap{overflow-x:auto}
@@ -54,6 +54,19 @@ table{border-collapse:collapse;width:100%;min-width:560px}
 th,td{text-align:left;vertical-align:middle;padding:8px 8px;border-bottom:1px solid var(--line);font-size:14px}
 th{color:var(--g);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
 td button{background:none;border:1px solid var(--line);color:var(--tm);border-radius:6px;padding:4px 9px;cursor:pointer;font-size:13px;font-family:inherit}
+.item{border:1px solid var(--line);border-radius:12px;background:var(--bg3);padding:14px 16px;margin:10px 0}
+.item h3{margin-bottom:6px;overflow-wrap:anywhere}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.chip{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;border:1px solid var(--line);color:var(--tm)}
+.chip.warn{border-color:var(--warn);color:var(--warn)}
+.steps{list-style:none;margin:6px 0;padding:0}
+.steps li{padding:0}
+.steps label{display:flex;align-items:center;gap:0;min-height:40px;font-size:15px;color:var(--tm);cursor:pointer}
+.steps input{flex:none}
+.acts{display:flex;gap:8px;margin-top:8px}
+.acts button{background:none;border:1px solid var(--line);color:var(--tm);border-radius:8px;padding:8px 14px;min-height:40px;cursor:pointer;font-size:14px;font-family:inherit}
+.next{border:1px solid var(--warn);background:rgba(255,180,84,.08);border-radius:12px;padding:12px 14px;margin:12px 0;color:var(--t);font-size:15px}
+.next p{color:var(--t);font-size:15px}
 .totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0}
 .tot{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg)}
 .tot b{display:block;font-size:22px;color:var(--t)}
@@ -86,7 +99,7 @@ td button{background:none;border:1px solid var(--line);color:var(--tm);border-ra
 <form id="f" class="box" autocomplete="off">
 <div class="row"><label for="name">What is it?</label><input type="text" id="name" maxlength="60" required></div>
 <div class="row"><label for="choice">What will you do?</label>
-<select id="choice"><option>Keep</option><option>Sell</option><option>Swap</option><option>Donate</option></select></div>
+<select id="choice"><option>Keep</option><option>Sell</option><option>Swap</option><option>Donate</option><option>Return</option></select></div>
 <div id="sellrows" class="hidden">
 <div class="row"><label for="where">Where?</label>
 <select id="where"><option>Vinted</option><option>eBay</option><option>Gift card buyer</option><option>Other</option></select></div>
@@ -96,6 +109,7 @@ td button{background:none;border:1px solid var(--line);color:var(--tm);border-ra
 <div class="row"><label for="final">Final price (£)</label><input type="number" id="final" min="0" max="99999" step="0.01" inputmode="decimal"></div>
 <div class="row"><label for="paid">Paid as</label><select id="paid"><option value="cash">Cash</option><option value="voucher">Voucher or credit</option></select></div>
 </div></div>
+<div class="row"><label for="act">Act by (optional)</label><input type="date" id="act" min="2020-01-01" max="2035-12-31"><span class="small">Your own date, for example the end of a return window. Check the shop's own returns policy.</span></div>
 <button class="btn" type="submit" id="addbtn">Add item</button>
 <p class="small" style="margin-top:10px">Saved only on this device. Clearing your browser deletes it.</p>
 </form>
@@ -104,9 +118,8 @@ td button{background:none;border:1px solid var(--line);color:var(--tm);border-ra
 <section aria-labelledby="listh">
 <h2 id="listh">My list and totals</h2>
 <p id="empty" class="box">Nothing here yet. Start with that jumper.</p>
-<div id="listwrap" class="tablewrap hidden"><table>
-<thead><tr><th>Item</th><th>Choice</th><th>Where</th><th>Price</th><th>Sold</th><th></th></tr></thead>
-<tbody id="rows"></tbody></table></div>
+<div id="next" class="next hidden" role="status"></div>
+<div id="listwrap" class="hidden"><div id="rows"></div></div>
 <div class="totals" aria-live="polite">
 <div class="tot"><b id="t_sold">£0.00</b><span>Sold (cash)</span></div>
 <div class="tot"><b id="t_listed">£0.00</b><span>Still listed (asking price, not money yet)</span></div>
@@ -189,36 +202,89 @@ if(d>SEASON_END){
 }
 function $(i){return document.getElementById(i)}
 var st={items:[],yearly:'',biz:false};
-function load(){try{var r=localStorage.getItem(KEY);if(r){var o=JSON.parse(r);if(o&&Array.isArray(o.items))st={items:o.items.slice(0,200),yearly:o.yearly||'',biz:!!o.biz}}}catch(e){}}
+var CHOICES=['Keep','Sell','Swap','Donate','Return'];
+var STEPS={Sell:['Photos taken','Listed','Sold','Posted'],Return:['Found the receipt',"Checked the shop's policy",'Returned it'],Swap:['Agreed','Handed over'],Donate:['Dropped off']};
+function fix(it){
+  it=it&&typeof it==='object'?it:{};
+  var c=CHOICES.indexOf(it.choice)>-1?it.choice:'Keep',n=(STEPS[c]||[]).length,old=Array.isArray(it.steps)?it.steps:[],steps=[];
+  for(var k=0;k<n;k++)steps.push(!!old[k]);
+  return {name:String(it.name||'').slice(0,60),choice:c,where:String(it.where||'').slice(0,20),ask:it.ask||'',sold:!!it.sold,final:it.final||'',paid:it.paid==='voucher'?'voucher':'cash',act:/^\d{4}-\d{2}-\d{2}$/.test(it.act||'')?it.act:'',steps:steps};
+}
+function load(){try{var r=localStorage.getItem(KEY);if(r){var o=JSON.parse(r);if(o&&Array.isArray(o.items))st={items:o.items.slice(0,200).map(fix),yearly:o.yearly||'',biz:!!o.biz}}}catch(e){}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
 function money(n){return '£'+(Math.round(n*100)/100).toFixed(2)}
 function num(v){var n=parseFloat(v);return isFinite(n)&&n>0?n:0}
 var editing=-1;
+function dayNum(ds){var p=ds.split('-');return Date.UTC(+p[0],+p[1]-1,+p[2])/864e5}
+function days(ds){return Math.round(dayNum(ds)-dayNum(d))}
+function nice(ds){var o={day:'numeric',month:'short',timeZone:'UTC'};if(ds.slice(0,4)!==d.slice(0,4))o.year='numeric';try{return new Date(ds+'T00:00:00Z').toLocaleDateString('en-GB',o)}catch(e){return ds}}
+function inDays(n){return n<0?'date passed':n===0?'today':n===1?'1 day':n+' days'}
+function done(it){var s=STEPS[it.choice]||[];if(!s.length)return false;for(var k=0;k<s.length;k++){if(!(it.choice==='Sell'&&k===2?it.sold:it.steps[k]))return false}return true}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e}
 function render(){
   var rows=$('rows');rows.textContent='';
   var sold=0,listed=0,vouch=0;
-  st.items.forEach(function(it,i){
-    var tr=document.createElement('tr');
-    function td(t){var c=document.createElement('td');c.textContent=t;tr.appendChild(c);return c}
-    td(it.name);td(it.choice);td(it.choice==='Sell'?it.where:'');
-    var price=it.choice==='Sell'?(it.sold?num(it.final):num(it.ask)):0;
-    td(it.choice==='Sell'&&price?money(price):'');
-    td(it.choice==='Sell'?(it.sold?'Yes'+(it.paid==='voucher'?' (voucher)':''):'No'):'');
+  st.items.forEach(function(it){
     if(it.choice==='Sell'){
       if(it.sold){if(it.paid==='voucher')vouch+=num(it.final);else sold+=num(it.final)}
       else listed+=num(it.ask);
     }
-    var a=td('');
-    var e=document.createElement('button');e.type='button';e.textContent='Edit';e.setAttribute('aria-label','Edit '+it.name);e.onclick=function(){startEdit(i)};
-    var x=document.createElement('button');x.type='button';x.textContent='Delete';x.setAttribute('aria-label','Delete '+it.name);x.onclick=function(){st.items.splice(i,1);save();render()};
-    a.appendChild(e);a.appendChild(document.createTextNode(' '));a.appendChild(x);
-    rows.appendChild(tr);
   });
+  var order=st.items.map(function(it,i){return i});
+  order.sort(function(a,b){var x=st.items[a].act,y=st.items[b].act;if(x&&y)return x<y?-1:x>y?1:a-b;if(x)return -1;if(y)return 1;return a-b});
+  var nextIt=null;
+  order.forEach(function(i){
+    var it=st.items[i];
+    if(!nextIt&&it.act&&days(it.act)>=0&&!done(it))nextIt=it;
+    var card=el('article','item');card.setAttribute('data-i',i);
+    card.appendChild(el('h3','',it.name));
+    var chips=el('div','chips');
+    if(it.act){var dd=days(it.act);chips.appendChild(el('span','chip'+(dd<0||dd<=7?' warn':''),'Act by '+nice(it.act)+' ('+inDays(dd)+')'))}
+    chips.appendChild(el('span','chip',it.choice+(it.choice==='Sell'&&it.where?' · '+it.where:'')));
+    card.appendChild(chips);
+    if(it.choice==='Sell'){
+      var line=it.sold?'Sold'+(num(it.final)?' '+money(num(it.final)):'')+(it.paid==='voucher'?' (voucher or credit)':''):(num(it.ask)?'Asking '+money(num(it.ask))+'. Not money yet.':'Not sold yet.');
+      card.appendChild(el('p','small',line));
+    }
+    var sl=STEPS[it.choice];
+    if(sl){
+      var ul=el('ul','steps');ul.setAttribute('aria-label','Checklist for '+it.name);
+      sl.forEach(function(label,k){
+        var li=document.createElement('li'),lb=document.createElement('label'),cb=document.createElement('input');
+        cb.type='checkbox';cb.checked=(it.choice==='Sell'&&k===2)?it.sold:!!it.steps[k];
+        cb.setAttribute('data-step',k);
+        cb.onchange=function(){tick(i,k,cb.checked)};
+        lb.appendChild(cb);lb.appendChild(document.createTextNode(label));li.appendChild(lb);ul.appendChild(li);
+      });
+      card.appendChild(ul);
+    }
+    var a=el('div','acts');
+    var e=el('button','','Edit');e.type='button';e.setAttribute('aria-label','Edit '+it.name);e.onclick=function(){startEdit(i)};
+    var x=el('button','','Delete');x.type='button';x.setAttribute('aria-label','Delete '+it.name);x.onclick=function(){st.items.splice(i,1);save();render()};
+    a.appendChild(e);a.appendChild(x);card.appendChild(a);
+    rows.appendChild(card);
+  });
+  var nb=$('next');nb.textContent='';
+  if(nextIt){
+    var p1=el('p','');var b1=document.createElement('b');b1.textContent='Next deadline: ';p1.appendChild(b1);
+    p1.appendChild(document.createTextNode(nextIt.name+', act by '+nice(nextIt.act)+' ('+inDays(days(nextIt.act))+').'));
+    nb.appendChild(p1);
+    nb.appendChild(el('p','small',"Dates are the ones you typed in. Check the shop's own returns policy."));
+  }
+  nb.classList.toggle('hidden',!nextIt);
   $('empty').classList.toggle('hidden',st.items.length>0);
   $('listwrap').classList.toggle('hidden',st.items.length===0);
   $('t_sold').textContent=money(sold);$('t_listed').textContent=money(listed);$('t_voucher').textContent=money(vouch);
   $('yearly').value=st.yearly;
   $('biz').checked=st.biz;$('tide').classList.toggle('hidden',!st.biz);
+}
+function tick(i,k,on){
+  var it=st.items[i];
+  if(it.choice==='Sell'&&k===2){
+    if(on){startEdit(i);$('sold').checked=true;syncForm();$('final').focus();$('msg').textContent='Add the final price, then tap Save item.';return}
+    it.sold=false;
+  }else it.steps[k]=on;
+  save();render();
 }
 function syncForm(){
   var sell=$('choice').value==='Sell';
@@ -228,7 +294,7 @@ function syncForm(){
 function startEdit(i){
   var it=st.items[i];editing=i;
   $('name').value=it.name;$('choice').value=it.choice;$('where').value=it.where||'Vinted';
-  $('ask').value=it.ask||'';$('sold').checked=!!it.sold;$('final').value=it.final||'';$('paid').value=it.paid||'cash';
+  $('act').value=it.act||'';$('ask').value=it.ask||'';$('sold').checked=!!it.sold;$('final').value=it.final||'';$('paid').value=it.paid||'cash';
   $('addbtn').textContent='Save item';syncForm();
   $('add').scrollIntoView();$('name').focus();
 }
@@ -237,7 +303,9 @@ $('f').onsubmit=function(ev){
   ev.preventDefault();
   var name=$('name').value.trim().slice(0,60);if(!name)return;
   var sell=$('choice').value==='Sell';
-  var it={name:name,choice:$('choice').value,where:sell?$('where').value:'',ask:sell?$('ask').value:'',sold:sell&&$('sold').checked,final:'',paid:'cash'};
+  var it={name:name,choice:$('choice').value,where:sell?$('where').value:'',ask:sell?$('ask').value:'',sold:sell&&$('sold').checked,final:'',paid:'cash',act:$('act').value,steps:[]};
+  var prev=editing>=0?st.items[editing]:null;if(prev&&prev.choice===it.choice)it.steps=prev.steps.slice();
+  it=fix(it);
   if(it.sold){it.final=$('final').value;it.paid=$('paid').value}
   var isNew=editing<0;
   if(isNew){if(st.items.length>=200){$('msg').textContent='List is full (200 items).';return}st.items.push(it)}else{st.items[editing]=it}
