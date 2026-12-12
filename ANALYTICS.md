@@ -13,6 +13,7 @@ Website id `f9d2c068-643f-4cfc-847e-c22fec24bafe`. Pages call `window.mhTrack(na
 | `offer-click` | `offer_opened` (app), `outbound_click` (offers, bank-switch) | an offer card is opened in the app, or an outbound link is clicked | `offer`: offer name, max 60 chars |
 | `newsletter-submit` | none | `newsletter-thanks.html` loads after the Brevo double opt-in form | `page` |
 | `share-click` | `share_clicked` | a player taps share after a boss | `boss`, max 60 chars |
+| `guide-ad-click` | none | an Ad-labelled referral link inside a guide is clicked (the `ads` playbook block) | `provider` (the link's name), max 60 chars |
 
 After 4 Dec 2026 remove the old names (`game_new`, `game_continue`, `game_finished`, `offer_opened`, `outbound_click`, `share_clicked`) and keep the new ones.
 
