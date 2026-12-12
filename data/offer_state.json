@@ -608,10 +608,10 @@
    "source_is_provider_page": true,
    "last_checked": null,
    "checked_by": null,
-   "status": "check",
+   "status": "ended",
    "fca_priority": 2,
-   "hidden": false,
-   "hidden_reason": "",
+   "hidden": true,
+   "hidden_reason": "Removed 2026-12-12: first direct's own site says the offer ended on 11 December 2026.",
    "notes": ""
   },
   "freecash": {
