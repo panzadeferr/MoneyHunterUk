@@ -1420,7 +1420,7 @@
    "crypto": false,
    "reward_type": "cash",
    "referral_product": "",
-   "conditions": "Owner-checked in the Revolut app 2026-11-25 (screenshot): friends must sign up with the link before 8 Dec 2026, verify identity, add money by debit card or bank transfer, make 3 purchases of £5 or more (cash-type transactions such as gambling, gift cards and transfers do not count) and order a physical card. Referrer reward is random, £10 to £200, paid a few days after the friend completes all steps; 10 rewards max per period. New-customer reward not shown.",
+   "conditions": "Owner-checked in the Revolut app 2026-12-12 (screenshot): friends must sign up with the link before 3 Jan 2027, verify identity, add money by debit card or bank transfer, make 3 purchases of £5 or more (cash-type transactions such as gambling, gift cards and transfers do not count) and order a physical card. Referrer reward is up to £200 per friend, paid a few days after the friend completes all steps; 10 rewards max per period. New-customer reward not shown.",
    "listing_terms": "Spend £1 → Get £20 | £20 | Sign up and complete the referral actions for the current offer.",
    "max_claim": null,
    "source_url": "",
@@ -1431,7 +1431,7 @@
    "fca_priority": 2,
    "hidden": false,
    "hidden_reason": "",
-   "notes": "2026-11-25 owner-reported from app screenshot, not provider-page verified. Old '£1 spend -> £20' campaign (MAR1-26) replaced; link updated to NOV2-26 campaign. Amount 0 so it does not count toward totals."
+   "notes": "2026-12-12 owner-reported from app screenshot (ends in 22 days, before 3 Jan), not provider-page verified. Link updated to the DEC1-26 campaign (replaced NOV2-26, which ended 8 Dec); the £10 lower end is no longer shown. Amount 0 so it does not count toward totals."
   },
   "ribbon": {
    "provider": "Ribbon",
