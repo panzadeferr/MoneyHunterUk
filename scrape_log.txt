@@ -1,5 +1,5 @@
-Scrape run: 2026-12-12 08:57:33.119362
-Manual offers: 80
+Scrape run: 2026-12-12 14:02:25.567356
+Manual offers: 79
 Supermarket deals: 1
 Reddit deals: 0
 Google News deals: 20
