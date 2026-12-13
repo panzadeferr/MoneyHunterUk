@@ -532,7 +532,7 @@
      "existing_guide": null,
      "status": "written",
      "read_minutes": 5,
-     "reviewed": "2026-12-10",
+     "reviewed": "2026-12-13",
      "body": [
       {
        "type": "p",
@@ -549,6 +549,42 @@
       {
        "type": "p",
        "text": "Checked 10 December 2026. Source: GOV.UK (how ISAs work). Allowances can change, so check GOV.UK at the start of each tax year."
+      },
+      {
+       "type": "h",
+       "text": "When does the allowance reset?"
+      },
+      {
+       "type": "p",
+       "text": "The ISA tax year runs from 6 April to 5 April. The 2026/27 year ends on 5 April 2027, and the new allowance year starts on 6 April 2027. GOV.UK says you can save up to £20,000 every tax year. Its page does not say whether unused allowance carries over, so do not plan on it: use it before 5 April or assume it is gone."
+      },
+      {
+       "type": "p",
+       "text": "Checked 12 December 2026. Source: GOV.UK (how ISAs work)."
+      },
+      {
+       "type": "h",
+       "text": "What if I pay in too much?"
+      },
+      {
+       "type": "p",
+       "text": "The GOV.UK ISA pages we checked do not say what happens if you pay in more than the allowance, so we will not guess. If you think you have gone over, do not ignore it: tell your ISA provider, who can explain what happens to the extra, and check GOV.UK or HMRC for the current guidance. Keeping a running total of what you pay in across all your ISAs helps, especially with standing orders."
+      },
+      {
+       "type": "p",
+       "text": "Checked 13 December 2026. Sources: GOV.UK (Individual Savings Accounts overview, how ISAs work, withdrawing your money). None of them covers paying in too much."
+      },
+      {
+       "type": "h",
+       "text": "Can I split £20,000 between ISAs?"
+      },
+      {
+       "type": "p",
+       "text": "Yes. GOV.UK says you can save up to £20,000 in one account or split the allowance across multiple accounts. Our own example for 2026/27: £9,000 in a cash ISA, £7,000 in a stocks and shares ISA and £4,000 in a Lifetime ISA makes £20,000 in total, which is the whole allowance. The Lifetime ISA part is capped at £4,000 a year and counts inside the £20,000. The figures are our example, not a suggestion of how to split your money."
+      },
+      {
+       "type": "p",
+       "text": "Checked 12 December 2026. Source: GOV.UK (how ISAs work)."
       },
       {
        "type": "h",
@@ -611,8 +647,70 @@
        "text": "The rule is from GOV.UK (withdrawing your money, checked 10 December 2026). The figures are our own example."
       },
       {
+       "type": "table",
+       "caption": "GOV.UK's own example: £20,000 allowance in 2026/27, £10,000 paid in, £3,000 taken out",
+       "head": [
+        "Type of ISA",
+        "What you can pay in afterwards"
+       ],
+       "rows": [
+        [
+         "Flexible ISA",
+         "£13,000"
+        ],
+        [
+         "Not flexible",
+         "£10,000"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Checked 8 December 2026. Source: GOV.UK (withdrawing your money). GOV.UK does not say which ISAs are flexible: ask your provider."
+      },
+      {
        "type": "h",
        "text": "The four types of ISA"
+      },
+      {
+       "type": "table",
+       "caption": "The four types of ISA (limits from GOV.UK, risk notes are ours)",
+       "head": [
+        "ISA type",
+        "Yearly limit",
+        "Can I take money out?",
+        "Risk"
+       ],
+       "rows": [
+        [
+         "Cash ISA",
+         "Inside the £20,000 total",
+         "Yes, at any time without losing the tax benefits. Flexibility depends on your provider.",
+         "Savings account: your money is not invested, but the interest rate can change."
+        ],
+        [
+         "Stocks and shares ISA",
+         "Inside the £20,000 total",
+         "Yes, at any time without losing the tax benefits. Flexibility depends on your provider.",
+         "Capital at risk. The value can go down as well as up, and you may get back less than you put in."
+        ],
+        [
+         "Innovative finance ISA",
+         "Inside the £20,000 total",
+         "Check the provider's terms.",
+         "Higher risk. Read the provider's terms first."
+        ],
+        [
+         "Lifetime ISA",
+         "£4,000 a year, inside the £20,000 total. Only one in a tax year.",
+         "Different withdrawal rules. Read them on GOV.UK before you use one.",
+         "Depends on whether it holds cash or investments. If investments, capital at risk."
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Checked 12 and 13 December 2026. Sources: GOV.UK (Individual Savings Accounts overview, how ISAs work, withdrawing your money)."
       },
       {
        "type": "list",
@@ -666,6 +764,7 @@
       }
      ],
      "sources": [
+      "https://www.gov.uk/individual-savings-accounts",
       "https://www.gov.uk/individual-savings-accounts/how-isas-work",
       "https://www.gov.uk/individual-savings-accounts/withdrawing-your-money",
       "https://www.gov.uk/government/publications/changes-to-individual-savings-account-reporting/individual-savings-account-changes-to-reporting",
@@ -673,7 +772,7 @@
      ],
      "question_count": 7,
      "seo_title": "ISA allowance 2026/27: how much, how many, withdrawals",
-     "seo_description": "The ISA allowance for 2026/27 is £20,000. How many ISAs you can have, how withdrawals work and the April 2027 cash ISA limit. Checked on GOV.UK.",
+     "seo_description": "The ISA allowance for 2026/27 is £20,000. When it resets on 6 April, how to split it, how many ISAs you can have and how withdrawals work. Checked on GOV.UK.",
      "no_offers": true,
      "faq": [
       {
