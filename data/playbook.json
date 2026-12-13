@@ -692,7 +692,8 @@
        "q": "Is the cash ISA limit changing in April 2027?",
        "a": "No. The planned cut to £12,000 for under-65s is not going ahead, according to a GOV.UK policy paper published on 19 November 2026."
       }
-     ]
+     ],
+     "seo_title_bare": true
     },
     {
      "id": "pb-save-premium-bonds",
@@ -853,7 +854,20 @@
       "https://www.fscs.org.uk/",
       "https://www.bankofengland.co.uk/news/2025/november/pra-confirms-fscs-deposit-limit-to-be-increased-to-120000-from-1-december"
      ],
-     "question_count": 3
+     "question_count": 3,
+     "seo_description": "What the FSCS protects if a UK bank, building society or credit union fails: the limit per person per banking licence and how licences work.",
+     "see_also": [
+      {
+       "href": "/guides/current-accounts-explained/",
+       "title": "Current accounts explained",
+       "note": "How accounts work and what to look for."
+      },
+      {
+       "href": "/guides/interest-rates-explained/",
+       "title": "Interest rates explained",
+       "note": "AER, fixed and variable rates in plain English."
+      }
+     ]
     }
    ]
   },
@@ -933,8 +947,24 @@
        "href": "/guides/isas/",
        "title": "ISAs: allowance, how many, withdrawals",
        "note": "The 2026/27 ISA rules, checked on GOV.UK."
+      },
+      {
+       "href": "/guides/investing-first-steps/",
+       "title": "Investing first steps",
+       "note": "Seven plain steps to think through before you invest."
+      },
+      {
+       "href": "/guides/funds-platforms-and-fees/",
+       "title": "Funds, platforms and fees",
+       "note": "How funds and platforms work, and what the fees mean."
+      },
+      {
+       "href": "/guides/investment-and-crypto-scams/",
+       "title": "Investment and crypto scams",
+       "note": "Warning signs to check before you put money in."
       }
-     ]
+     ],
+     "seo_description": "Investing basics in plain English: risk and return, shares, funds, diversification and time in the market. Values can fall as well as rise."
     },
     {
      "id": "pb-inv-funds-fees",
@@ -1184,10 +1214,26 @@
        "href": "/guides/isas/",
        "title": "ISAs: allowance, how many, withdrawals",
        "note": "The 2026/27 ISA rules, checked on GOV.UK."
+      },
+      {
+       "href": "/guides/investing-basics/",
+       "title": "Investing basics",
+       "note": "Risk and return, shares, funds and diversification."
+      },
+      {
+       "href": "/guides/funds-platforms-and-fees/",
+       "title": "Funds, platforms and fees",
+       "note": "How funds and platforms work, and what the fees mean."
+      },
+      {
+       "href": "/guides/investment-and-crypto-scams/",
+       "title": "Investment and crypto scams",
+       "note": "Warning signs to check before you put money in."
       }
      ],
-     "seo_title": "How to start investing: 7 steps to check first",
-     "seo_description": "How to start investing in the UK: seven plain steps to think through first, from debt and savings to risk, ISAs and funds. Capital at risk."
+     "seo_title": "How to start investing in the UK: 7 steps to check first",
+     "seo_description": "Thinking about investing for the first time? Seven plain steps to check first: debt, emergency savings, risk, ISAs, funds and the FCA register. Capital at risk.",
+     "seo_title_bare": true
     }
    ]
   },
@@ -1360,7 +1406,20 @@
      "sources": [
       "https://www.gov.uk/marriage-allowance"
      ],
-     "question_count": 1
+     "question_count": 1,
+     "seo_description": "Married or in a civil partnership? How Marriage Allowance can let you transfer part of your Personal Allowance to a partner, and who may qualify.",
+     "see_also": [
+      {
+       "href": "/guides/your-tax-free-allowances/",
+       "title": "Your tax-free allowances",
+       "note": "The main allowances in one place."
+      },
+      {
+       "href": "/guides/side-income-and-hmrc/",
+       "title": "Side income and HMRC",
+       "note": "What to know if you earn extra."
+      }
+     ]
     }
    ]
   },
@@ -2129,7 +2188,20 @@
      "sources": [
       "https://www.moneyhelper.org.uk/en/everyday-money/budgeting"
      ],
-     "question_count": 4
+     "question_count": 4,
+     "seo_description": "A 20-minute clear-out to find and cancel forgotten subscriptions, and why one small monthly bill adds up to a lot over a year.",
+     "see_also": [
+      {
+       "href": "/guides/budgeting-basics/",
+       "title": "Budgeting basics",
+       "note": "A simple way to see where your money goes."
+      },
+      {
+       "href": "/guides/saving-goals/",
+       "title": "Saving goals",
+       "note": "Turn the saving into a plan."
+      }
+     ]
     },
     {
      "id": "pb-budget-goals",
@@ -2184,7 +2256,20 @@
      "sources": [
       "https://www.moneyhelper.org.uk/en/savings/how-to-save"
      ],
-     "question_count": 5
+     "question_count": 5,
+     "seo_description": "How to turn saving into a plan: make goals specific (SMART), automate them and use sinking funds for bills you know are coming.",
+     "see_also": [
+      {
+       "href": "/guides/building-an-emergency-fund/",
+       "title": "Building an emergency fund",
+       "note": "A cushion for the unexpected."
+      },
+      {
+       "href": "/guides/budgeting-basics/",
+       "title": "Budgeting basics",
+       "note": "A simple way to see where your money goes."
+      }
+     ]
     }
    ]
   },
@@ -2244,7 +2329,8 @@
      "sources": [
       "https://www.which.co.uk/consumer-rights/advice/how-to-compare-supermarket-prices"
      ],
-     "question_count": 14
+     "question_count": 14,
+     "seo_description": "How unit prices (per kg, litre or item) show real value, how to compare multipacks and offers, and how to spot shrinkflation."
     },
     {
      "id": "pb-shop-supermarket-stacking",
@@ -2342,7 +2428,8 @@
      "sources": [
       "https://www.which.co.uk/consumer-rights/advice/supermarket-loyalty-schemes"
      ],
-     "question_count": 1
+     "question_count": 1,
+     "seo_description": "How loyalty points work, how to get more from them and how to stop points expiring. A small discount you have already earned."
     },
     {
      "id": "pb-shop-consumer-rights",
@@ -2395,7 +2482,8 @@
       "https://www.citizensadvice.org.uk/consumer/",
       "https://www.which.co.uk/consumer-rights/regulation/consumer-rights-act"
      ],
-     "question_count": 4
+     "question_count": 4,
+     "seo_description": "Your rights under the Consumer Rights Act 2015: refunds, faulty goods and cooling-off periods, and what proof of purchase you need."
     }
    ]
   },
@@ -2572,7 +2660,8 @@
       "https://www.moneysavingexpert.com/shopping/",
       "https://www.which.co.uk/news/article/gift-card-warning-avoid-getting-stuck-with-a-worthless-voucher-this-christmas-aOCFy2W2QVWx"
      ],
-     "question_count": 2
+     "question_count": 2,
+     "seo_description": "How gift card apps sell retailer gift cards at a discount or with cashback, the risks to know about, and best practice before you buy."
     },
     {
      "id": "pb-cb-stacking-basics",
@@ -3054,7 +3143,8 @@
       "https://www.gov.uk/government/news/report-fraud-new-service-from-city-of-london-police",
       "https://www.psr.org.uk/our-work/app-scams/"
      ],
-     "question_count": 13
+     "question_count": 13,
+     "seo_description": "How bank impersonation and authorised push payment (APP) fraud work: safe-account scams, the 159 number and the reimbursement rules."
     },
     {
      "id": "pb-scam-investment",
@@ -3114,7 +3204,8 @@
       "https://www.fca.org.uk/scamsmart",
       "https://register.fca.org.uk/"
      ],
-     "question_count": 18
+     "question_count": 18,
+     "seo_description": "How investment and crypto scams work: too-good-to-be-true returns, fake platforms and recovery scams, with warning signs and what to do."
     },
     {
      "id": "pb-scam-shopping",
@@ -3172,7 +3263,20 @@
      "sources": [
       "https://www.citizensadvice.org.uk/consumer/scams/"
      ],
-     "question_count": 13
+     "question_count": 13,
+     "seo_description": "Fake shops, ticket scams and marketplace tricks: how shopping scams work, warning signs for buyers and sellers, and safer ways to pay.",
+     "see_also": [
+      {
+       "href": "/guides/reporting-scams-and-staying-secure/",
+       "title": "Reporting scams and staying secure",
+       "note": "Who to tell, and how."
+      },
+      {
+       "href": "/guides/your-consumer-rights/",
+       "title": "Your consumer rights",
+       "note": "Refunds, faulty goods and cooling-off periods."
+      }
+     ]
     },
     {
      "id": "pb-scam-jobs-mules",
@@ -3224,7 +3328,20 @@
      "sources": [
       "https://www.moneymules.co.uk/"
      ],
-     "question_count": 9
+     "question_count": 9,
+     "seo_description": "How job and task scams work, how fake jobs and money muling can pull you in, and the warning signs to check before you reply or pay.",
+     "see_also": [
+      {
+       "href": "/guides/phishing-texts-and-emails/",
+       "title": "Phishing texts and emails",
+       "note": "Spot the message before you reply."
+      },
+      {
+       "href": "/guides/reporting-scams-and-staying-secure/",
+       "title": "Reporting scams and staying secure",
+       "note": "Who to tell, and how."
+      }
+     ]
     },
     {
      "id": "pb-scam-reporting",
@@ -3272,7 +3389,8 @@
       "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online",
       "https://www.gov.uk/government/news/report-fraud-new-service-from-city-of-london-police"
      ],
-     "question_count": 8
+     "question_count": 8,
+     "seo_description": "How to report scams: forward texts to 7726 and emails to report@phishing.gov.uk, plus password and two-factor tips to stay secure."
     }
    ]
   },
@@ -3322,7 +3440,8 @@
      "sources": [
       "https://www.moneysavingexpert.com/shopping/paid-online-surveys/"
      ],
-     "question_count": 5
+     "question_count": 5,
+     "seo_description": "What survey sites typically pay, why screen-outs happen and the red flags to avoid. Useful for idle minutes, not as an income."
     },
     {
      "id": "pb-side-apps-games",
@@ -3380,7 +3499,8 @@
      "sources": [
       "https://www.fca.org.uk/scamsmart"
      ],
-     "question_count": 6
+     "question_count": 6,
+     "seo_description": "How reward and game apps pay in points, how milestones and cash-outs work, and how to work out the hourly rate before you spend your time."
     },
     {
      "id": "pb-side-selling",
@@ -3430,7 +3550,20 @@
      "sources": [
       "https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income"
      ],
-     "question_count": 3
+     "question_count": 3,
+     "seo_description": "How to sell things you no longer need for a better price and stay safe, and why selling your own belongings is usually not taxed.",
+     "see_also": [
+      {
+       "href": "/guides/side-income-and-hmrc/",
+       "title": "Side income and HMRC",
+       "note": "When selling stops being a one-off."
+      },
+      {
+       "href": "/guides/shopping-and-marketplace-scams/",
+       "title": "Shopping and marketplace scams",
+       "note": "Stay safe when you buy or sell."
+      }
+     ]
     },
     {
      "id": "pb-side-referrals",
@@ -3540,7 +3673,20 @@
      "sources": [
       "https://www.ofgem.gov.uk/energy-price-cap"
      ],
-     "question_count": 8
+     "question_count": 8,
+     "seo_description": "How energy bills are made up of a standing charge and a unit rate, how the Ofgem price cap works, and what to check before switching.",
+     "see_also": [
+      {
+       "href": "/guides/broadband-and-mobile/",
+       "title": "Broadband and mobile",
+       "note": "Out-of-contract price rises and SIM-only deals."
+      },
+      {
+       "href": "/guides/budgeting-basics/",
+       "title": "Budgeting basics",
+       "note": "A simple way to see where your money goes."
+      }
+     ]
     },
     {
      "id": "pb-bills-broadband-mobile",
@@ -3593,7 +3739,8 @@
       "https://www.ofcom.org.uk/phones-and-broadband/bills-and-charges/ofcom-bans-mid-contract-price-rises-linked-to-inflation",
       "https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs"
      ],
-     "question_count": 4
+     "question_count": 4,
+     "seo_description": "How to avoid out-of-contract price rises on broadband and mobile: price-rise rules in new contracts, SIM-only deals and social tariffs."
     },
     {
      "id": "pb-bills-council-tax",
@@ -3641,7 +3788,8 @@
       "https://www.gov.uk/council-tax-discounts",
       "https://www.gov.uk/council-tax-bands"
      ],
-     "question_count": 3
+     "question_count": 3,
+     "seo_description": "How council tax bands work, which discounts and exemptions may cut the bill (such as living alone), and how a water meter can change what you pay."
     },
     {
      "id": "pb-bills-insurance",
@@ -3929,7 +4077,8 @@
       "https://www.currentaccountswitch.co.uk/",
       "https://www.topcashback.co.uk/help/why-didnt-my-purchase-track/"
      ],
-     "question_count": 0
+     "question_count": 0,
+     "seo_description": "A step-by-step 90-day plan to build money habits and look at offers carefully, without risking your main finances. It names no amounts or promises."
     },
     {
      "id": "pb-plan-mistakes",
@@ -3976,7 +4125,8 @@
      "sources": [
       "https://www.currentaccountswitch.co.uk/"
      ],
-     "question_count": 0
+     "question_count": 0,
+     "seo_description": "The most common ways people lose switch bonuses and offer rewards, such as missing a condition or an inactive Direct Debit, and how to avoid them."
     }
    ]
   },
