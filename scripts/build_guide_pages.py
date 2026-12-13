@@ -122,7 +122,7 @@ for c,a,s in pages:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{E(ttl)} | Money Hunters UK</title>
+<title>{E(ttl) if a.get("seo_title_bare") else E(ttl)+" | Money Hunters UK"}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{url}">
 <meta name="theme-color" content="#080b10">
