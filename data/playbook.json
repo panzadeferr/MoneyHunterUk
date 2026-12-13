@@ -74,6 +74,20 @@
     },
     {
      "id": "pb-bank-cass",
+     "faq": [
+       {
+         "q": "How long does a bank switch take?",
+         "a": "You choose the switch date when you apply, and it must be at least seven working days from that point. Weekends and bank holidays do not count (Current Account Switch Service, checked 13 December 2026)."
+       },
+       {
+         "q": "What happens to payments sent to my old account after the switch?",
+         "a": "They are redirected to your new account automatically, and the sender is told your new details so they can update their records (Current Account Switch Service, checked 13 December 2026)."
+       },
+       {
+         "q": "What if something goes wrong during the switch?",
+         "a": "The Current Account Switch Guarantee covers it: charges or interest caused by a failure in the switching process are refunded when you raise it with your new bank (Current Account Switch Service, checked 13 December 2026)."
+       }
+     ],
      "title": "How a CASS switch works",
      "summary": "The 7-working-day switch, choosing a date, the Switch Guarantee and payment redirection.",
      "existing_guide": "guide-bankswitch",
@@ -805,6 +819,20 @@
     },
     {
      "id": "pb-save-fscs",
+     "faq": [
+       {
+         "q": "How much of my money is protected?",
+         "a": "Up to £120,000 per person, per banking licence, since 1 December 2025 (FSCS, checked 13 December 2026)."
+       },
+       {
+         "q": "Do joint accounts get more protection?",
+         "a": "Each joint holder gets up to £120,000 against the same banking licence, so a couple with one joint account and no other accounts at that bank can have up to £240,000 protected there (FSCS, checked 13 December 2026)."
+       },
+       {
+         "q": "What if my bank runs more than one brand?",
+         "a": "Some bank brands share one licence, so savings across them share one £120,000 limit. If you hold a lot, check which brands belong together (FSCS, checked 13 December 2026)."
+       }
+     ],
      "title": "Is my money safe? The FSCS",
      "summary": "What's protected, the limit, and banking licences.",
      "existing_guide": null,
