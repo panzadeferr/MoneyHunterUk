@@ -1935,28 +1935,77 @@
     {
      "id": "pb-rent-rewards",
      "title": "Rent rewards: ways to pay rent and get something back",
-     "summary": "The UK rent-rewards services compared on rate, fees and catches, with a worked example.",
+     "summary": "Ribbon, Rentd and Brick compared on how rent is paid, what you earn, fees and catches, with the date we checked.",
      "existing_guide": null,
      "status": "written",
      "read_minutes": 6,
-     "reviewed": "2026-10-13",
+     "reviewed": "2026-12-13",
      "body": [
       {
        "type": "p",
-       "text": "A few UK services let you pay rent and earn points or cashback. The rewards are usually small, and the terms change often, so work out the real value before you switch how you pay your rent. Details below were checked on 13 October 2026, partly from the providers' own pages and partly from third-party reviews."
+       "text": "A few UK services give points when you pay rent. The value is usually small and often paid as vouchers. Before you switch, check fees, who holds your money and whether you can use the points. Paying on time matters more than any reward."
+      },
+      {
+       "type": "p",
+       "text": "Checked on 13 December 2026. Each cell comes from the provider's own website where it states the fact. Where its page says nothing we write 'not stated' rather than guess. Terms change often, so confirm in the app before you switch."
       },
       {
        "type": "h",
-       "text": "Services that pay your landlord for you"
+       "text": "Rent rewards compared"
+      },
+      {
+       "type": "table",
+       "caption": "Rent rewards services, checked 13 December 2026 (provider's own pages)",
+       "head": [
+        "Service",
+        "How rent is paid",
+        "What you earn",
+        "Fees",
+        "Where available",
+        "Checked on"
+       ],
+       "rows": [
+        [
+         "Ribbon Rewards",
+         "You pay rent into a dedicated account in your name (provided by Griffin Bank). Ribbon sends it to your landlord or agent on rent day.",
+         "1 point per £1 of rent. 100 points = £1 in vouchers, so about 1%. A higher 3 points per £1 rate for partner properties is listed as 'coming soon'.",
+         "Page says Ribbon Rewards is free. Optional Credit Builder from £7.99 a month paid annually, or £9.99 monthly.",
+         "Page says any property in the UK.",
+         "13 Dec 2026"
+        ],
+        [
+         "Rentd",
+         "Through Rentd's app and Mastercard-branded card, issued with Moorwand Limited (an electronic money institution), per its terms page. Details of the rent flow not stated on the page we could read.",
+         "Rentd's own launch press release (1 Sep 2026) says 1 point per £1 on rent in every tier. What a point is worth is not stated on the page we could read. Rentd has said the standard value is set in its terms.",
+         "Not stated on the page we could read. The same press release says no monthly or annual card fee.",
+         "Not stated on the page we could read. The press release says available across the UK.",
+         "13 Dec 2026"
+        ],
+        [
+         "Brick Rewards",
+         "You pay rent as normal. You link your bank by open banking, and Brick detects the payment. Brick says it never holds or moves your money.",
+         "Points rate not stated. Its example shows 1,800 points for £1,800 rent, but it gives no rate. Point value not stated.",
+         "Free to join. Rent reporting to Experian is a premium feature that 'may cost extra'. Price not stated.",
+         "Not stated on its own page. A Moneyhub press release (June 2026) says London.",
+         "13 Dec 2026"
+        ]
+       ]
+      },
+      {
+       "type": "h",
+       "text": "What to know about each"
       },
       {
        "type": "key",
        "items": [
-        "Ribbon Rewards: you transfer rent into an account in your name, and Ribbon sends it to your landlord or agent on rent day. Its page says it earns 1 point per £1 of rent, with 100 points = £1 in vouchers, so about 1% in vouchers. It lists a higher 'up to 3 points per £1' rate as coming soon. It says the service is free, accounts are provided by Griffin Bank, and eligible deposits are protected by the FSCS up to £120,000. An optional Credit Builder add-on costs £7.99 to £9.99 a month.",
-        "Rentd: an app and debit card. A press release from 1 September 2026 says all tiers earn 1 point per £1 on rent, with boosted points on everyday spending if you hit a monthly spend target. One review (updated 24 September 2026) says 5,000 points now buy a £25 gift card, which is about 0.5p a point, so about 0.5% on rent. Topping up by credit card costs 1.95%. Rentd's own page did not give these figures when I checked, so confirm the current value in the app.",
-        "Brick Rewards: run by Rently Solutions, launched in South West London. Moneyhub's Open Banking technology detects when rent is paid, so there is no manual upload. You earn points for paying rent on time and for spending at participating local businesses, and points can be redeemed for gift cards, local perks and rent credits. An optional premium feature can report rent payments to Experian to help build a credit file. The press release does not give the points rate, what a point is worth or the fees. It says the service is currently for renters in London, with a wider rollout planned, so check it covers you and read its terms before relying on it.",
-        "Yonder and Renti Rewards: other services that earn points on rent. Reviews describe different ways of earning, for example 1 point per £1 for Renti Rewards. Rates, conversion values and eligibility were not clear, so check each provider's terms."
+        "Ribbon: the only one of the three whose own page gives a rate and a point value. Its page says deposits in the account are covered by the FSCS up to £120,000 (eligible deposits per depositor). The catch: your rent passes through an extra account before it reaches your landlord, so leave extra time and keep proof it arrived.",
+        "Rentd: a card-based account, so you pay rent through Rentd instead of from your own bank. A Rentd reply on Trustpilot in August 2026 says a promotional £50 redemption for 5,000 points was limited, and the standard value is in its terms. Another review says 5,000 points is now worth £25 (a third-party figure, not checked on Rentd's own page). Read the current terms in the app first.",
+        "Brick: you keep paying rent as you do now, which is the lowest-disruption option. Without a stated rate or point value we cannot say what you would earn. Credit reporting needs the premium feature, so check the price before you rely on it."
        ]
+      },
+      {
+       "type": "p",
+       "text": "Other services exist, for example Yonder (points on rent paid by standing order, with rates set out on its help page) and Payr-type card payment services. These work differently, so they are not in the table."
       },
       {
        "type": "h",
@@ -1973,8 +2022,8 @@
       {
        "type": "key",
        "items": [
-        "£1,000 a month rent, paid through Ribbon at 1 point per £1 and 100 points = £1: about £10 a month, £120 a year, in vouchers.",
-        "The same rent at Rentd at 1 point per £1 and 5,000 points = £25: about £5 a month, £60 a year, if that conversion is still current.",
+        "£1,000 a month rent, paid through Ribbon at 1 point per £1 and 100 points = £1: about £10 a month, £120 a year, in vouchers. This is the rate on Ribbon's page, not a promise of what you will get.",
+        "The same rent at Rentd at 1 point per £1: if 5,000 points buy a £25 gift card (a third-party figure, not on Rentd's page we could read), about £5 a month, £60 a year. Check the current value in the app.",
         "The same rent by credit card through a service charging 1.99%: a £19.90 fee a month. Card rewards would have to beat that."
        ]
       },
@@ -1993,6 +2042,26 @@
        ]
       },
       {
+       "type": "h",
+       "text": "Questions people ask"
+      },
+      {
+       "type": "p",
+       "text": "Are rent rewards paid as cash or vouchers? Usually points, which you swap for vouchers or gift cards. Ribbon says 100 points = £1 in vouchers. Check each service's own terms for what points buy."
+      },
+      {
+       "type": "p",
+       "text": "Is my rent protected while the app holds it? It depends on the service. Ribbon's page says eligible deposits are covered by the FSCS up to £120,000 through Griffin Bank. Brick says it never holds your money. Check the provider's page for its own wording."
+      },
+      {
+       "type": "p",
+       "text": "Does my landlord need to agree? Services that pay your landlord for you change who sends the rent, so tell your landlord or agent and keep proof it arrived on time. With Brick you keep paying as you do now. Check your tenancy agreement."
+      },
+      {
+       "type": "p",
+       "text": "Can it help my credit file? Brick offers rent reporting to Experian as a premium feature, and Ribbon offers an optional Credit Builder add-on. Both can cost extra, and neither is a promise of a better score."
+      },
+      {
        "type": "warn",
        "text": "Paying rent late can lead to arrears and, in serious cases, loss of your home. A reward is never worth a missed payment, so keep a buffer and leave extra time for transfers. Rates and terms change often. This is general information, not financial advice. Some of the sources are referral-supported."
       },
@@ -2003,12 +2072,17 @@
      ],
      "sources": [
       "https://www.ribbonrewards.io/",
+      "https://rentd.co.uk/terms-and-conditions",
       "https://www.globenewswire.com/news-release/2026/09/01/3354306/0/en/rentd-launches-uk-s-first-rewards-program-that-turns-rent-into-travel.html",
+      "https://brickrewards.co.uk/",
+      "https://moneyhub.com/press-releases/moneyhub-and-brick-rewards-turn-rent-into-rewards-for-uk-tenants/",
+      "https://uk.trustpilot.com/review/rentd.co.uk",
       "https://www.mysidegig.co.uk/hacks/rentd-review",
-      "https://www.mysidegig.co.uk/rent",
-      "https://www.pointswellmade.co.uk/post/earn-points-on-rent-pay-rent-using-a-credit-card-with-nuba-rewards",
-      "https://moneyhub.com/press-releases/moneyhub-and-brick-rewards-turn-rent-into-rewards-for-uk-tenants/"
-     ]
+      "https://www.pointswellmade.co.uk/post/earn-points-on-rent-pay-rent-using-a-credit-card-with-nuba-rewards"
+     ],
+     "seo_title": "Rent rewards UK: Ribbon, Rentd and Brick compared",
+     "seo_title_bare": false,
+     "seo_description": "Pay rent and get points? How Ribbon, Rentd and Brick Rewards work, what points are worth, fees and catches, with the date we checked."
     },
     {
      "id": "pb-rent-card",
