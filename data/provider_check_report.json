@@ -84,7 +84,7 @@
     100.0,
     150.0,
     400.0,
-    3469239.0
+    3470094.0
    ],
    "verdict": "matched",
    "url": "https://www.cashback.co.uk/"
@@ -399,7 +399,6 @@
    "provider": "Tide",
    "our_amount": "£100",
    "page_amounts": [
-    11.0,
     24.99,
     100.0,
     200.0
