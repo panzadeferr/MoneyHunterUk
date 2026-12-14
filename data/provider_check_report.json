@@ -187,7 +187,7 @@
    "page_amounts": [
     12.0,
     15.0,
-    25.0
+    440.0
    ],
    "verdict": "differs",
    "url": "https://www.giffgaff.com/"
@@ -399,6 +399,7 @@
    "provider": "Tide",
    "our_amount": "£100",
    "page_amounts": [
+    11.0,
     24.99,
     100.0,
     200.0
