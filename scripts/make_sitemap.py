@@ -25,6 +25,14 @@ if gdir.is_dir():
             continue
         m = re.search(r'"dateModified": "(\d{4}-\d{2}-\d{2})"', f.read_text(encoding="utf-8"))
         out += ["  <url>", f"    <loc>https://moneyhunters.co.uk/guides/{f.parent.name}/</loc>", f"    <lastmod>{m.group(1) if m else today}</lastmod>", "    <changefreq>monthly</changefreq>", "    <priority>0.7</priority>", "  </url>"]
+# partner guide pages: a live partner's guide still carries the partner-draft
+# marker (it keeps the page out of the playbook count), but once the partner's
+# feature flag is on the page is live and belongs in the sitemap.
+import build_partner_slots as _bps
+for _p in _bps.enabled_partners():
+    _gs = _p.get("guide_slug")
+    if _gs and (root / "guides" / _gs / "index.html").is_file():
+        out += ["  <url>", f"    <loc>https://moneyhunters.co.uk/guides/{_gs}/</loc>", f"    <lastmod>{today}</lastmod>", "    <changefreq>weekly</changefreq>", "    <priority>0.8</priority>", "  </url>"]
 # per-offer landing pages (built by scripts/build_offer_pages.py)
 odir = root / "offers"
 if odir.is_dir():
