@@ -2113,10 +2113,10 @@
    "listing_terms": "Switch Energy — £50 Bill Credit Each | See provider page | Referral offer listed. The amount and conditions are on the provider's page.",
    "max_claim": {
     "amount": "£50",
-    "source_url": "https://www.fuseenergy.com/blog/refer",
+    "source_url": "https://www.fuseenergy.com/",
     "date": "2026-11-22"
    },
-   "source_url": "https://www.fuseenergy.com/blog/refer",
+   "source_url": "https://www.fuseenergy.com/",
    "source_is_provider_page": true,
    "last_checked": "2026-11-22",
    "checked_by": "fetch",
@@ -2125,7 +2125,7 @@
    "hidden": false,
    "hidden_reason": "",
    "notes": "2026-12-12: Fuse's own blog says £100 per referral; MoneySavingExpert says £50 each (£25 single fuel). Amount kept at £50; needs a person to confirm on Fuse's referral terms.",
-   "conditions_source": "https://www.fuseenergy.com/blog/refer"
+   "conditions_source": "https://www.fuseenergy.com/"
   },
   "scottishpower": {
    "provider": "ScottishPower",
