@@ -1,11 +1,11 @@
 {
  "_doc": "Report only. Written by scripts/offer_autoupdate.py on each scraper run. Never edits offers.",
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "counts": {
   "matched": 14,
-  "differs": 10,
+  "differs": 9,
   "gone": 2,
-  "error": 22
+  "error": 23
  },
  "no_provider_page": [
   "Airtime",
@@ -84,7 +84,7 @@
     100.0,
     150.0,
     400.0,
-    3471165.0
+    3476515.0
    ],
    "verdict": "matched",
    "url": "https://www.cashback.co.uk/"
@@ -209,11 +209,8 @@
   {
    "provider": "Gousto",
    "our_amount": "£25",
-   "page_amounts": [
-    1.6,
-    3.2
-   ],
-   "verdict": "differs",
+   "page_amounts": [],
+   "verdict": "error",
    "url": "https://www.gousto.co.uk/"
   },
   {
