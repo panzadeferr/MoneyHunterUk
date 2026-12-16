@@ -3,9 +3,9 @@
  "date": "2026-12-16",
  "counts": {
   "matched": 15,
-  "differs": 9,
+  "differs": 8,
   "gone": 2,
-  "error": 22
+  "error": 23
  },
  "no_provider_page": [
   "Airtime",
@@ -245,8 +245,11 @@
   {
    "provider": "Klarna",
    "our_amount": "Varies",
-   "page_amounts": [],
-   "verdict": "error",
+   "page_amounts": [
+    5.0,
+    5000.0
+   ],
+   "verdict": "differs",
    "url": "https://www.klarna.com/uk/"
   },
   {
@@ -412,35 +415,8 @@
   {
    "provider": "Virgin Media",
    "our_amount": "£50",
-   "page_amounts": [
-    2.0,
-    4.0,
-    4.99,
-    8.99,
-    10.99,
-    12.5,
-    12.99,
-    21.99,
-    24.99,
-    25.0,
-    26.99,
-    30.0,
-    34.49,
-    36.79,
-    37.94,
-    40.24,
-    41.79,
-    49.44,
-    49.99,
-    66.69,
-    66.94,
-    72.44,
-    78.44,
-    83.94,
-    95.94,
-    300.0
-   ],
-   "verdict": "differs",
+   "page_amounts": [],
+   "verdict": "error",
    "url": "https://www.virginmedia.com/broadband"
   },
   {
@@ -456,10 +432,12 @@
    "page_amounts": [
     5.99,
     11.0,
-    16.5,
-    20.0,
+    17.0,
+    20.5,
     300.0,
-    1071.0
+    399.0,
+    900.0,
+    966.0
    ],
    "verdict": "differs",
    "url": "https://www.vodafone.co.uk/"
@@ -505,10 +483,8 @@
   {
    "provider": "Yonder",
    "our_amount": "1 extra month",
-   "page_amounts": [
-    5990.0
-   ],
-   "verdict": "differs",
+   "page_amounts": [],
+   "verdict": "error",
    "url": "https://www.yonder.co.uk/"
   },
   {
