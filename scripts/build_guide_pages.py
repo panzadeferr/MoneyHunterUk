@@ -130,6 +130,8 @@ for c,a,s in pages:
 <meta property="og:title" content="{E(ttl)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{url}">
+<meta property="og:image" content="{SITE}/icon-512.png">
+<meta name="twitter:card" content="summary">
 <link rel="icon" type="image/png" href="/icon-192.png">
 {HEAD_FONTS}
 <style>{CSS}{STALECSS}</style>
@@ -169,6 +171,12 @@ hub=f"""<!DOCTYPE html>
 <title>UK Money Guides: banking, cashback, tax, renting and more | Money Hunters UK</title>
 <meta name="description" content="Free, sourced UK money guides: bank switching, cashback, saving, tax, renting, credit and scams. Each guide shows when it was last reviewed.">
 <link rel="canonical" href="{SITE}/guides/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="UK Money Guides: banking, cashback, tax, renting and more">
+<meta property="og:description" content="Free, sourced UK money guides: bank switching, cashback, saving, tax, renting, credit and scams.">
+<meta property="og:url" content="{SITE}/guides/">
+<meta property="og:image" content="{SITE}/icon-512.png">
+<meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#080b10">
 <link rel="icon" type="image/png" href="/icon-192.png">
 {HEAD_FONTS}
@@ -207,6 +215,12 @@ for _p in _bps.enabled_partners():
 <title>{E(_pg['title'])} | Money Hunters UK</title>
 <meta name="description" content="Ad. {E(_pg['intro'])}">
 <link rel="canonical" href="{_url}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{E(_pg["title"])} | Money Hunters UK">
+<meta property="og:description" content="Ad. {E(_pg["intro"])}">
+<meta property="og:url" content="{_url}">
+<meta property="og:image" content="{SITE}/icon-512.png">
+<meta name="twitter:card" content="summary">
 {_robots}
 <script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"WebPage","name":_pg["title"],"url":_url,"publisher":{"@type":"Organization","name":"Money Hunters UK"}},ensure_ascii=False)}</script>
 <meta name="theme-color" content="#080b10">
