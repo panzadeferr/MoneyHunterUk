@@ -2,8 +2,8 @@
  "_doc": "Report only. Written by scripts/offer_autoupdate.py on each scraper run. Never edits offers.",
  "date": "2026-12-20",
  "counts": {
-  "matched": 15,
-  "differs": 7,
+  "matched": 14,
+  "differs": 8,
   "gone": 2,
   "error": 24
  },
@@ -245,8 +245,11 @@
   {
    "provider": "Klarna",
    "our_amount": "Varies",
-   "page_amounts": [],
-   "verdict": "error",
+   "page_amounts": [
+    5.0,
+    5000.0
+   ],
+   "verdict": "differs",
    "url": "https://www.klarna.com/uk/"
   },
   {
@@ -509,13 +512,8 @@
   {
    "provider": "Co-operative Bank",
    "our_amount": "£200",
-   "page_amounts": [
-    12.0,
-    100.0,
-    125.0,
-    200.0
-   ],
-   "verdict": "matched",
+   "page_amounts": [],
+   "verdict": "error",
    "url": "https://www.co-operativebank.co.uk/products/bank-accounts/switch-offer/"
   }
  ]
