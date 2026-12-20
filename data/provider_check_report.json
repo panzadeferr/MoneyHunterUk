@@ -3,9 +3,9 @@
  "date": "2026-12-20",
  "counts": {
   "matched": 15,
-  "differs": 8,
+  "differs": 9,
   "gone": 2,
-  "error": 23
+  "error": 22
  },
  "no_provider_page": [
   "Airtime",
@@ -509,8 +509,10 @@
   {
    "provider": "Yonder",
    "our_amount": "1 extra month",
-   "page_amounts": [],
-   "verdict": "error",
+   "page_amounts": [
+    5990.0
+   ],
+   "verdict": "differs",
    "url": "https://www.yonder.co.uk/"
   },
   {
