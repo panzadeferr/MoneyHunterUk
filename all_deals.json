@@ -1,10 +1,10 @@
 {
   "last_updated": "2026-12-21 21:05:13",
-  "total_deals": 80,
+  "total_deals": 76,
   "manual_count": 79,
   "supermarket_count": 1,
   "reddit_count": 0,
-  "news_count": 20,
+  "news_count": 0,
   "hotukdeals_count": 0,
   "megalist_count": 0,
   "scrimpr_count": 0,
@@ -94,29 +94,6 @@
       "last_scraped": "2026-12-21 21:05:13",
       "last_updated": "2026-12-21 21:05:13",
       "last_verified": "2026-12-01"
-    },
-    {
-      "store": "Martin Lewis Shares £300 Bank Switching",
-      "item": "Martin Lewis shares £300 bank switching deal as Barclays changes eligibility rul",
-      "deal_price": "£300",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZUlUdm15RGFTc1daM1pma0RpU0QtRWdkSW5BaTA3THFuUWxCVWhVQnlXc3U1bWZVZkpTVDlrbjdzLW5Gd05zUHR6NkxocF9aclVsV3FUc0xJM1FmTlZwWDR0T3BJT09zSVE2U3ZPLXF2RG5va2xWVmxZVVgtakQwRW9SbExtR3RTN1VLbVpkMmnSAZYBQVVfeXFMTUFxM19pNDNWX3ZFYkgweXNYVkpoV3RlWGdHYVAxWEdqRFZnb1V1MWNvbW5RLWVtLXVwTlVrWnlWTzBZci1CdmpfRHhVRno4T0hFVFlmS000aXhwbml0Q2VGTDNZck1TOC1fWnBNVVhaOEVMYUdXcVktb0pJWjZvRWZHUEpJYnNpVG1JaXBZUUlwejFQVjBR?oc=5",
-      "original_price": "£0",
-      "saving_percent": 100,
-      "type": "scraped_mse",
-      "code": "",
-      "steps": [
-        "Read the full article",
-        "Follow the deal link",
-        "Complete required steps"
-      ],
-      "timeFrame": "Check article",
-      "source": "Google News",
-      "last_updated": "2026-12-21 21:05:13",
-      "category": "bank_switch",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-21 21:05:13"
     },
     {
       "store": "Lloyds Bank",
@@ -262,8 +239,8 @@
     },
     {
       "store": "Trading212",
-      "item": "Deposit £1 — Share bonus up to £100",
-      "deal_price": "£100",
+      "item": "Deposit £1 — free share reward, value varies",
+      "deal_price": "Varies",
       "link": "https://www.trading212.com/",
       "original_price": "£1",
       "saving_percent": 99,
@@ -273,7 +250,7 @@
       "steps": [
         "Open Trading212 account",
         "Deposit £1",
-        "Receive random free share worth up to £100"
+        "Receive a free share (value varies)"
       ],
       "badge": "📈 INVEST",
       "effort": "5 min · £1 deposit",
@@ -649,29 +626,6 @@
       "last_updated": "2026-12-21 21:05:13"
     },
     {
-      "store": "Virgin Media",
-      "item": "Broadband — £50 Cash",
-      "deal_price": "£50",
-      "link": "https://www.virginmedia.com/broadband",
-      "original_price": "£0",
-      "saving_percent": 100,
-      "type": "utilities",
-      "category": "utilities",
-      "code": "",
-      "steps": [
-        "Sign up to Virgin Media via referral",
-        "Choose broadband package",
-        "Receive £50 cash after activation"
-      ],
-      "badge": "📺 BROADBAND",
-      "effort": "10 min · contract signup",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-21 21:05:13",
-      "last_updated": "2026-12-21 21:05:13"
-    },
-    {
       "store": "Talktalk",
       "item": "Broadband — £50 Amazon Voucher",
       "deal_price": "£50",
@@ -731,33 +685,11 @@
       "steps": [
         "Open an OakNorth Personal Savings account via a friend's referral",
         "Fund £2,000+ within 14 days of opening",
-        "Keep £2,000+ for 30 consecutive days",
-        "£30 each paid within 60 days; +£10 each for a second account in 90 days"
+        "Keep £2,000+ for 90 consecutive days",
+        "£30 each paid after the qualifying period (check OakNorth's terms)"
       ],
       "badge": "🏦 SAVINGS",
       "effort": "15 min · £2k needed",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-21 21:05:13",
-      "last_updated": "2026-12-21 21:05:13"
-    },
-    {
-      "store": "Rakuten",
-      "item": "Cashback Site - £25 Bonus",
-      "deal_price": "£25",
-      "link": "https://www.rakuten.co.uk/r/ALBERT24541?eeid=28187",
-      "original_price": "£50",
-      "saving_percent": 50,
-      "type": "cashback",
-      "code": "",
-      "steps": [
-        "Join Rakuten",
-        "Spend £50 + VAT",
-        "Get £25"
-      ],
-      "timeFrame": "After first purchase",
-      "category": "cashback",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
@@ -789,8 +721,8 @@
     },
     {
       "store": "Hyperoptic",
-      "item": "Broadband — £25-£75 Voucher Each",
-      "deal_price": "£25-£75",
+      "item": "Broadband — up to £75 Voucher Each",
+      "deal_price": "£75",
       "link": "https://www.hyperoptic.com/",
       "original_price": "£0",
       "saving_percent": 100,
@@ -800,7 +732,7 @@
       "steps": [
         "Check Hyperoptic availability",
         "Sign up via referral",
-        "£25-£75 voucher each (Amazon, John Lewis or Tesco, by package and term)"
+        "Up to £75 voucher each, up to 20 referrals a year (check the amount for your package)"
       ],
       "badge": "📺 BROADBAND",
       "effort": "10 min · contract signup",
@@ -965,29 +897,6 @@
       ],
       "badge": "🍽️ FOOD",
       "effort": "3 min · subscription",
-      "stacked_price": 0,
-      "best_payment_method": "N/A",
-      "stacking_rate": 0,
-      "last_scraped": "2026-12-21 21:05:13",
-      "last_updated": "2026-12-21 21:05:13"
-    },
-    {
-      "store": "Rooster Money",
-      "item": "Open Account — £20 Each",
-      "deal_price": "£20",
-      "link": "https://www.roostermoney.com/",
-      "original_price": "£0",
-      "saving_percent": 100,
-      "type": "referral",
-      "category": "freebie",
-      "code": "",
-      "steps": [
-        "Open a Rooster Money account via referral",
-        "Requires a paid Rooster Card subscription",
-        "£20 to both sides"
-      ],
-      "badge": "👨‍👩‍👧 FAMILY",
-      "effort": "3 min · sign up",
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,

@@ -858,7 +858,7 @@
    "reward_type": "other",
    "referral_product": "",
    "conditions": "",
-   "listing_terms": "Broadband — £50 Voucher | £50",
+   "listing_terms": "Broadband — up to £75 Voucher | £50",
    "max_claim": null,
    "source_url": "https://www.hyperoptic.com/",
    "source_is_provider_page": true,
@@ -1389,10 +1389,10 @@
    "source_is_provider_page": false,
    "last_checked": null,
    "checked_by": null,
-   "status": "check",
+   "status": "ended",
    "fca_priority": 0,
-   "hidden": false,
-   "hidden_reason": "",
+   "hidden": true,
+   "hidden_reason": "Removed 2026-12-21: rakuten.co.uk now redirects to the US site and shows no UK bonus. Rakuten is also on hold.",
    "notes": ""
   },
   "remitly": {
@@ -1503,10 +1503,10 @@
    "source_is_provider_page": true,
    "last_checked": "2026-12-21",
    "checked_by": "fetch",
-   "status": "check",
+   "status": "ended",
    "fca_priority": 2,
-   "hidden": false,
-   "hidden_reason": "",
+   "hidden": true,
+   "hidden_reason": "Removed 2026-12-21: Rooster Money's page shows no referral scheme; the only £20 is a promo-code pocket-money bonus after a paid subscription.",
    "notes": ""
   },
   "sainsburys": {
@@ -1807,10 +1807,10 @@
    "source_is_provider_page": true,
    "last_checked": null,
    "checked_by": null,
-   "status": "check",
+   "status": "ended",
    "fca_priority": 0,
-   "hidden": false,
-   "hidden_reason": "",
+   "hidden": true,
+   "hidden_reason": "Removed 2026-12-21: Virgin Media's page shows no referral cash offer, only switching credit.",
    "notes": ""
   },
   "vitality": {
