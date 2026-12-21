@@ -3573,7 +3573,7 @@ body.light #gameReturn{color:#fff}
 
             <div class="guide-section-title">Bank switch mistakes</div>
             <div class="guide-step"><span class="guide-step-num">✗</span><span><strong>Switching your main account first.</strong> Always open a secondary account (Chase or Monzo) and switch that. Never disrupt your main salary account.</span></div>
-            <div class="guide-step"><span class="guide-step-num">✗</span><span><strong>Not reading the exact requirements.</strong> Each bank is different. Barclays needs £2,000 paid in AND 2 DDs. NatWest Premier needs £5,000. First Direct needs £1,000 paid in within 45 days AND 5 card payments. Missing one condition = no bonus.</span></div>
+            <div class="guide-step"><span class="guide-step-num">✗</span><span><strong>Not reading the exact requirements.</strong> Each bank is different. Barclays needs £2,000 paid in AND 2 DDs. NatWest Premier needs £5,000. Check each bank's own page for its exact rules. Missing one condition = no bonus.</span></div>
             <div class="guide-step"><span class="guide-step-num">✗</span><span><strong>Moving the deposit money too quickly.</strong> Pay the money in, wait at least 24–48 hours before moving it out. Moving it immediately can trigger fraud checks and stop the bonus.</span></div>
             <div class="guide-step"><span class="guide-step-num">✗</span><span><strong>Closing the account before the bonus is paid.</strong> Keep the account open until the money arrives. Closing it first means the bonus has nowhere to go.</span></div>
             <div class="guide-step"><span class="guide-step-num">✗</span><span><strong>Not checking eligibility first.</strong> If you held an account with that bank in the last 12 months, you will not qualify. Check before you apply — a wasted application still leaves a footprint.</span></div>
@@ -4103,7 +4103,6 @@ body.light #gameReturn{color:#fff}
     */
     const offers = [
       { id:"chase-uk", name:"Chase UK", action:"Open Chase account", reward:"£50", amount:50, code:"Z8W4M6", url:"https://chase.co.uk/raf", desc:"Ad: referral code. Pay in £1,000 or more within 30 days of opening. Codes are single-use; if this one has been used, email hello@moneyhunters.co.uk. Check Chase's own terms.", badge:"🔥 TOP PICK", effort:"5 min · requires deposit", steps:["Download the Chase UK app and open an account","Activate the code Z8W4M6 in the Chase app","Deposit £1,000 within 30 days","Wait for payout"], expectedDays:30 },
-      { id:"first-direct", name:"First Direct", action:"Switch to First Direct", reward:"£175", amount:175, code:"", url:"https://www.firstdirect.com/banking/switching-bank-accounts/", desc:"Switch via CASS and pay in £1,000 within 45 days. £175 bonus. Offer ends 11 December 2026. Not available if you have held a first direct product or opened an HSBC current account on or after 1 January 2018. Checked on firstdirect.com 4 Dec 2026.", badge:"⭐ POPULAR", effort:"12 min · bank switch", steps:["Open the account by 11 December 2026","Open First Direct account","Start CASS switch (2 Direct Debits or standing orders needed)","Pay in £1,000 within 45 days","Make 5 debit card payments","Bonus paid by 20th of following month"], expectedDays:45,verified:"2026-10-25" },
       { id:"coop-bank", name:"Co-operative Bank", action:"Switch to a Co-operative Bank current account", reward:"£125 + £75", amount:200, code:"", url:"https://www.co-operativebank.co.uk/products/bank-accounts/switch-offer/", desc:"£125 after a full switch, then £25 a month for 3 months (£200 in total). Within 30 days of the switch: deposit £1,500, make 5 debit card payments, hold 2 active Direct Debits and register for online or mobile banking; repeat each month for the £25s. Not open to anyone who has had a Co-operative Bank switch offer since 1 Nov 2022. Co-operative Bank can withdraw it. Checked on Co-operative Bank's own page and terms 25 Nov 2026.", badge:"🏦 BANK SWITCH", effort:"15 min · bank switch", steps:["Open a Standard Current Account or Everyday Extra and start a full CASS switch","Within 30 days: deposit £1,500, make 5 debit card payments, keep 2 Direct Debits active, register for online or mobile banking","Receive £125 within 7 days of meeting the conditions","For 3 months after that: deposit £1,500 and make 5 debit card payments each month, keeping 2 Direct Debits, for £25 a month"], expectedDays:60,verified:"2026-11-25" },
       { id:"natwest", name:"NatWest Premier", action:"Switch to NatWest Premier", reward:"£500 (Premier only)", amount:500, code:"", url:"https://www.natwest.com/premier-banking/current-accounts/switch-your-banking-to-natwest-premier.html", desc:"£500 welcome bonus for switching to NatWest Premier (Select or Reward). Premier eligibility: £100k sole income or £120k joint income paid into a NatWest account, £100k+ savings or investments with NatWest Group, or a £500k+ NatWest mortgage. Full CASS switch, £15,000 paid in within 90 days (each payment stays in for 24 hours), and NatWest app log-in. £500 paid within 30 days after the 90-day check. Not available if you or anyone on the account has previously received a NatWest Group cash switch incentive, held a NatWest current account on 2 Sep 2026, or switching an account from NatWest Group (Royal Bank or Ulster Bank). Offer may be changed or withdrawn. Checked on natwest.com 18 Nov 2026.", badge:"👑 PREMIER", effort:"12 min · high earners only", steps:["Check Premier eligibility (£100k sole or £120k joint income into NatWest, £100k savings/investments, or a £500k NatWest mortgage)","Check you\u2019re not excluded: no prior NatWest Group cash switch incentive, no NatWest current account held on 2 Sep 2026, and not switching from NatWest Group (Royal Bank or Ulster Bank)","Open a NatWest Premier account (Select or Reward) and complete a full CASS switch","Pay in £15,000 within 90 days of switching (each payment stays in 24 hours)","Log into the NatWest app","£500 is paid within 30 days after the 90-day check"], expectedDays:120, verified:"2026-11-18" },
       
@@ -4125,9 +4124,8 @@ body.light #gameReturn{color:#fff}
       { id:"moneybox", name:"Moneybox", action:"Open a Moneybox savings product", reward:"Savings app", amount:0, code:"", url:"https://go.onelink.me/5M0L?pid=share&c=EN8YW8", desc:"Savings and investing app with no cash referral bonus listed here. Some bank switch offers need Direct Debits, and a Moneybox Direct Debit may help; check each bank's own terms. Investing: capital at risk.", badge:"💵 SAVINGS", effort:"4 min · savings app", steps:["Open Moneybox","Create savings account","Complete qualifying setup"], expectedDays:1 },
       { id:"avios-british-airways", name:"Avios / British Airways", action:"Join Avios", reward:"Bonus Avios", amount:10, code:"", url:"https://avios.mention-me.com/m/ol/yn2yt-alberto-bolla", desc:"Join via referral and collect bonus Avios under the live campaign.", badge:"✈️ TRAVEL", effort:"4 min · loyalty signup", steps:["Join Avios","Complete signup","Wait for bonus"], expectedDays:7 },
       { id:"glint-pay", name:"Glint Pay", action:"Join Glint Pay", reward:"Bonus", amount:10, code:"X2PPG7-VF502", url:"https://glintpay.com", desc:"Use the code during sign-up and complete the qualifying steps.", badge:"👇 GOLD", effort:"5 min · code needed", steps:["Open Glint","Enter code X2PPG7-VF502","Complete qualifying action","Wait for reward"], expectedDays:7 },
-      { id:"topcashback", name:"TopCashback", action:"Join TopCashback", reward:"£10", amount:10, code:"", url:"https://www.topcashback.co.uk/ref/Panzadeferr/?source_id=4", desc:"Join, track your first cashback, and unlock the current bonus.", badge:"💳 CASHBACK", effort:"3 min · easy start", steps:["Open TopCashback","Create account","Track first cashback","Wait for bonus"], expectedDays:7 },
+      { id:"topcashback", name:"TopCashback", action:"Join TopCashback", reward:"£10", amount:10, code:"", url:"https://www.topcashback.co.uk/ref/Panzadeferr/?source_id=4", desc:"£10 sign-up bonus once you have earned at least £10 cashback and the retailer has confirmed it (checked against TopCashback's own refer-and-earn page 21 Dec 2026).", badge:"💳 CASHBACK", effort:"3 min · easy start", steps:["Open TopCashback","Create account","Track first cashback","Wait for bonus"], expectedDays:7 },
       { id:"quidco", name:"Quidco", action:"Join Quidco", reward:"£10 Bonus", amount:10, code:"", url:"https://quidco.onelink.me/nKzg/v2f3f7m0", desc:"£10 once you have earned £5 cashback (checked against Quidco's help centre 1 Dec 2026). Check your referral screen, as offers can vary.", badge:"💳 CASHBACK", effort:"3 min · easy start", steps:["Open Quidco","Create account","Track qualifying cashback (£5 or more)","Wait for the £10 bonus"], expectedDays:14 },
-      { id:"rakuten", name:"Rakuten", action:"Join Rakuten and spend through portal", reward:"£25 Bonus", amount:25, code:"", url:"https://www.rakuten.co.uk/r/ALBERT24541?eeid=28187", desc:"Spend the required amount through Rakuten inside the campaign window.", badge:"💳 CASHBACK", effort:"5 min · purchase needed", steps:["Open Rakuten","Create account","Make qualifying purchase","Wait for payout"], expectedDays:90 },
       { id:"airtime-rewards", name:"Airtime Rewards", action:"Join Airtime Rewards", reward:"£2", amount:2, code:"FRJKFXX3", url:"https://airtimerewards.app.link/6Waa7E1IF1b", desc:"Use the code and complete the required spend to get the mobile bill reward.", badge:"🎵 GIFT CARD", effort:"3 min · spend £5", steps:["Open Airtime Rewards","Enter code FRJKFXX3","Spend £5","Wait for reward"], expectedDays:7 },
       { id:"cheddar", name:"Cheddar", action:"Join Cheddar and link card", reward:"£3 Bonus", amount:3, code:"FVESBGB", url:"https://get.cheddar.me/app/FVESBGB", desc:"Sign up, add the code, link your card, and complete the qualifying cashback action.", badge:"🎵 GIFT CARD", effort:"4 min · link bank card", steps:["Open Cheddar","Enter code FVESBGB","Link bank card","Complete cashback action"], expectedDays:14 },
       { id:"jam-doughnut", name:"Jam Doughnut", action:"Buy gift cards with Jam Doughnut", reward:"Sign-up bonus rewards", amount:0, code:"8TGF", url:"https://www.jamdoughnut.com/", desc:"Gift-card cashback app. Rates vary by retailer and change, so compare before buying. The app shows a sign up bonus rewards with referral code 8TGF (checked in the app 25 Nov 2026; it may change). The code also rewards Money Hunters.", badge:"🎵 GIFT CARD", effort:"2 min · instant use", steps:["Open Jam Doughnut","Enter code 8TGF","Buy gift card","Use gift card"], expectedDays:1 },
@@ -4206,9 +4204,6 @@ body.light #gameReturn{color:#fff}
       "barclays": { reward:"up to £300", amount:300, verified:"2026-10-25", badge:"⭐ NEW OFFER",
         desc:"£150 switch reward plus up to £150 more as £30 a month for up to five months. Open a sole Barclays Bank Account in the app from 1 Oct 2026, full CASS switch with at least 3 active Direct Debits, £2,000 paid in within 30 days, and 10 debit card payments plus £2,000 of credits each month for the monthly rewards. New personal sole customers, 18+. Checked on barclays.co.uk 25 Oct 2026.",
         steps:["Check you are a new personal sole Barclays current account customer","Open a Barclays Bank Account in the Barclays app (offer live from 1 Oct 2026)","Complete a full CASS switch with at least 3 active Direct Debits","Pay in £2,000 within 30 days of opening","Make 10 debit card payments and £2,000 of credits a month for the £30 monthly rewards"] },
-      "first-direct": { reward:"£175", amount:175, end:"2026-12-11", verified:"2026-12-04",
-        desc:"£175 switch bonus. Offer ends 11 December 2026. Not available if you have held a first direct product or opened an HSBC current account on or after 1 January 2018.",
-        steps:["Check you have never held a first direct product or opened an HSBC current account on or after 1 Jan 2018","Open a 1st Account by 11 Dec 2026","Start a full CASS switch","Pay in £1,000, make 5 card payments and log on within 45 days, with 2 Direct Debits or standing orders","£175; paid after the conditions are met"] }
     };
     const OFFERS_ENDED = {};
     (function applyOfferReview() {
@@ -4337,7 +4332,7 @@ body.light #gameReturn{color:#fff}
       {
         title:"Bank Switch Chain",
         steps:[
-          "Start with a high-value switch like First Direct or Barclays.",
+          "Start with a high-value switch like Lloyds or Barclays.",
           "Set up required direct debits quickly.",
           "Mark as Pending until the payout lands.",
           "Move it to Completed when the money lands."
@@ -4956,12 +4951,12 @@ body.light #gameReturn{color:#fff}
       const dayPlans = {
         0: { // Sunday
           label: "Sunday — set up for the week",
-          ids: ["chase-uk", "first-direct", "natwest", "topcashback"],
+          ids: ["chase-uk", "natwest", "topcashback"],
           tip: "Bank switches take about 7 working days. Check each offer's terms for the exact timing."
         },
         1: { // Monday
           label: "Monday — bank switch day",
-          ids: ["barclays", "first-direct", "natwest", "santander"],
+          ids: ["barclays", "natwest", "santander"],
           tip: "Bank switches take about 7 working days. Check each offer's terms for the conditions and timing."
         },
         2: { // Tuesday
@@ -4976,7 +4971,7 @@ body.light #gameReturn{color:#fff}
         },
         4: { // Thursday
           label: "Thursday — cashback check",
-          ids: ["topcashback", "quidco", "rakuten", "jam-doughnut"],
+          ids: ["topcashback", "quidco", "jam-doughnut"],
           tip: "Always check TopCashback before any online purchase — it takes about 30 seconds and can save you money."
         },
         5: { // Friday
@@ -5077,7 +5072,7 @@ body.light #gameReturn{color:#fff}
     function renderBestOffers() {
       if (!ui.bestOffers) return;
       // Featured referral offers - fixed order
-      const featuredIds = ['chase-uk','first-direct','freetrade','amex-business-platinum','robinhood-uk'];
+      const featuredIds = ['chase-uk','freetrade','amex-business-platinum','robinhood-uk'];
       const featured = featuredIds.map(function(id) {
         return offers.find(function(o) { return o.id === id; });
       }).filter(Boolean);
@@ -7403,14 +7398,14 @@ function initTheme() {
       // Referral offer IDs — prioritise these (Alberto's referral links)
       // Note: Plum excluded — requires 3 referrals to pay out, referee gets nothing
       var referralIds = [
-        'chase-uk','first-direct','natwest','santander',
+        'chase-uk','natwest','santander',
         'freetrade','robinhood-uk','webull','wealthify',
-        'topcashback','quidco','rakuten','curve-pay','wise',
+        'topcashback','quidco','curve-pay','wise',
         'octopus-energy','moneybox','revolut','zilch','airtime-rewards'
       ];
 
       // Bank switch IDs
-      var bankIds = ['first-direct','natwest','santander','chase-uk','barclays'];
+      var bankIds = ['natwest','santander','chase-uk','barclays'];
 
       // Score each offer: referral=3, bank=2, any=1, already done=skip
       function scoreOffer(o) {
@@ -7449,7 +7444,7 @@ function initTheme() {
       // Pick: 1 high-value bank switch (the big number) + 2 offers that carry the
       // site's referral link (marked Ad). Referral status comes from offerIsRef,
       // the same check that drives the Ad label, so it never goes stale.
-      var bigBankIds = ['barclays','santander','hsbc','first-direct','coop-bank','lloyds-bank'];
+      var bigBankIds = ['barclays','santander','hsbc','coop-bank','lloyds-bank'];
       var payPriority = ['chase-uk','freetrade','webull','revolut','octopus-energy'];
       var bankPick = validOffers
         .filter(function(o){ return bigBankIds.indexOf(o.id) > -1 && getOfferStatus(o.id) !== 'completed'; })
@@ -7589,7 +7584,6 @@ function initTheme() {
         {id:'chase-uk',       amt:50,  cat:'bank'},
         {id:'natwest',        amt:500, cat:'bank'},
         {id:'barclays',       amt:300, cat:'bank'},
-        {id:'first-direct',   amt:210, cat:'bank'},
         {id:'chase-uk',       amt:50,  cat:'bank'},
         {id:'freetrade',      amt:100, cat:'invest'},
         {id:'robinhood-uk',   amt:100, cat:'invest'},

@@ -28,13 +28,6 @@
     <summary>Price: £300; Was: £0; Saving: 100; Best payment: N/A</summary>
   </entry>
   <entry>
-    <title>Martin Lewis Shares £300 Bank Switching: Martin Lewis shares £300 bank switching deal as Barclays changes eligibility rul</title>
-    <link rel="alternate" href="https://news.google.com/rss/articles/CBMikAFBVV95cUxOZUlUdm15RGFTc1daM1pma0RpU0QtRWdkSW5BaTA3THFuUWxCVWhVQnlXc3U1bWZVZkpTVDlrbjdzLW5Gd05zUHR6NkxocF9aclVsV3FUc0xJM1FmTlZwWDR0T3BJT09zSVE2U3ZPLXF2RG5va2xWVmxZVVgtakQwRW9SbExtR3RTN1VLbVpkMmnSAZYBQVVfeXFMTUFxM19pNDNWX3ZFYkgweXNYVkpoV3RlWGdHYVAxWEdqRFZnb1V1MWNvbW5RLWVtLXVwTlVrWnlWTzBZci1CdmpfRHhVRno4T0hFVFlmS000aXhwbml0Q2VGTDNZck1TOC1fWnBNVVhaOEVMYUdXcVktb0pJWjZvRWZHUEpJYnNpVG1JaXBZUUlwejFQVjBR?oc=5"/>
-    <id>https://news.google.com/rss/articles/CBMikAFBVV95cUxOZUlUdm15RGFTc1daM1pma0RpU0QtRWdkSW5BaTA3THFuUWxCVWhVQnlXc3U1bWZVZkpTVDlrbjdzLW5Gd05zUHR6NkxocF9aclVsV3FUc0xJM1FmTlZwWDR0T3BJT09zSVE2U3ZPLXF2RG5va2xWVmxZVVgtakQwRW9SbExtR3RTN1VLbVpkMmnSAZYBQVVfeXFMTUFxM19pNDNWX3ZFYkgweXNYVkpoV3RlWGdHYVAxWEdqRFZnb1V1MWNvbW5RLWVtLXVwTlVrWnlWTzBZci1CdmpfRHhVRno4T0hFVFlmS000aXhwbml0Q2VGTDNZck1TOC1fWnBNVVhaOEVMYUdXcVktb0pJWjZvRWZHUEpJYnNpVG1JaXBZUUlwejFQVjBR?oc=5</id>
-    <updated>2026-12-21T21:05:13Z</updated>
-    <summary>Price: £300; Was: £0; Saving: 100; Best payment: N/A</summary>
-  </entry>
-  <entry>
     <title>Lloyds Bank: Club Lloyds switch — £200</title>
     <link rel="alternate" href="https://www.lloydsbank.com/current-accounts/switch.html"/>
     <id>https://www.lloydsbank.com/current-accounts/switch.html</id>
@@ -77,11 +70,11 @@
     <summary>Price: £100; Was: £0; Saving: 100; Best payment: N/A</summary>
   </entry>
   <entry>
-    <title>Trading212: Deposit £1 — Share bonus up to £100</title>
+    <title>Trading212: Deposit £1 — free share reward, value varies</title>
     <link rel="alternate" href="https://www.trading212.com/"/>
     <id>https://www.trading212.com/</id>
     <updated>2026-12-21T21:05:13Z</updated>
-    <summary>Price: £100; Was: £1; Saving: 99; Best payment: N/A</summary>
+    <summary>Price: Varies; Was: £1; Saving: 99; Best payment: N/A</summary>
   </entry>
   <entry>
     <title>Raisin UK: Save £10k — £100 Bonus</title>
@@ -196,13 +189,6 @@
     <summary>Price: £50; Was: £0; Saving: 100; Best payment: N/A</summary>
   </entry>
   <entry>
-    <title>Virgin Media: Broadband — £50 Cash</title>
-    <link rel="alternate" href="https://www.virginmedia.com/broadband"/>
-    <id>https://www.virginmedia.com/broadband</id>
-    <updated>2026-12-21T21:05:13Z</updated>
-    <summary>Price: £50; Was: £0; Saving: 100; Best payment: N/A</summary>
-  </entry>
-  <entry>
     <title>Talktalk: Broadband — £50 Amazon Voucher</title>
     <link rel="alternate" href="https://www.talktalk.co.uk/"/>
     <id>https://www.talktalk.co.uk/</id>
@@ -215,5 +201,19 @@
     <id>https://www.vodafone.co.uk/</id>
     <updated>2026-12-21T21:05:13Z</updated>
     <summary>Price: Up to £50; Was: £0; Saving: 100; Best payment: N/A</summary>
+  </entry>
+  <entry>
+    <title>Oaknorth Bank: Save £2,000+ — £30 Each</title>
+    <link rel="alternate" href="https://oaknorth.co.uk/personal-savings/refer-a-friend/"/>
+    <id>https://oaknorth.co.uk/personal-savings/refer-a-friend/</id>
+    <updated>2026-12-21T21:05:13Z</updated>
+    <summary>Price: £30; Was: £2000; Saving: 2; Best payment: N/A</summary>
+  </entry>
+  <entry>
+    <title>Starling Bank: Open Account via Referral — £25</title>
+    <link rel="alternate" href="https://www.starlingbank.com/referral/"/>
+    <id>https://www.starlingbank.com/referral/</id>
+    <updated>2026-12-21T21:05:13Z</updated>
+    <summary>Price: £25; Was: £0; Saving: 100; Best payment: N/A</summary>
   </entry>
 </feed>
