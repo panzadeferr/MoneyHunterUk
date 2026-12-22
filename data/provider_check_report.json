@@ -1,11 +1,11 @@
 {
  "_doc": "Report only. Written by scripts/offer_autoupdate.py on each scraper run. Never edits offers.",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "counts": {
-  "matched": 14,
+  "matched": 13,
   "differs": 8,
   "gone": 2,
-  "error": 22
+  "error": 23
  },
  "no_provider_page": [
   "Airtime",
@@ -83,7 +83,7 @@
     100.0,
     150.0,
     400.0,
-    3487536.0
+    3491912.0
    ],
    "verdict": "matched",
    "url": "https://www.cashback.co.uk/"
@@ -424,17 +424,8 @@
   {
    "provider": "Voxi",
    "our_amount": "Up to £20",
-   "page_amounts": [
-    0.0,
-    5.0,
-    10.0,
-    15.0,
-    20.0,
-    30.0,
-    35.0,
-    2000.0
-   ],
-   "verdict": "matched",
+   "page_amounts": [],
+   "verdict": "error",
    "url": "https://www.voxi.co.uk/"
   },
   {
