@@ -3,9 +3,9 @@
  "date": "2026-12-22",
  "counts": {
   "matched": 14,
-  "differs": 8,
+  "differs": 7,
   "gone": 2,
-  "error": 22
+  "error": 23
  },
  "no_provider_page": [
   "Airtime",
@@ -365,11 +365,11 @@
    "our_amount": "Up to £80",
    "page_amounts": [
     1.0,
-    11.0,
     11.9,
     17.0,
     20.5,
     24.0,
+    80.0,
     300.0,
     360.0,
     591.0,
@@ -379,7 +379,7 @@
     982.0,
     1348.0
    ],
-   "verdict": "differs",
+   "verdict": "matched",
    "url": "https://www.three.co.uk/"
   },
   {
@@ -492,13 +492,8 @@
   {
    "provider": "Co-operative Bank",
    "our_amount": "£200",
-   "page_amounts": [
-    12.0,
-    100.0,
-    125.0,
-    200.0
-   ],
-   "verdict": "matched",
+   "page_amounts": [],
+   "verdict": "error",
    "url": "https://www.co-operativebank.co.uk/products/bank-accounts/switch-offer/"
   }
  ]
