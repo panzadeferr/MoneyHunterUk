@@ -1,4 +1,4 @@
-Scrape run: 2026-12-23 19:00:40.411589
+Scrape run: 2026-12-23 22:12:37.607123
 Manual offers: 76
 Supermarket deals: 1
 Reddit deals: 0
