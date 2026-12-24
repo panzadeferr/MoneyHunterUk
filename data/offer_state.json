@@ -548,8 +548,8 @@
    "checked_by": "fetch",
    "status": "check",
    "fca_priority": 0,
-   "hidden": false,
-   "hidden_reason": "",
+   "hidden": true,
+   "hidden_reason": "Source page (Everup referral help article, intercom 8571581) 404 since 23 Dec 2026; everup.com and /referral return 403 to fetch. Referral offer unverifiable by fetch — hidden pending a person's re-check. app.html card unchanged.",
    "notes": "2026-12-12: could not read the Everup referral help page; amount (£5) not re-verified."
   },
   "expedia": {
@@ -1267,14 +1267,14 @@
    "crypto": false,
    "reward_type": "cash",
    "referral_product": "unknown",
-   "conditions": "Both need a Penfold pension and tax-relief eligibility; paid once each has contributed over £25. Terms dated 18 June 2025, no end date; can be ended at any time.",
+   "conditions": "For every friend you refer to Penfold that pays in £25, both you and your friend's account get an additional £25 bonus top-up. No end date shown on Penfold's page; the offer can be changed or ended at any time.",
    "listing_terms": "Pension Refer — £25 Each | See provider page | Sign-up offer listed. The amount and conditions are on the provider's page. Capital at risk.",
    "max_claim": {
-    "amount": "£25 (£20 pension contribution + £5 tax relief)",
-    "source_url": "https://getpenfold.com/refer-a-friend-terms",
-    "date": "2026-11-21"
+    "amount": "£25 bonus each when your friend pays in £25",
+    "source_url": "https://getpenfold.com/refer-a-friend",
+    "date": "2026-12-24"
    },
-   "source_url": "https://getpenfold.com/refer-a-friend-terms",
+   "source_url": "https://getpenfold.com/refer-a-friend",
    "source_is_provider_page": true,
    "last_checked": "2026-11-21",
    "checked_by": "fetch",
@@ -1282,8 +1282,8 @@
    "fca_priority": 1,
    "hidden": false,
    "hidden_reason": "",
-   "notes": "2026-12-12: getpenfold.com/refer-a-friend shows £25 each (pay in £25). Its referral-terms page (18 June 2025) shows £32 + £8 tax relief for a transfer programme. Amount kept at £25; needs a person to confirm.",
-   "conditions_source": "https://getpenfold.com/refer-a-friend-terms"
+   "notes": "2026-12-12: getpenfold.com/refer-a-friend shows £25 each (pay in £25). Its referral-terms page (18 June 2025) shows £32 + £8 tax relief for a transfer programme. Amount kept at £25; needs a person to confirm. 2026-12-24: getpenfold.com/refer-a-friend (200) verified: both referrer and friend get a £25 bonus top-up when the friend pays in £25. Amount wording updated from the old terms-page version (£20 contribution + £5 tax relief); source moved to the live refer-a-friend page.",
+   "conditions_source": "https://getpenfold.com/refer-a-friend"
   },
   "pensionbee": {
    "provider": "Pensionbee",
