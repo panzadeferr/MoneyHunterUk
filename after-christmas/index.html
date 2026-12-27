@@ -71,6 +71,18 @@ td button{background:none;border:1px solid var(--line);color:var(--tm);border-ra
 .tot{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg)}
 .tot b{display:block;font-size:22px;color:var(--t)}
 .tot span{font-size:13px;color:var(--tl)}
+.qchips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.qchips button{background:var(--bg);border:1px solid var(--line);color:var(--tm);border-radius:999px;padding:8px 14px;min-height:40px;font-size:14px;font-family:inherit;cursor:pointer}
+.monster{display:flex;gap:14px;align-items:center}
+.monster svg{flex:none;width:64px;height:64px}
+.bar{height:12px;border-radius:999px;background:var(--bg);border:1px solid var(--line);overflow:hidden;margin:6px 0}
+.bar>i{display:block;height:100%;background:var(--g);width:0}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;list-style:none;padding:0}
+.badges li{font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;border:1px dashed var(--line);color:var(--tl)}
+.badges li.on{border:1px solid var(--g);color:var(--g);background:var(--gl)}
+.pc{margin-top:8px}.pc .btns{margin-top:6px}.pc a{padding:8px 12px;font-size:14px}
+.est{color:var(--t);font-size:14px}
+@media(prefers-reduced-motion:no-preference){.bar>i{transition:width .4s ease}}
 .hidden{display:none!important}
 :focus-visible{outline:2px solid var(--g);outline-offset:2px}
 .disc{font-size:13px;color:var(--tl);margin-top:34px;border-top:1px solid var(--line);padding-top:14px}
@@ -97,6 +109,7 @@ td button{background:none;border:1px solid var(--line);color:var(--tm);border-ra
 <section id="add" aria-labelledby="addh">
 <h2 id="addh">Add an item</h2>
 <form id="f" class="box" autocomplete="off">
+<div class="qchips" id="qchips" role="group" aria-label="Quick add"><button type="button" data-q="Gift card">Gift card</button><button type="button" data-q="Clothes">Clothes</button><button type="button" data-q="Gadget">Gadget</button><button type="button" data-q="Toy">Toy</button><button type="button" data-q="Book">Book</button><button type="button" data-q="Other">Other</button></div>
 <div class="row"><label for="name">What is it?</label><input type="text" id="name" maxlength="60" required></div>
 <div class="row"><label for="choice">What will you do?</label>
 <select id="choice"><option>Keep</option><option>Sell</option><option>Swap</option><option>Donate</option><option>Return</option></select></div>
@@ -104,6 +117,8 @@ td button{background:none;border:1px solid var(--line);color:var(--tm);border-ra
 <div class="row"><label for="where">Where?</label>
 <select id="where"><option>Vinted</option><option>eBay</option><option>Gift card buyer</option><option>Other</option></select></div>
 <div class="row"><label for="ask">Asking price (£)</label><input type="number" id="ask" min="0" max="99999" step="0.01" inputmode="decimal"></div>
+<div class="row"><label for="fees">Fees you expect to pay (£, optional)</label><input type="number" id="fees" min="0" max="99999" step="0.01" inputmode="decimal"></div>
+<div class="row"><label for="post">Postage you will pay (£, optional)</label><input type="number" id="post" min="0" max="99999" step="0.01" inputmode="decimal"><span class="small">Type your own figures. Check the site's own fees page.</span></div>
 <div class="row chk"><input type="checkbox" id="sold"><label for="sold">Sold</label></div>
 <div id="soldrows" class="hidden">
 <div class="row"><label for="final">Final price (£)</label><input type="number" id="final" min="0" max="99999" step="0.01" inputmode="decimal"></div>
@@ -118,6 +133,9 @@ td button{background:none;border:1px solid var(--line);color:var(--tm);border-ra
 <section aria-labelledby="listh">
 <h2 id="listh">My list and totals</h2>
 <p id="empty" class="box">Nothing here yet. Start with that jumper.</p>
+<div id="monster" class="box hidden"><div class="monster"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><ellipse cx="32" cy="36" rx="24" ry="22" fill="#1fe887"/><circle cx="23" cy="30" r="7" fill="#fff"/><circle cx="41" cy="30" r="7" fill="#fff"/><circle cx="24" cy="31" r="3" fill="#080b10"/><circle cx="40" cy="31" r="3" fill="#080b10"/><path id="mouth" d="M22 46 Q32 54 42 46" stroke="#080b10" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M14 18 L20 8 L26 16 M50 18 L44 8 L38 16" stroke="#1fe887" stroke-width="4" fill="none" stroke-linecap="round"/></svg><div style="flex:1"><p style="color:var(--t);margin-bottom:0"><b>Clutter Monster</b> <span id="mtext" class="small"></span></p><div class="bar" role="progressbar" aria-label="Items decided" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="mbar"><i id="mfill"></i></div></div></div>
+<ul class="badges" id="badges" aria-label="Badges"><li id="b1">First item</li><li id="b2">5 items decided</li><li id="b3">First item sold</li><li id="b4">All items decided</li></ul>
+<p class="small" style="margin-top:8px">Counts only. Nothing here is money. A Keep item counts as decided.</p></div>
 <div id="next" class="next hidden" role="status"></div>
 <div id="listwrap" class="hidden"><div id="rows"></div></div>
 <div class="totals" aria-live="polite">
@@ -165,7 +183,8 @@ td button{background:none;border:1px solid var(--line);color:var(--tm);border-ra
 <details class="box offer"><summary><span class="st">More apps we use</span><span class="ad">Ad</span></summary><div class="body"><p><span class="ad">Ad</span>More apps we use. These are referral links and we may earn a commission. Terms apply.</p>
 <div class="btns"><a class="btn alt" data-ref="1" href="https://get.cheddar.me/app/FVESBGB" rel="sponsored nofollow noopener" target="_blank">Cheddar (Ad)</a><a class="btn alt" data-ref="1" href="https://everup.onelink.me/9lgD/63eer6au" rel="sponsored nofollow noopener" target="_blank">Everup (Ad)</a><a class="btn alt" data-ref="1" href="https://www.jamdoughnut.com/" rel="sponsored nofollow noopener" target="_blank">Jam Doughnut (Ad) · code 8TGF</a></div></div></details>
 <details class="box offer" id="lloyds" data-until="2027-01-08"><summary><span class="st">Bank switch: Lloyds</span></summary><div class="body">
-<p>No referral link. Lloyds offers £200 when you switch to a new Club Lloyds, Club Lloyds Silver, Club Lloyds Platinum or Lloyds Premier account with the Current Account Switch Service. The switch must include at least 3 active direct debits from your old account. Direct debits set up after the switch starts, standing orders and recurring card payments do not count. Lloyds says it pays within 14 working days of your switch starting. You cannot take part if you have had a switching offer from Lloyds, Halifax or Bank of Scotland since 1 January 2023. Monthly account fees can apply, and Lloyds can withdraw the offer without notice. Start your switch by 8 January 2027. Checked 11 December 2026 on Lloyds' switch page.</p>
+<p class="small" id="lcount" style="color:var(--warn)"></p>
+<p>No referral link. Lloyds offers £200 when you switch to a new Club Lloyds, Club Lloyds Silver, Club Lloyds Platinum or Lloyds Premier account with the Current Account Switch Service. The switch must include at least 3 active direct debits from your old account. Direct debits set up after the switch starts, standing orders and recurring card payments do not count. Lloyds says it pays within 14 working days of your switch starting. You cannot take part if you have had a switching offer from Lloyds, Halifax or Bank of Scotland since 1 January 2023. Monthly account fees can apply, and Lloyds can withdraw the offer without notice. Start your switch by 8 January 2027. Checked 27 December 2026 on Lloyds' switch page.</p>
 <div class="btns"><a class="btn alt" href="https://www.lloydsbank.com/current-accounts/switch.html" rel="nofollow noopener" target="_blank">Lloyds switch page</a></div></div></details>
 </section>
 
@@ -174,6 +193,10 @@ td button{background:none;border:1px solid var(--line);color:var(--tm);border-ra
 <div class="box"><p><strong>Curious about investing? <a href="/guides/investing-first-steps/">Read our beginner guide.</a></strong> The value of investments can go down as well as up, and you could get back less than you put in. General information, not financial advice.</p></div>
 </section>
 </div>
+
+<section aria-labelledby="mdh"><h2 id="mdh">The Money Drop</h2>
+<div class="box"><p>A regular email with UK money offers and guides, with the conditions shown. Double opt-in, and you can unsubscribe any time. See our <a href="/privacy.html">privacy policy</a>.</p>
+<div class="btns"><a class="btn alt" id="mdlink" href="/newsletter.html">Get the Money Drop</a></div></div></section>
 
 <h2>Tax</h2>
 <p>Selling unwanted personal belongings does not usually need reporting to HMRC. Buying or making things to sell is different.</p>
@@ -208,7 +231,7 @@ function fix(it){
   it=it&&typeof it==='object'?it:{};
   var c=CHOICES.indexOf(it.choice)>-1?it.choice:'Keep',n=(STEPS[c]||[]).length,old=Array.isArray(it.steps)?it.steps:[],steps=[];
   for(var k=0;k<n;k++)steps.push(!!old[k]);
-  return {name:String(it.name||'').slice(0,60),choice:c,where:String(it.where||'').slice(0,20),ask:it.ask||'',sold:!!it.sold,final:it.final||'',paid:it.paid==='voucher'?'voucher':'cash',act:/^\d{4}-\d{2}-\d{2}$/.test(it.act||'')?it.act:'',steps:steps};
+  return {name:String(it.name||'').slice(0,60),choice:c,where:String(it.where||'').slice(0,20),ask:it.ask||'',sold:!!it.sold,final:it.final||'',paid:it.paid==='voucher'?'voucher':'cash',act:/^\d{4}-\d{2}-\d{2}$/.test(it.act||'')?it.act:'',fees:it.fees||'',post:it.post||'',steps:steps};
 }
 function load(){try{var r=localStorage.getItem(KEY);if(r){var o=JSON.parse(r);if(o&&Array.isArray(o.items))st={items:o.items.slice(0,200).map(fix),yearly:o.yearly||'',biz:!!o.biz}}}catch(e){}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
@@ -220,6 +243,17 @@ function days(ds){return Math.round(dayNum(ds)-dayNum(d))}
 function nice(ds){var o={day:'numeric',month:'short',timeZone:'UTC'};if(ds.slice(0,4)!==d.slice(0,4))o.year='numeric';try{return new Date(ds+'T00:00:00Z').toLocaleDateString('en-GB',o)}catch(e){return ds}}
 function inDays(n){return n<0?'date passed':n===0?'today':n===1?'1 day':n+' days'}
 function done(it){var s=STEPS[it.choice]||[];if(!s.length)return false;for(var k=0;k<s.length;k++){if(!(it.choice==='Sell'&&k===2?it.sold:it.steps[k]))return false}return true}
+function decided(it){return it.choice==='Keep'||done(it)}
+function enc(t){return encodeURIComponent(t).replace(/%20/g,'+')}
+function pcLinks(it){
+  var wrap=el('div','pc');wrap.appendChild(el('p','small','Quick price check'));
+  var b=el('div','btns');
+  [['ebay','eBay sold items','https://www.ebay.co.uk/sch/i.html?_nkw='+enc(it.name)+'&LH_Sold=1&LH_Complete=1'],['vinted','Vinted','https://www.vinted.co.uk/catalog?search_text='+enc(it.name)],['lens','Google Lens','https://lens.google.com/']].forEach(function(x){
+    var a=el('a','btn alt',x[1]);a.href=x[2];a.target='_blank';a.rel='nofollow noopener';a.setAttribute('data-pc',x[0]);b.appendChild(a);
+  });
+  wrap.appendChild(b);wrap.appendChild(el('p','small',"Other people's prices, not a valuation. Check condition and fees."));
+  return wrap;
+}
 function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e}
 function render(){
   var rows=$('rows');rows.textContent='';
@@ -245,7 +279,9 @@ function render(){
     if(it.choice==='Sell'){
       var line=it.sold?'Sold'+(num(it.final)?' '+money(num(it.final)):'')+(it.paid==='voucher'?' (voucher or credit)':''):(num(it.ask)?'Asking '+money(num(it.ask))+'. Not money yet.':'Not sold yet.');
       card.appendChild(el('p','small',line));
+      if(!it.sold&&num(it.ask)){var keep=num(it.ask)-num(it.fees)-num(it.post);card.appendChild(el('p','est','What would I keep? '+(keep<0?'-':'')+money(Math.abs(keep))+' (asking '+money(num(it.ask))+' minus your fees and postage). Your own estimate, not money you have.'))}
     }
+    card.appendChild(pcLinks(it));
     var sl=STEPS[it.choice];
     if(sl){
       var ul=el('ul','steps');ul.setAttribute('aria-label','Checklist for '+it.name);
@@ -264,6 +300,11 @@ function render(){
     a.appendChild(e);a.appendChild(x);card.appendChild(a);
     rows.appendChild(card);
   });
+  var nd=0,anySold=false;st.items.forEach(function(it){if(decided(it))nd++;if(it.choice==='Sell'&&it.sold)anySold=true});
+  var tot=st.items.length,pct=tot?Math.round(nd/tot*100):0;
+  $('monster').classList.toggle('hidden',!tot);
+  $('mtext').textContent=nd+' of '+tot+' decided';$('mfill').style.width=pct+'%';$('mbar').setAttribute('aria-valuenow',pct);
+  $('b1').classList.toggle('on',tot>=1);$('b2').classList.toggle('on',nd>=5);$('b3').classList.toggle('on',anySold);$('b4').classList.toggle('on',tot>0&&nd===tot);
   var nb=$('next');nb.textContent='';
   if(nextIt){
     var p1=el('p','');var b1=document.createElement('b');b1.textContent='Next deadline: ';p1.appendChild(b1);
@@ -284,7 +325,7 @@ function tick(i,k,on){
     if(on){startEdit(i);$('sold').checked=true;syncForm();$('final').focus();$('msg').textContent='Add the final price, then tap Save item.';return}
     it.sold=false;
   }else it.steps[k]=on;
-  save();render();
+  save();render();if(on)window.mhTrack('ac-checklist-tick',{choice:it.choice});
 }
 function syncForm(){
   var sell=$('choice').value==='Sell';
@@ -294,7 +335,7 @@ function syncForm(){
 function startEdit(i){
   var it=st.items[i];editing=i;
   $('name').value=it.name;$('choice').value=it.choice;$('where').value=it.where||'Vinted';
-  $('act').value=it.act||'';$('ask').value=it.ask||'';$('sold').checked=!!it.sold;$('final').value=it.final||'';$('paid').value=it.paid||'cash';
+  $('act').value=it.act||'';$('ask').value=it.ask||'';$('fees').value=it.fees||'';$('post').value=it.post||'';$('sold').checked=!!it.sold;$('final').value=it.final||'';$('paid').value=it.paid||'cash';
   $('addbtn').textContent='Save item';syncForm();
   $('add').scrollIntoView();$('name').focus();
 }
@@ -303,7 +344,7 @@ $('f').onsubmit=function(ev){
   ev.preventDefault();
   var name=$('name').value.trim().slice(0,60);if(!name)return;
   var sell=$('choice').value==='Sell';
-  var it={name:name,choice:$('choice').value,where:sell?$('where').value:'',ask:sell?$('ask').value:'',sold:sell&&$('sold').checked,final:'',paid:'cash',act:$('act').value,steps:[]};
+  var it={name:name,choice:$('choice').value,where:sell?$('where').value:'',ask:sell?$('ask').value:'',fees:sell?$('fees').value:'',post:sell?$('post').value:'',sold:sell&&$('sold').checked,final:'',paid:'cash',act:$('act').value,steps:[]};
   var prev=editing>=0?st.items[editing]:null;if(prev&&prev.choice===it.choice)it.steps=prev.steps.slice();
   it=fix(it);
   if(it.sold){it.final=$('final').value;it.paid=$('paid').value}
@@ -311,7 +352,7 @@ $('f').onsubmit=function(ev){
   if(isNew){if(st.items.length>=200){$('msg').textContent='List is full (200 items).';return}st.items.push(it)}else{st.items[editing]=it}
   editing=-1;save();render();
   $('f').reset();$('addbtn').textContent='Add item';syncForm();
-  if(isNew)window.mhTrack('ac_item_added',{choice:it.choice});
+  if(isNew){window.mhTrack('ac_item_added',{choice:it.choice});window.mhTrack('ac-item-add',{choice:it.choice})}
   $('msg').textContent='Saved on this device.';
 };
 $('yearly').oninput=function(){st.yearly=$('yearly').value;save()};
@@ -320,7 +361,7 @@ $('share').onclick=function(){
   var n=st.items.length;
   var text='I made '+n+(n===1?' decision':' decisions')+' in the After-Christmas Dilemma. Keep it, sell it or swap it?';
   var url='https://moneyhunters.co.uk/after-christmas/?utm_source=share&utm_medium=social&utm_campaign=after-christmas';
-  window.mhTrack('ac_share',{});
+  window.mhTrack('ac_share',{});window.mhTrack('ac-share',{});
   if(navigator.share){navigator.share({title:'The After-Christmas Dilemma',text:text,url:url}).catch(function(){})}
   else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text+' '+url).then(function(){$('msg').textContent='Copied. It has no money or item names in it.'},function(){$('msg').textContent=text+' '+url})}
   else{$('msg').textContent=text+' '+url}
@@ -333,12 +374,17 @@ $('del').onclick=function(){
   $('del').textContent='Delete my list';$('msg').textContent='Your list is deleted from this device.';render();
 };
 document.addEventListener('click',function(e){
+  var pcl=e.target&&e.target.closest?e.target.closest('a[data-pc]'):null;
+  if(pcl){window.mhTrack('ac-price-check',{site:pcl.getAttribute('data-pc')});return}
+  var nl=e.target&&e.target.closest?e.target.closest('#mdlink'):null;if(nl){window.mhTrack('ac-newsletter-click',{})}
   var a=e.target&&e.target.closest?e.target.closest('a[href^="http"]'):null;if(!a)return;
   var href=a.getAttribute('href')||'';if(href.indexOf('moneyhunters.co.uk')!==-1)return;
   window.mhTrack('outbound_click',{url:href.slice(0,200),page:location.pathname});
   var card=a.closest('.box');var h=card&&card.querySelector('h3');
   window.mhTrack('offer-click',{offer:(h?h.textContent:href).trim().slice(0,60),page:location.pathname,referral:/sponsored/.test(a.rel||'')});
 });
+var qc=$('qchips');if(qc)qc.onclick=function(e){var b=e.target.closest?e.target.closest('button[data-q]'):null;if(!b)return;var v=b.getAttribute('data-q');$('name').value=v==='Other'?'':v;$('name').focus()};
+var lc=$('lcount');if(lc){var n=days('2027-01-08');lc.textContent=n<0?'':n===0?'Last day to start your switch: today.':'Offer ends 8 January 2027: '+(n===1?'1 day left.':n+' days left.')}
 load();syncForm();render();
 })();
 </script>
