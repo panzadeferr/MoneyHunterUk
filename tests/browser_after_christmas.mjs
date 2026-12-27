@@ -133,4 +133,36 @@ ok('bad stored values are cleaned', !(await p.textContent('#rows')).includes('so
 await p.fill('#name', 'A'.repeat(60)); await p.click('#addbtn');
 ok('long name fits at 360px', await p.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth));
 ok('Phase 1 text has no forbidden words', !/free money|guaranteed|risk-free|easy money|\bfree\b/i.test((await p.textContent('#next')) + (await p.textContent('#rows'))));
+// Phase 2: what would I keep, price check, Clutter Monster, chips, Lloyds countdown, Money Drop, tracking
+p = await open('?mh_date=2026-12-27', 360);
+ok('Lloyds countdown shows days left', /Offer ends 8 January 2027: 12 days left\./.test(await p.textContent('#lcount')), await p.textContent('#lcount'));
+p = await open('?mh_date=2027-01-08', 360);
+ok('Lloyds countdown last day', /Last day to start your switch: today/.test(await p.textContent('#lcount')));
+p = await open('?mh_date=2026-12-27', 360);
+ok('monster hidden with empty list', !(await p.isVisible('#monster')));
+await p.click('#qchips button[data-q="Gadget"]');
+ok('quick chip fills the name', await p.inputValue('#name') === 'Gadget');
+await p.fill('#name', 'Red jumper & co'); await p.selectOption('#choice', 'Sell'); await p.fill('#ask', '20'); await p.fill('#fees', '2'); await p.fill('#post', '3.5'); await p.click('#addbtn');
+ok('what would I keep = ask minus fees and postage, labelled estimate', /What would I keep\? £14\.50/.test(await p.textContent('#rows')) && /Your own estimate, not money you have\./.test(await p.textContent('#rows')), await p.textContent('#rows'));
+const pc = await p.$$eval('#rows a[data-pc]', as => as.map(a => a.getAttribute('data-pc') + ' ' + a.href + ' ' + a.rel + ' ' + a.target));
+ok('3 price-check links, new tab, no referral', pc.length === 3 && pc.every(x => /nofollow/.test(x) && /_blank/.test(x)) && !pc.some(x => /sponsored|ref|invite/.test(x)), pc.join(' | '));
+ok('eBay link is sold items with the name encoded', pc.some(x => x.includes('https://www.ebay.co.uk/sch/i.html?_nkw=Red+jumper+%26+co&LH_Sold=1&LH_Complete=1')), pc.join(' | '));
+ok('Vinted link has the name', pc.some(x => x.includes('https://www.vinted.co.uk/catalog?search_text=Red+jumper+%26+co')));
+ok('Lens link is Google Lens, no name', pc.some(x => x.startsWith('lens https://lens.google.com/')));
+ok('price-check wording', /Other people's prices, not a valuation\. Check condition and fees\./.test(await p.textContent('#rows')));
+ok('monster shows 0 of 1', await p.isVisible('#monster') && /0 of 1 decided/.test(await p.textContent('#mtext')) && await p.evaluate(() => document.getElementById('b1').classList.contains('on')));
+await p.fill('#name', 'Scarf'); await p.selectOption('#choice', 'Keep'); await p.click('#addbtn');
+ok('Keep counts as decided: 1 of 2, bar 50%', /1 of 2 decided/.test(await p.textContent('#mtext')) && await p.getAttribute('#mbar', 'aria-valuenow') === '50');
+await p.check('#rows .item:has(button[aria-label="Edit Red jumper & co"]) input[data-step="0"]');
+const mt = await p.textContent('#monster'); ok('monster text has no money', !/£/.test(mt), mt);
+ok('Money Drop box links to the newsletter page and privacy', (await p.getAttribute('#mdlink', 'href')) === '/newsletter.html' && /unsubscribe/i.test(await p.textContent('#mdh + .box')) && await p.$('#mdh + .box a[href="/privacy.html"]') !== null);
+// tracking: price-check sends only the site, never the item name
+const events = []; await p.evaluate(() => { window.__ev = []; window.mhTrack = (n, d) => window.__ev.push(n + ' ' + JSON.stringify(d || {})); });
+await p.evaluate(() => document.querySelectorAll('a[data-pc]').forEach(a => a.addEventListener('click', e => e.preventDefault())));
+await p.click('#rows a[data-pc="ebay"]');
+const ev = await p.evaluate(() => window.__ev);
+ok('price-check event has the site and no item name', ev.length === 1 && ev[0] === 'ac-price-check {"site":"ebay"}', ev.join(' | '));
+ok('no horizontal scroll at 360px (phase 2)', await p.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth));
+ok('phase 2 text has no forbidden words', !/free money|guaranteed|risk-free|easy money|worth/i.test((await p.textContent('#rows')) + (await p.textContent('#monster'))));
+ok('no page errors (phase 2)', p.errs.length === 0, p.errs.join('|'));
 console.log(out.join('\n')); await b.close(); process.exit(out.some(l => l.startsWith('FAIL')) ? 1 : 0);
