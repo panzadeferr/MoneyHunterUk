@@ -261,7 +261,10 @@ a.gl.hot{background:rgba(255,201,74,.12)}
 <script>
 "use strict";
 const SITE="https://moneyhunters.co.uk";
-const guideURL=(id,qid)=>`${SITE}/app.html?guide=${id}&src=coinsworth${qid?`&q=${encodeURIComponent(qid)}`:""}`;
+const G_SLUG_FIX={"pb-inv-first-steps":"investing-first-steps","pb-scam-phishing":"phishing-texts-and-emails"};
+const G_SLUG_SKIP={"pb-adv-council-tax-card":1};
+const gslug=id=>{if(G_SLUG_SKIP[id])return null;if(G_SLUG_FIX[id])return G_SLUG_FIX[id];const g=GUIDES[id];return g?String(g.t||"").toLowerCase().replace(/\u00a3/g,"").replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,""):null};
+const guideURL=(id,qid)=>{const s=gslug(id);return s?`${SITE}/guides/${s}/?src=coinsworth${qid?`&q=${encodeURIComponent(qid)}`:""}`:`${SITE}/app.html?guide=${id}&src=coinsworth${qid?`&q=${encodeURIComponent(qid)}`:""}`};
 const $=id=>document.getElementById(id);
 const TS=16,VW=15,VH=13;
 const rnd=n=>Math.random()*n|0;
