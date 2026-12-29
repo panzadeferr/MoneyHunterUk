@@ -3829,15 +3829,15 @@ body.light #gameReturn{color:#fff}
 
         <!-- Weekly email -->
         <div class="email-capture card">
-          <h3>📬 Weekly deals to your inbox</h3>
-          <p>Get the best bank switches, cashback stacks and new offers every week. Free, no spam.</p>
+          <h3>📬 Be the first to hear about new offers</h3>
+          <p>New offers and app news from Money Hunters UK, sent by email. Free, no spam.</p>
           <div class="email-form" id="emailForm">
             <input class="email-input" type="email" id="emailInput" placeholder="your@email.com" autocomplete="email">
-            <button class="email-submit" onclick="submitEmail()">Get Weekly Deals →</button>
+            <button class="email-submit" onclick="submitEmail()">Get updates →</button>
           </div>
           <label id="emailConsentRow" style="display:flex;gap:8px;align-items:flex-start;margin-top:10px;font-size:12px;line-height:1.4;opacity:.85;cursor:pointer">
             <input type="checkbox" id="emailConsent" style="margin-top:2px;flex-shrink:0">
-            <span>Yes, send me the Money Hunters weekly deals email. You'll confirm on our email provider's (Brevo) page and by email. Unsubscribe any time. <a href="/privacy.html" style="color:inherit;text-decoration:underline">Privacy policy</a></span>
+            <span>Yes, email me new offers and app news from Money Hunters UK. You'll confirm on our email provider's (Brevo) page and by email. Unsubscribe any time. <a href="/privacy.html" style="color:inherit;text-decoration:underline">Privacy policy</a></span>
           </label>
           <div class="email-done" id="emailDone">✓ Nearly there: finish on the signup page that opened, then confirm by email.</div>
         </div>
@@ -6039,7 +6039,7 @@ body.light #gameReturn{color:#fff}
       }
       const consent = document.getElementById('emailConsent');
       if (consent && !consent.checked) {
-        toast('Tick the box to confirm you want the weekly email');
+        toast('Tick the box to confirm you want the emails');
         return;
       }
 
