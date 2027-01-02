@@ -2,7 +2,7 @@
  "_doc": "Report only. Written by scripts/offer_autoupdate.py on each scraper run. Never edits offers.",
  "date": "2027-01-02",
  "counts": {
-  "matched": 15,
+  "matched": 18,
   "differs": 8,
   "gone": 0,
   "error": 23
@@ -180,6 +180,16 @@
    "url": "https://www.expedia.co.uk/"
   },
   {
+   "provider": "first direct",
+   "our_amount": "£200",
+   "page_amounts": [
+    200.0,
+    1000.0
+   ],
+   "verdict": "matched",
+   "url": "https://www.firstdirect.com/banking/switching-bank-accounts/"
+  },
+  {
    "provider": "Giffgaff",
    "our_amount": "£5",
    "page_amounts": [
@@ -293,6 +303,20 @@
    ],
    "verdict": "matched",
    "url": "https://www.natwest.com/current-accounts.html"
+  },
+  {
+   "provider": "NatWest Premier",
+   "our_amount": "£500",
+   "page_amounts": [
+    2.0,
+    4.5,
+    9.0,
+    100.0,
+    500.0,
+    15000.0
+   ],
+   "verdict": "matched",
+   "url": "https://www.natwest.com/premier-banking/current-accounts/switch-your-banking-to-natwest-premier.html"
   },
   {
    "provider": "Remitly",
@@ -500,6 +524,16 @@
    ],
    "verdict": "matched",
    "url": "https://www.co-operativebank.co.uk/products/bank-accounts/switch-offer/"
+  },
+  {
+   "provider": "Bank of Ireland UK",
+   "our_amount": "£200",
+   "page_amounts": [
+    200.0,
+    1500.0
+   ],
+   "verdict": "matched",
+   "url": "https://www.bankofirelanduk.com/current-accounts/"
   }
  ]
 }

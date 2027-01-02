@@ -1,5 +1,5 @@
-Scrape run: 2027-01-02 06:19:31.849499
-Manual offers: 76
+Scrape run: 2027-01-02 08:14:51.819032
+Manual offers: 79
 Supermarket deals: 1
 Reddit deals: 0
 Google News deals: 0
@@ -8,5 +8,5 @@ Megalist deals: 0
 Scrimpr deals: 0
 Cleaned scraped: 0
 Unique scraped: 0
-Total written: 76
+Total written: 79
 Data quality: 0/0 deals passed validation
