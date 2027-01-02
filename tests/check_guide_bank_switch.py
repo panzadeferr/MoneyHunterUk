@@ -14,8 +14,8 @@ PAGE = ROOT / "guides/bank-switch-bonuses-the-rules/index.html"
 STATE = ROOT / "data/offer_state.json"
 REF = date(2026, 12, 7)
 
-TITLE = "Bank switch bonuses UK: the rules (2026) | Money Hunters UK"
-DESC = "The rules behind UK bank switch bonuses: pay-in minimums, active Direct Debits, eligibility windows, clawbacks and the current offers, checked and dated."
+TITLE = "UK bank switch bonus rules January 2027 | Money Hunters UK"
+DESC = "UK bank switch bonus rules for January 2027: pay-in minimums, active Direct Debits, eligibility windows, clawbacks and current offers, checked and dated."
 LAST_REVIEWED = "Last reviewed 7 December 2026"
 DATE_MODIFIED = "2026-12-07"
 STALE_ROWS = {"Barclays", "Santander", "HSBC", "first direct", "NatWest", "Royal Bank of Scotland", "Nationwide FlexDirect"}
@@ -32,7 +32,7 @@ def main():
     title = re.search(r"<title>(.*?)</title>", s).group(1)
     check("title", title == TITLE, f"got {title!r}")
     check("title length", 50 <= len(title) <= 60, f"{len(title)} chars")
-    check("title has year", "2026" in title)
+    check("title has year", "2027" in title)
 
     desc = re.search(r'<meta name="description" content="([^"]*)"', s).group(1)
     check("description length", 150 <= len(desc) <= 160, f"{len(desc)} chars")
@@ -46,11 +46,11 @@ def main():
     article = next(json.loads(b) for b in ld_blocks if '"@type": "Article"' in b)
     faq = next(json.loads(b) for b in ld_blocks if '"@type": "FAQPage"' in b)
     check("Article dateModified", article.get("dateModified") == DATE_MODIFIED, article.get("dateModified"))
-    check("Article headline", article.get("headline", "").startswith("Bank switch bonuses UK"), article.get("headline"))
+    check("Article headline", article.get("headline", "").startswith("UK bank switch bonus rules"), article.get("headline"))
     check("Article description", article.get("description") == DESC)
 
     check("Last reviewed line", LAST_REVIEWED in s)
-    check("H1 has year", f"<h1>Bank switch bonuses UK: the rules (2026)</h1>" in s)
+    check("H1 has year", f"<h1>UK bank switch bonus rules January 2027</h1>" in s)
     check("one H1", s.count("<h1>") == 1)
 
     # table: official links must come from offer_state.json source_url, RBS unlinked

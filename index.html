@@ -6,15 +6,15 @@
 <meta charset="UTF-8">
   <meta name="impact-site-verification" value="03e22ca2-bc2c-46e3-8fcb-7f404a20e9bb">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>UK Bank Switch Bonuses &amp; Cashback Offers | Money Hunters UK</title>
-<meta name="description" content="Track UK bank switch bonuses, cashback and share-bonus offers with conditions and the date last checked. Referral links: we may earn a commission.">
+<title>UK Money Guides &amp; Bank Switch Offers | Money Hunters UK</title>
+<meta name="description" content="UK money guides and bank switch offers, with conditions and the date each offer was last checked. Independent, not financial advice.">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://moneyhunters.co.uk/#org","name":"Money Hunters UK","url":"https://moneyhunters.co.uk/","email":"hello@moneyhunters.co.uk","sameAs":["https://t.me/MoneyHunterUK"]},{"@type":"WebSite","@id":"https://moneyhunters.co.uk/#site","url":"https://moneyhunters.co.uk/","name":"Money Hunters UK","publisher":{"@id":"https://moneyhunters.co.uk/#org"},"inLanguage":"en-GB"}]}</script>
 <meta name="theme-color" content="#080b10">
 <link rel="canonical" href="https://moneyhunters.co.uk/">
     <link rel="alternate" type="application/atom+xml" title="Money Hunters UK: latest deals" href="https://moneyhunters.co.uk/feed.xml">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Money Hunters UK: track UK bank switch, cashback and referral offers">
-<meta property="og:description" content="Free tracker with the date each offer was last checked. Referral links, we may earn a commission.">
+<meta property="og:title" content="UK Money Guides &amp; Bank Switch Offers | Money Hunters UK">
+<meta property="og:description" content="UK money guides and bank switch offers, with conditions and the date each offer was last checked.">
 <meta property="og:url" content="https://moneyhunters.co.uk/">
 <meta property="og:image" content="https://moneyhunters.co.uk/icon-512.png">
 <meta name="twitter:card" content="summary">
@@ -109,6 +109,39 @@ nav {
   font-family: var(--fb);
 }
 .nav-cta:hover { background: var(--g2); transform: scale(1.03); }
+.nav-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--line2);
+  border-radius: 10px;
+  background: var(--bg2);
+  color: var(--t);
+  cursor: pointer;
+}
+.nav-toggle span,
+.nav-toggle span::before,
+.nav-toggle span::after {
+  display: block;
+  width: 16px;
+  height: 2px;
+  background: currentColor;
+  border-radius: 2px;
+  position: relative;
+}
+.nav-toggle span::before,
+.nav-toggle span::after {
+  content: '';
+  position: absolute;
+  left: 0;
+}
+.nav-toggle span::before { top: -5px; }
+.nav-toggle span::after { top: 5px; }
+.nav-drawer {
+  display: none;
+}
 
 /* ── HERO ── */
 .hero {
@@ -680,6 +713,32 @@ footer {
   .signup-perks { grid-template-columns: 1fr; }
   .hero-stats { gap: 20px; }
   .nav-link { display: none; }
+  .nav-toggle { display: inline-flex; }
+  .nav-drawer {
+    display: none;
+    position: fixed;
+    top: 60px;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    padding: 12px 16px 18px;
+    background: rgba(8,11,16,.97);
+    border-bottom: 1px solid var(--line);
+    flex-direction: column;
+    gap: 4px;
+  }
+  .nav-drawer.open { display: flex; }
+  .nav-drawer a {
+    display: block;
+    padding: 12px 10px;
+    color: var(--t);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 10px;
+  }
+  .nav-drawer a:hover,
+  .nav-drawer a:focus { background: var(--bg3); color: var(--g); }
   .how-step { flex-direction: column; }
 }
 
@@ -727,6 +786,7 @@ footer {
 .tryq .ex{display:none;font-size:13px;color:var(--muted);line-height:1.55;margin-top:6px}
 .tryq .ex.show{display:block}
 </style>
+<link rel="stylesheet" href="/site-chrome.css">
 </head>
 <body>
 
@@ -740,8 +800,19 @@ footer {
     <a class="nav-link" href="/scam-spotter/">Scam Spotter</a>
     <a class="nav-link" href="mailto:hello@moneyhunters.co.uk">Contact</a>
     <a class="nav-cta" href="/app.html">Open the app</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navDrawer" aria-label="Open menu"><span></span></button>
   </div>
 </nav>
+<div class="nav-drawer" id="navDrawer" hidden>
+  <a href="/offers.html">Offers</a>
+  <a href="/bank-switch.html">Bank switches</a>
+  <a href="/guides/">Guides</a>
+  <a href="/about.html">About</a>
+  <a href="mailto:hello@moneyhunters.co.uk">Contact</a>
+  <a href="#how">How it works</a>
+  <a href="/play/">Play</a>
+  <a href="/scam-spotter/">Scam Spotter</a>
+</div>
 
 <!-- HERO -->
 <section class="hero">
@@ -1125,41 +1196,6 @@ window.mhRenderPartnerSlots=function(placement,containerId){
 </section>
 
 <!-- FOOTER -->
-<footer>
-  <div class="footer-inner">
-    <div class="footer-brand">Money<span>Hunters</span></div>
-    <div style="font-size:12px;color:var(--muted);margin-top:6px">
-      <a href="mailto:hello@moneyhunters.co.uk" style="color:var(--muted);text-decoration:none">hello&#64;moneyhunters.co.uk</a>
-    </div>
-    <div style="font-size:12px;color:var(--muted);margin-top:4px">moneyhunters.co.uk</div>
-    <div class="footer-links">
-      <a class="footer-link" href="/app.html">App</a>
-      <a class="footer-link" href="/guides/">Guides</a>
-      <a class="footer-link" href="/guides/isas/">ISA guide</a>
-      <a class="footer-link" href="/after-christmas/">After-Christmas list</a>
-      <a class="footer-link" href="/play/">Game</a>
-      <a class="footer-link" href="/guides/job-scams-and-money-mules/">Job scams guide</a>
-      <a class="footer-link" href="https://www.reddit.com/r/ReferralHunterUK/" target="_blank">Reddit</a>
-      <a class="footer-link" href="https://t.me/MoneyHunterUK" target="_blank">Telegram</a>
-      <a class="footer-link" href="https://ko-fi.com/moneyhunteruk" target="_blank">Support Money Hunters</a>
-      <a class="footer-link" href="/newsletter.html">Money Drop</a>
-      <a class="footer-link" href="/bank-switch.html">Bank switches</a>
-      <a class="footer-link" href="/how-we-check-offers.html">How we check offers</a>
-      <a class="footer-link" href="/how-we-make-money.html">How we make money</a>
-      <a class="footer-link" href="mailto:hello@moneyhunters.co.uk?subject=Wrong%20offer">Report a wrong offer</a>
-      <a class="footer-link" href="/about.html">About</a>
-      <a class="footer-link" href="/privacy.html">Privacy</a>
-      <a class="footer-link" href="mailto:hello@moneyhunters.co.uk">Contact</a>
-    </div>
-  </div>
-  <div class="footer-legal">
-    <strong>Ad.</strong> Some links are referral links. If you join through one, we may be paid. <a href="/how-we-make-money.html" style="color:inherit">How we make money</a>.
-    Money Hunters UK is an independent, UK-based information site. Nothing here is financial advice. We are not authorised or regulated by the Financial Conduct Authority.
-    Offers change: check the provider's terms before you apply. If an offer involves investing, your capital is at risk.
-    &copy; 2026 Money Hunters UK. Not affiliated with any banks or services listed.
-  </div>
-<p style="text-align:center;font-size:12px;color:#888;margin-top:4px"><a href="mailto:hello@moneyhunters.co.uk" style="color:#888;text-decoration:none">hello&#64;moneyhunters.co.uk</a></p>
-</footer>
 
 <script>
 // ── TICKER ──
@@ -1263,6 +1299,24 @@ document.getElementById('email').addEventListener('keydown', e => {
   if (e.key === 'Enter') handleSignup();
 });
 
+(function () {
+  var toggle = document.querySelector('.nav-toggle');
+  var drawer = document.getElementById('navDrawer');
+  if (!toggle || !drawer) return;
+  function setOpen(open) {
+    drawer.classList.toggle('open', open);
+    drawer.hidden = !open;
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  toggle.addEventListener('click', function () {
+    setOpen(!drawer.classList.contains('open'));
+  });
+  drawer.addEventListener('click', function (e) {
+    if (e.target.closest('a')) setOpen(false);
+  });
+})();
+
 // ── SCROLL ANIMATIONS ──
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
@@ -1298,5 +1352,43 @@ var ex=document.getElementById('tryqEx');
 ex.textContent=(ok?'Right. ':'Not quite. ')+'An emergency fund is cash kept aside for surprises such as a broken boiler or losing your job. Many guides suggest building up a few months of essential spending, as far as you can.';
 ex.classList.add('show');});})();
 </script>
+<footer class="mh-site-footer">
+  <div class="mh-site-footer-inner">
+    <div>
+      <div class="mh-site-footer-brand">Money<span>Hunters</span></div>
+      <p>Run by Alberto Bolla, a sole trader based in London.</p>
+      <p><a href="mailto:hello@moneyhunters.co.uk">hello@moneyhunters.co.uk</a></p>
+      <p>moneyhunters.co.uk</p>
+    </div>
+    <div class="mh-site-footer-col" aria-label="Site">
+      <h2>Site</h2>
+      <a href="/about.html">About</a>
+      <a href="/how-we-make-money.html">How we make money</a>
+      <a href="/how-we-check-offers.html">How we check offers</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/offers.html">Offers</a>
+      <a href="/bank-switch.html">Bank switches</a>
+      <a href="/guides/">Guides</a>
+      <a href="mailto:hello@moneyhunters.co.uk">Contact</a>
+    </div>
+    <div class="mh-site-footer-col" aria-label="Social">
+      <h2>Follow</h2>
+      <a href="https://www.tiktok.com/@moneyhunters.uk" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://www.instagram.com/moneyhunters.uk/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.youtube.com/@MoneyHuntersUK" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.reddit.com/r/ReferralHunterUK/" target="_blank" rel="noopener">Reddit r/ReferralHunterUK</a>
+      <a href="https://t.me/MoneyHunterUK" target="_blank" rel="noopener">Telegram</a>
+    </div>
+  </div>
+  <p class="mh-site-footer-legal">
+    <strong>Ad.</strong> Some links are referral links. If you join through one, we may be paid.
+    <a href="/how-we-make-money.html">How we make money</a>.
+    Money Hunters UK is an independent, UK-based information site. Nothing here is financial advice.
+    We are not authorised or regulated by the Financial Conduct Authority.
+    Offers change: check the provider's terms before you apply. If an offer involves investing, your capital is at risk.
+    &copy; 2027 Money Hunters UK. Not affiliated with any banks or services listed.
+  </p>
+</footer>
+
 </body>
 </html>

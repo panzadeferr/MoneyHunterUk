@@ -39,6 +39,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import make_offers_page as mop  # noqa: E402  (reviewed wording + labelling)
 import offer_policy as pol  # noqa: E402
+from site_footer import CSS_LINK, FOOTER as SITE_FOOTER  # noqa: E402
+from site_nav import DRAWER, JS_LINK, TOGGLE  # noqa: E402
 
 DATA = ROOT / "all_deals.json"
 OUT = ROOT / "offers"
@@ -242,6 +244,7 @@ a { color: var(--g); }
 .offer p { margin: 6px 0 0; font-size: 14px; }
 .tag { display: inline-block; font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: var(--a); margin-right: 6px; }
 .risk { color: var(--a); background: var(--al); border: 1px solid rgba(255,207,90,.35); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
+.risk mark { background: rgba(255,207,90,.35); color: #fff; padding: 0 4px; border-radius: 4px; }
 footer { color: var(--tl); font-size: 13px; border-top: 1px solid var(--line); margin-top: 32px; padding-top: 16px; }
 """
 
@@ -266,7 +269,8 @@ def build_page(store_label, t, rows, today, slug, markers):
         risk = '<p class="risk"><strong>Risk warning:</strong> {}</p>'.format(html.escape(mop.RISK_WARNING))
     conds = ""
     if str(st.get("conditions") or "").strip():
-        conds = ('<h2>Conditions</h2><p>{}</p>').format(html.escape(display_text(st["conditions"])))
+        cond_text = html.escape(display_text(st["conditions"]))
+        conds = ('<h2>Conditions</h2><p>{}</p>').format(cond_text)
     item_rows = []
     for deal, dst in rows:
         it = item_text(deal, dst, t)
@@ -301,11 +305,13 @@ def build_page(store_label, t, rows, today, slug, markers):
 {noindex}<link rel="canonical" href="{site}/offers/{slug}/">
 <script type="application/ld+json">{jsonld}</script>
 {umami}
+{css}
 <style>{style}</style>
 </head>
 <body data-key="{key}">
 <header><div class="wrap"><a class="brand" href="/">Money Hunters UK</a>
-<nav><a href="/app.html?view=offers">All offers</a> <a href="/bank-switch.html">Bank switches</a> <a href="/guides/">Guides</a> <a href="/play/">Play</a> <a href="/newsletter.html">Newsletter</a></nav></div></header>
+<nav><a href="/app.html?view=offers">All offers</a> <a href="/bank-switch.html">Bank switches</a> <a href="/guides/">Guides</a> <a href="/play/">Play</a> <a href="/newsletter.html">Newsletter</a></nav>{TOGGLE}</div></header>
+{DRAWER}
 <div class="wrap">
 <h1>{h1}</h1>
 <p class="checked">{checked}</p>
@@ -319,18 +325,22 @@ def build_page(store_label, t, rows, today, slug, markers):
 {guides}
 </ul>
 <p>Check how the numbers work out for you in the <a href="/app.html">worth-my-time calculator</a> in the app, and see every tracked offer in the <a href="/app.html?view=offers">offers list</a>.</p>
-<footer>{footer}<br>Offer facts come from the provider's own pages and the daily scrape. Page generated {today}.</footer>
+<p class="checked">{footer}<br>Offer facts come from the provider's own pages and the daily scrape. Page generated {today}.</p>
 </div>
+{site_footer}
+{JS_LINK}
 {clickjs}
 </body>
 </html>""".format(
         key="{}:{}".format(re.sub(r"[^a-z0-9]", "", str(rows[0][0].get("store", "")).lower()), t),
         title=html.escape(title), desc=html.escape(desc), site=SITE, slug=slug,
         noindex='<meta name="robots" content="noindex">\n' if not verified else "",
-        jsonld=jsonld.replace("</", "<\\/"), umami=UMAMI_HTML, style=STYLE,
+        jsonld=jsonld.replace("</", "<\\/"), umami=UMAMI_HTML, css=CSS_LINK, style=STYLE,
+        site_footer=SITE_FOOTER,
         h1=html.escape(h1), checked=check_line(st), risk=risk, intro=html.escape(intro),
         conds=conds, multi="s" if len(rows) > 1 else "", rows=rows_html,
-        guides=guides, footer=FOOTER, today=today, clickjs=CLICK_JS)
+        guides=guides, footer=FOOTER, today=today, clickjs=CLICK_JS,
+        TOGGLE=TOGGLE, DRAWER=DRAWER, JS_LINK=JS_LINK)
     d = OUT / slug
     d.mkdir(parents=True, exist_ok=True)
     (d / "index.html").write_text(page, encoding="utf-8")

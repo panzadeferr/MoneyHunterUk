@@ -3,6 +3,9 @@ Output: guides/<slug>/index.html and guides/index.html. scripts/make_sitemap.py 
 Run: python3 scripts/build_guide_pages.py   (add --out DIR to build somewhere else, used by tests)"""
 import json,os,re,sys,html,datetime
 ROOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..")
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
+from site_footer import CSS_LINK, FOOTER
+from site_nav import DRAWER, JS_LINK, TOGGLE
 SITE="https://moneyhunters.co.uk"
 out=ROOT
 if "--out" in sys.argv: out=sys.argv[sys.argv.index("--out")+1]
@@ -55,8 +58,8 @@ th{color:var(--g);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
 .ch h2{margin-top:26px}
 """
 HEAD_FONTS='<link href="/fonts/fonts.css" rel="stylesheet">'
-NAV='<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">All guides</a><a href="/app.html">App</a><a href="/play/">Game</a></div>'
-NAV_PLAIN='<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">All guides</a><a href="/play/">Game</a></div>'
+NAV='<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">All guides</a><a href="/app.html">App</a><a href="/play/">Game</a>'+TOGGLE+'</div>\n'+DRAWER
+NAV_PLAIN='<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">All guides</a><a href="/play/">Game</a>'+TOGGLE+'</div>\n'+DRAWER
 DISC='<p class="disc">This is general information, not financial advice. Offers and rules change, so check the provider\'s own terms before you act. Some links on Money Hunters UK are referral links; see our <a href="/privacy.html">privacy and affiliate disclosure</a>.</p>'
 def render_body(body):
     o=[]
@@ -132,6 +135,7 @@ for c,a,s in pages:
 <meta property="og:url" content="{url}">
 <link rel="icon" type="image/png" href="/icon-192.png">
 {HEAD_FONTS}
+{CSS_LINK}
 <style>{CSS}{STALECSS}</style>
 <script type="application/ld+json">{ld}</script>{FAQLD}
 {UMAMI}
@@ -152,6 +156,8 @@ for c,a,s in pages:
 <div class="rel">{relhtml or '<p>More guides are on the <a href="/guides/">guides page</a>.</p>'}</div>
 {DISC}
 </main>
+{FOOTER}
+{JS_LINK}
 </body>
 </html>
 """
@@ -172,6 +178,7 @@ hub=f"""<!DOCTYPE html>
 <meta name="theme-color" content="#080b10">
 <link rel="icon" type="image/png" href="/icon-192.png">
 {HEAD_FONTS}
+{CSS_LINK}
 <style>{CSS}</style>
 {UMAMI}
 </head>
@@ -183,6 +190,8 @@ hub=f"""<!DOCTYPE html>
 {sec}
 {DISC}
 </main>
+{FOOTER}
+{JS_LINK}
 </body>
 </html>
 """
@@ -212,6 +221,7 @@ for _p in _bps.enabled_partners():
 <meta name="theme-color" content="#080b10">
 <link rel="icon" type="image/png" href="/icon-192.png">
 {HEAD_FONTS}
+{CSS_LINK}
 <style>{CSS}</style>
 {UMAMI}
 </head>
@@ -228,6 +238,8 @@ for _p in _bps.enabled_partners():
 {_foot}
 {DISC}
 </main>
+{FOOTER}
+{JS_LINK}
 <!-- partner-draft -->
 </body>
 </html>
@@ -245,7 +257,10 @@ for old,new in REDIRECTS.items():
 <meta http-equiv="refresh" content="0; url=/guides/{new}/">
 <script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebPage","name":"Moved","url":"{SITE}/guides/{old}/"}}</script>
 <!-- redirect-stub -->
-</head><body><h1>This guide has moved</h1><p><a href="/guides/{new}/">Go to the guide</a></p></body></html>
+{CSS_LINK}
+</head><body><h1>This guide has moved</h1><p><a href="/guides/{new}/">Go to the guide</a></p>
+{FOOTER}
+</body></html>
 ''')
 w("guides/index.html",hub)
 print(f"built {len(pages)} guide pages + hub + {len(REDIRECTS)} redirect stub(s)")

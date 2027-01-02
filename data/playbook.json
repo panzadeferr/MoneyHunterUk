@@ -137,7 +137,9 @@
       "https://www.currentaccountswitch.co.uk/",
       "https://www.wearepay.uk/"
      ],
-     "question_count": 7
+     "question_count": 7,
+     "seo_title": "How to switch banks in the UK: CASS",
+     "seo_description": "How to switch banks in the UK with CASS: the 7-working-day timetable, choosing a date, the Switch Guarantee and payment redirection."
     },
     {
      "id": "pb-bank-switch-bonuses",
@@ -226,8 +228,8 @@
          "Lloyds / Club Lloyds",
          "£200",
          "At least 3 active direct debits moved",
-         "Start the switch by 8 Jan 2027; switches started from 6 Dec are paid after Christmas (Lloyds landing page, checked 10 Dec 2026; some Lloyds pages still show 9 Dec)",
-         "Checked 10 December 2026"
+         "Start the switch by 8 January 2027 (Lloyds landing page, checked 2 January 2027)",
+         "Checked 2 January 2027"
         ],
         [
          "NatWest",
@@ -261,7 +263,7 @@
       },
       {
        "type": "warn",
-       "text": "Some offers end soon: Lloyds shows a start-by date of 8 January 2027. Some bank pages show different dates, so check each bank's own page for the exact terms before you apply."
+       "text": "Some offers end soon: Lloyds shows a start-by date of 8 January 2027. Check each bank's own page for the exact terms before you apply."
       },
       {
        "type": "tip",
@@ -273,8 +275,8 @@
       "https://moneyhunters.co.uk/bank-switch.html"
      ],
      "question_count": 7,
-     "seo_title": "Bank switch bonuses UK: the rules (2026)",
-     "seo_description": "The rules behind UK bank switch bonuses: pay-in minimums, active Direct Debits, eligibility windows, clawbacks and the current offers, checked and dated.",
+     "seo_title": "UK bank switch bonus rules January 2027",
+     "seo_description": "UK bank switch bonus rules for January 2027: pay-in minimums, active Direct Debits, eligibility windows, clawbacks and current offers, checked and dated.",
      "faq": [
       {
        "q": "Are bank switch bonuses legitimate?",
@@ -352,7 +354,9 @@
      "sources": [
       "https://www.directdebit.co.uk/direct-debit-explained/direct-debit-guarantee/"
      ],
-     "question_count": 3
+     "question_count": 3,
+     "seo_title": "Direct Debits for UK bank switches",
+     "seo_description": "Which Direct Debits count for a UK bank switch, how they differ from standing orders, and cheap ways to meet typical switch requirements."
     },
     {
      "id": "pb-bank-overdrafts",
@@ -403,7 +407,7 @@
       }
      ],
      "sources": [
-      "https://www.fca.org.uk/news/press-releases/fca-introduces-radical-changes-overdraft-market",
+      "https://www.fca.org.uk/news/press-releases/fca-confirms-biggest-shake-up-overdraft-market",
       "https://www.moneyhelper.org.uk/"
      ],
      "question_count": 3
@@ -1706,7 +1710,7 @@
       }
      ],
      "sources": [
-      "https://www.fca.org.uk/consumers/payday-loans",
+      "https://www.fca.org.uk/firms/high-cost-credit-consumer-credit/high-cost-short-term-credit",
       "https://www.moneyhelper.org.uk/en/everyday-money/credit"
      ],
      "question_count": 8
@@ -2500,7 +2504,7 @@
       }
      ],
      "sources": [
-      "https://www.which.co.uk/consumer-rights/advice/how-to-compare-supermarket-prices"
+      "https://www.which.co.uk/reviews/supermarkets/article/supermarket-price-comparison-aPpYp9j1MFin"
      ],
      "question_count": 14,
      "seo_description": "How unit prices (per kg, litre or item) show real value, how to compare multipacks and offers, and how to spot shrinkflation."
@@ -2559,7 +2563,9 @@
      "sources": [
       "https://www.moneyhelper.org.uk/en/everyday-money/budgeting"
      ],
-     "question_count": 1
+     "question_count": 1,
+     "seo_title": "Supermarket cashback stacking UK",
+     "seo_description": "How to stack supermarket cashback, gift cards and loyalty points on one UK shop, and when stacking is not worth the extra effort."
     },
     {
      "id": "pb-shop-loyalty",
@@ -2599,7 +2605,7 @@
       }
      ],
      "sources": [
-      "https://www.which.co.uk/consumer-rights/advice/supermarket-loyalty-schemes"
+      "https://www.which.co.uk/reviews/supermarkets/article/loyalty-schemes-compared-a4ERY9a5NFJd"
      ],
      "question_count": 1,
      "seo_description": "How loyalty points work, how to get more from them and how to stop points expiring. A small discount you have already earned."
@@ -3021,7 +3027,9 @@
       "https://support.quidco.com/en/articles/4127319-why-can-t-i-raise-a-cashback-claim",
       "https://www.topcashback.co.uk/help/lodge-a-missing-cashback-claim/"
      ],
-     "question_count": 0
+     "question_count": 0,
+     "seo_title": "Cashback missing or not tracking?",
+     "seo_description": "Cashback missing or not tracking? Check pending and declined payments, then raise a claim with the cashback site using these steps."
     },
     {
      "id": "pb-cb-cards",
@@ -3958,7 +3966,7 @@
       }
      ],
      "sources": [
-      "https://www.gov.uk/council-tax-discounts",
+      "https://www.gov.uk/apply-for-council-tax-discount",
       "https://www.gov.uk/council-tax-bands"
      ],
      "question_count": 3,

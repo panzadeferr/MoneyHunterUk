@@ -89,9 +89,17 @@ td button{background:none;border:1px solid var(--line);color:var(--tm);border-ra
 </style>
 <script>try{var q=new URLSearchParams(location.search).get('mh_me');if(q==='1')localStorage.setItem('umami.disabled','1');else if(q==='0')localStorage.removeItem('umami.disabled')}catch(e){}</script><script defer src="https://cloud.umami.is/script.js" data-website-id="f9d2c068-643f-4cfc-847e-c22fec24bafe"></script>
 <script>window.mhTrack=function(n,d){try{if(window.umami&&umami.track)umami.track(n,d)}catch(e){}};</script>
+<link rel="stylesheet" href="/site-chrome.css">
 </head>
 <body>
-<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">Guides</a><a href="/play/">Game</a></div>
+<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">Guides</a><a href="/play/">Game</a><button class="mh-nav-toggle" type="button" aria-expanded="false" aria-controls="mhNavDrawer" aria-label="Open menu"><span></span></button></div>
+<div class="mh-nav-drawer" id="mhNavDrawer" hidden>
+  <a href="/offers.html">Offers</a>
+  <a href="/bank-switch.html">Bank switches</a>
+  <a href="/guides/">Guides</a>
+  <a href="/about.html">About</a>
+  <a href="mailto:hello@moneyhunters.co.uk">Contact</a>
+</div>
 <main class="wrap">
 
 <p class="adbar"><span class="ad">Ad</span>Some links on this page are referral links and may pay Money Hunters.</p>
@@ -184,7 +192,7 @@ td button{background:none;border:1px solid var(--line);color:var(--tm);border-ra
 <div class="btns"><a class="btn alt" data-ref="1" href="https://get.cheddar.me/app/FVESBGB" rel="sponsored nofollow noopener" target="_blank">Cheddar (Ad)</a><a class="btn alt" data-ref="1" href="https://everup.onelink.me/9lgD/63eer6au" rel="sponsored nofollow noopener" target="_blank">Everup (Ad)</a><a class="btn alt" data-ref="1" href="https://www.jamdoughnut.com/" rel="sponsored nofollow noopener" target="_blank">Jam Doughnut (Ad) · code 8TGF</a></div></div></details>
 <details class="box offer" id="lloyds" data-until="2027-01-08"><summary><span class="st">Bank switch: Lloyds</span></summary><div class="body">
 <p class="small" id="lcount" style="color:var(--warn)"></p>
-<p>No referral link. Lloyds offers £200 when you switch to a new Club Lloyds, Club Lloyds Silver, Club Lloyds Platinum or Lloyds Premier account with the Current Account Switch Service. The switch must include at least 3 active direct debits from your old account. Direct debits set up after the switch starts, standing orders and recurring card payments do not count. Lloyds says it pays within 14 working days of your switch starting. You cannot take part if you have had a switching offer from Lloyds, Halifax or Bank of Scotland since 1 January 2023. Monthly account fees can apply, and Lloyds can withdraw the offer without notice. Start your switch by 8 January 2027. Checked 27 December 2026 on Lloyds' switch page.</p>
+<p>No referral link. Lloyds offers £200 when you switch to a new Club Lloyds, Club Lloyds Silver, Club Lloyds Platinum or Lloyds Premier account with the Current Account Switch Service. The switch must include at least 3 active direct debits from your old account. Direct debits set up after the switch starts, standing orders and recurring card payments do not count. Lloyds says it pays within 14 working days of your switch starting. You cannot take part if you have had a switching offer from Lloyds, Halifax or Bank of Scotland since 1 January 2023. Monthly account fees can apply, and Lloyds can withdraw the offer without notice. Start your switch by 8 January 2027. Checked 2 January 2027 on Lloyds' switch page.</p>
 <div class="btns"><a class="btn alt" href="https://www.lloydsbank.com/current-accounts/switch.html" rel="nofollow noopener" target="_blank">Lloyds switch page</a></div></div></details>
 </section>
 
@@ -388,5 +396,44 @@ var lc=$('lcount');if(lc){var n=days('2027-01-08');lc.textContent=n<0?'':n===0?'
 load();syncForm();render();
 })();
 </script>
+<footer class="mh-site-footer">
+  <div class="mh-site-footer-inner">
+    <div>
+      <div class="mh-site-footer-brand">Money<span>Hunters</span></div>
+      <p>Run by Alberto Bolla, a sole trader based in London.</p>
+      <p><a href="mailto:hello@moneyhunters.co.uk">hello@moneyhunters.co.uk</a></p>
+      <p>moneyhunters.co.uk</p>
+    </div>
+    <div class="mh-site-footer-col" aria-label="Site">
+      <h2>Site</h2>
+      <a href="/about.html">About</a>
+      <a href="/how-we-make-money.html">How we make money</a>
+      <a href="/how-we-check-offers.html">How we check offers</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/offers.html">Offers</a>
+      <a href="/bank-switch.html">Bank switches</a>
+      <a href="/guides/">Guides</a>
+      <a href="mailto:hello@moneyhunters.co.uk">Contact</a>
+    </div>
+    <div class="mh-site-footer-col" aria-label="Social">
+      <h2>Follow</h2>
+      <a href="https://www.tiktok.com/@moneyhunters.uk" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://www.instagram.com/moneyhunters.uk/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.youtube.com/@MoneyHuntersUK" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.reddit.com/r/ReferralHunterUK/" target="_blank" rel="noopener">Reddit r/ReferralHunterUK</a>
+      <a href="https://t.me/MoneyHunterUK" target="_blank" rel="noopener">Telegram</a>
+    </div>
+  </div>
+  <p class="mh-site-footer-legal">
+    <strong>Ad.</strong> Some links are referral links. If you join through one, we may be paid.
+    <a href="/how-we-make-money.html">How we make money</a>.
+    Money Hunters UK is an independent, UK-based information site. Nothing here is financial advice.
+    We are not authorised or regulated by the Financial Conduct Authority.
+    Offers change: check the provider's terms before you apply. If an offer involves investing, your capital is at risk.
+    &copy; 2027 Money Hunters UK. Not affiliated with any banks or services listed.
+  </p>
+</footer>
+
+<script src="/site-chrome.js" defer></script>
 </body>
 </html>

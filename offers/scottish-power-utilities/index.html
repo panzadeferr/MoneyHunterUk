@@ -39,10 +39,18 @@ a { color: var(--g); }
 .risk { color: var(--a); background: var(--al); border: 1px solid rgba(255,207,90,.35); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
 footer { color: var(--tl); font-size: 13px; border-top: 1px solid var(--line); margin-top: 32px; padding-top: 16px; }
 </style>
+<link rel="stylesheet" href="/site-chrome.css">
 </head>
 <body data-key="scottishpower:utilities">
 <header><div class="wrap"><a class="brand" href="/">Money Hunters UK</a>
-<nav><a href="/app.html?view=offers">All offers</a> <a href="/bank-switch.html">Bank switches</a> <a href="/guides/">Guides</a> <a href="/play/">Play</a> <a href="/newsletter.html">Newsletter</a></nav></div></header>
+<nav><a href="/app.html?view=offers">All offers</a> <a href="/bank-switch.html">Bank switches</a> <a href="/guides/">Guides</a> <a href="/play/">Play</a> <a href="/newsletter.html">Newsletter</a></nav><button class="mh-nav-toggle" type="button" aria-expanded="false" aria-controls="mhNavDrawer" aria-label="Open menu"><span></span></button></div></header>
+<div class="mh-nav-drawer" id="mhNavDrawer" hidden>
+  <a href="/offers.html">Offers</a>
+  <a href="/bank-switch.html">Bank switches</a>
+  <a href="/guides/">Guides</a>
+  <a href="/about.html">About</a>
+  <a href="mailto:hello@moneyhunters.co.uk">Contact</a>
+</div>
 <div class="wrap">
 <h1>Scottish Power switch offer: £60</h1>
 <p class="checked">Checked 22 November 2026 by our automated check of <a href="https://www.scottishpower.co.uk/referral-offer" rel="nofollow noopener" target="_blank">the provider's page</a>.</p>
@@ -56,8 +64,45 @@ footer { color: var(--tl); font-size: 13px; border-top: 1px solid var(--line); m
 <li><a href="/guides/energy-bills/">Energy bills</a></li><li><a href="/guides/broadband-and-mobile/">Broadband and mobile</a></li>
 </ul>
 <p>Check how the numbers work out for you in the <a href="/app.html">worth-my-time calculator</a> in the app, and see every tracked offer in the <a href="/app.html?view=offers">offers list</a>.</p>
-<footer>Not financial advice. Some links pay us a referral fee and are marked Ad. Amounts are maximums, conditions apply, and you should verify each one on the provider's page.<br>Offer facts come from the provider's own pages and the daily scrape. Page generated 2026-12-10.</footer>
+<footer class="mh-site-footer">
+  <div class="mh-site-footer-inner">
+    <div>
+      <div class="mh-site-footer-brand">Money<span>Hunters</span></div>
+      <p>Run by Alberto Bolla, a sole trader based in London.</p>
+      <p><a href="mailto:hello@moneyhunters.co.uk">hello@moneyhunters.co.uk</a></p>
+      <p>moneyhunters.co.uk</p>
+    </div>
+    <div class="mh-site-footer-col" aria-label="Site">
+      <h2>Site</h2>
+      <a href="/about.html">About</a>
+      <a href="/how-we-make-money.html">How we make money</a>
+      <a href="/how-we-check-offers.html">How we check offers</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/offers.html">Offers</a>
+      <a href="/bank-switch.html">Bank switches</a>
+      <a href="/guides/">Guides</a>
+      <a href="mailto:hello@moneyhunters.co.uk">Contact</a>
+    </div>
+    <div class="mh-site-footer-col" aria-label="Social">
+      <h2>Follow</h2>
+      <a href="https://www.tiktok.com/@moneyhunters.uk" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://www.instagram.com/moneyhunters.uk/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.youtube.com/@MoneyHuntersUK" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.reddit.com/r/ReferralHunterUK/" target="_blank" rel="noopener">Reddit r/ReferralHunterUK</a>
+      <a href="https://t.me/MoneyHunterUK" target="_blank" rel="noopener">Telegram</a>
+    </div>
+  </div>
+  <p class="mh-site-footer-legal">
+    <strong>Ad.</strong> Some links are referral links. If you join through one, we may be paid.
+    <a href="/how-we-make-money.html">How we make money</a>.
+    Money Hunters UK is an independent, UK-based information site. Nothing here is financial advice.
+    We are not authorised or regulated by the Financial Conduct Authority.
+    Offers change: check the provider's terms before you apply. If an offer involves investing, your capital is at risk.
+    &copy; 2027 Money Hunters UK. Not affiliated with any banks or services listed.
+  </p>
+</footer>
 </div>
 <script>document.querySelectorAll('a[data-offer]').forEach(function(a){a.addEventListener('click',function(){if(window.mhTrack)mhTrack('offer-click',{offer:a.getAttribute('data-offer'),referral:/sponsored/.test(a.rel||'')})})});</script>
+<script src="/site-chrome.js" defer></script>
 </body>
 </html>
