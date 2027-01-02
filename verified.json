@@ -5,14 +5,34 @@
     "expires": "2027-01-08"
   },
   "Barclays": {
-    "last_verified": "2026-12-01"
+    "last_verified": "2027-01-02"
   },
   "Barclays Premier": {
     "last_verified": "2026-10-06"
   },
   "First Direct": {
-    "last_verified": "2026-12-01",
-    "expires": "2026-12-02"
+    "last_verified": "2027-01-02"
+  },
+  "first direct": {
+    "last_verified": "2027-01-02"
+  },
+  "Bank Of Ireland UK": {
+    "last_verified": "2027-01-02",
+    "expires": "2027-01-29"
+  },
+  "NatWest Premier": {
+    "last_verified": "2027-01-02"
+  },
+  "Co-operative Bank": {
+    "last_verified": "2027-01-02"
+  },
+  "Fidelity": {
+    "last_verified": "2027-01-02",
+    "expires": "2027-01-31"
+  },
+  "EDF Energy": {
+    "last_verified": "2027-01-02",
+    "expires": "2027-01-05"
   },
   "NatWest": {
     "last_verified": "2026-12-01"
