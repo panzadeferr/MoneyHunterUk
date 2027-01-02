@@ -270,18 +270,7 @@ def build_page(store_label, t, rows, today, slug, markers):
     conds = ""
     if str(st.get("conditions") or "").strip():
         cond_text = html.escape(display_text(st["conditions"]))
-        if slug == "lloyds-bank-bank-switch":
-            cond_text = (cond_text
-                         .replace("8 Jan 2027", "<mark>8 Jan 2027</mark>")
-                         .replace("9 Dec 2026", "<mark>9 Dec 2026</mark>"))
-            conds = (
-                '<h2>Conditions</h2><p>{}</p>'
-                '<div class="risk" id="lloyds-date-conflict"><strong>Conflicting end dates.</strong> '
-                'This page currently shows <mark>8 Jan 2027</mark> and <mark>9 Dec 2026</mark>. '
-                'We have not chosen which date is right. Check Lloyds\' own switch page before you apply.</div>'
-            ).format(cond_text)
-        else:
-            conds = ('<h2>Conditions</h2><p>{}</p>').format(cond_text)
+        conds = ('<h2>Conditions</h2><p>{}</p>').format(cond_text)
     item_rows = []
     for deal, dst in rows:
         it = item_text(deal, dst, t)
