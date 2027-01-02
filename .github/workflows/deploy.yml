@@ -168,7 +168,7 @@ jobs:
           python3 scripts/build_offer_pages.py
           python3 scripts/make_sitemap.py
           mkdir _site
-          cp index.html app.html bank-switch.html offers.html newsletter.html newsletter-thanks.html privacy.html about.html how-we-check-offers.html how-we-make-money.html sw.js manifest.json all_deals.json robots.txt llms.txt sitemap.xml feed.xml CNAME _site/
+          cp index.html app.html bank-switch.html offers.html newsletter.html newsletter-thanks.html privacy.html about.html how-we-check-offers.html how-we-make-money.html sw.js manifest.json all_deals.json robots.txt llms.txt sitemap.xml feed.xml CNAME site-chrome.css _site/
           cp *.png googlecc*.html _site/
           cp logo-trading-com.svg _site/
           cp UK-rewards-stacking-toolkit.xlsx _site/
