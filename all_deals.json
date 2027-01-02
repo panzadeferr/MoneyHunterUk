@@ -1,7 +1,7 @@
 {
   "last_updated": "2027-01-02 06:19:31",
-  "total_deals": 76,
-  "manual_count": 76,
+  "total_deals": 79,
+  "manual_count": 79,
   "supermarket_count": 1,
   "reddit_count": 0,
   "news_count": 0,
@@ -83,8 +83,8 @@
       "steps": [
         "Open a Barclays Bank Account (new personal sole customers, 18+)",
         "Start a full CASS switch with 3 active Direct Debits",
-        "Pay in £2,000 within 30 days and make 10 debit card payments a month",
-        "£150 switch reward, then £30 a month for up to 5 months while you keep qualifying"
+        "Pay in a salary of at least £2,000 within 30 days of opening",
+        "£150 switch reward, then £30 a month for up to 5 months if you make 10 debit card payments and receive salary payments totalling at least £2,000 each month"
       ],
       "badge": "🏦 BANK SWITCH",
       "effort": "12 min · CASS switch",
@@ -93,7 +93,7 @@
       "stacking_rate": 0,
       "last_scraped": "2027-01-02 06:19:31",
       "last_updated": "2027-01-02 06:19:31",
-      "last_verified": "2026-12-01"
+      "last_verified": "2027-01-02"
     },
     {
       "store": "Lloyds Bank",
@@ -156,7 +156,7 @@
       "steps": [
         "Full CASS switch to a Standard Current Account or Everyday Extra",
         "Within 30 days: deposit £1,500, 5 debit card payments, 2 active Direct Debits, register for online or mobile banking (£125)",
-        "Repeat each month for 3 months to earn £25 a month"
+        "Each of the next 3 months: deposit at least £1,500, make at least 5 debit card transactions, and keep 2 active Direct Debits (£25 a month)"
       ],
       "badge": "🏦 BANK SWITCH",
       "effort": "12 min · CASS switch",
@@ -164,7 +164,82 @@
       "best_payment_method": "N/A",
       "stacking_rate": 0,
       "last_scraped": "2027-01-02 06:19:31",
-      "last_updated": "2027-01-02 06:19:31"
+      "last_updated": "2027-01-02 06:19:31",
+      "last_verified": "2027-01-02"
+    },
+    {
+      "store": "First Direct",
+      "item": "1st Account switch — £200",
+      "deal_price": "£200",
+      "link": "https://www.firstdirect.com/banking/switching-bank-accounts/",
+      "original_price": "£0",
+      "saving_percent": 100,
+      "type": "bank_switch",
+      "category": "bank",
+      "code": "",
+      "steps": [
+        "Open a sole first direct 1st Account on or after 29 December 2026 (new customers only)",
+        "Within 60 days: full CASS switch including 2 Direct Debits or standing orders, deposit £1,000, and make 5+ debit card payments",
+        "£200 paid by the 20th of the following month. Joint accounts excluded. Offer may be withdrawn at any time"
+      ],
+      "badge": "🏦 BANK SWITCH",
+      "effort": "12 min · CASS switch",
+      "stacked_price": 0,
+      "best_payment_method": "N/A",
+      "stacking_rate": 0,
+      "last_scraped": "2027-01-02 06:19:31",
+      "last_updated": "2027-01-02 06:19:31",
+      "last_verified": "2027-01-02"
+    },
+    {
+      "store": "Bank Of Ireland UK",
+      "item": "Clear or Graduate switch — £200",
+      "deal_price": "£200",
+      "link": "https://www.bankofirelanduk.com/current-accounts/",
+      "original_price": "£0",
+      "saving_percent": 100,
+      "type": "bank_switch",
+      "category": "bank",
+      "code": "",
+      "expires": "2027-01-29",
+      "steps": [
+        "Open a new Clear or Graduate account by 29 January 2027 and choose to switch when you apply",
+        "Within 60 days: full CASS switch, pay in at least £1,500, pay at least 2 Direct Debits, spend at least £200 on the debit card",
+        "First Bank of Ireland UK switch offer only; not for existing holders or switches from a Bank of Ireland UK account"
+      ],
+      "badge": "🏦 BANK SWITCH",
+      "effort": "12 min · CASS switch",
+      "stacked_price": 0,
+      "best_payment_method": "N/A",
+      "stacking_rate": 0,
+      "last_scraped": "2027-01-02 06:19:31",
+      "last_updated": "2027-01-02 06:19:31",
+      "last_verified": "2027-01-02"
+    },
+    {
+      "store": "NatWest Premier",
+      "item": "Premier switch — £500 welcome bonus",
+      "deal_price": "£500",
+      "link": "https://www.natwest.com/premier-banking/current-accounts/switch-your-banking-to-natwest-premier.html",
+      "original_price": "£0",
+      "saving_percent": 100,
+      "type": "bank_switch",
+      "category": "bank",
+      "code": "",
+      "steps": [
+        "Check Premier eligibility, then open a Premier Select or Premier Reward account",
+        "Complete a full CASS switch from a bank outside NatWest, RBS and Ulster Bank",
+        "Within 90 days: pay in at least £15,000 and log in to the NatWest mobile app",
+        "Not if you held a NatWest current account on 2 September 2026 or previously received a NatWest Group cash switch incentive"
+      ],
+      "badge": "🏦 BANK SWITCH",
+      "effort": "15 min · Premier eligibility",
+      "stacked_price": 0,
+      "best_payment_method": "N/A",
+      "stacking_rate": 0,
+      "last_scraped": "2027-01-02 06:19:31",
+      "last_updated": "2027-01-02 06:19:31",
+      "last_verified": "2027-01-02"
     },
     {
       "store": "Investengine",
@@ -353,25 +428,27 @@
     },
     {
       "store": "Fidelity",
-      "item": "Refer a Friend — £100 Amazon Gift Card Each (friend invests £5,000+ in an ISA)",
-      "deal_price": "£100",
+      "item": "Refer a Friend — £150 Amazon.co.uk gift card each (friend invests £7,000+)",
+      "deal_price": "£150",
       "link": "https://www.fidelity.co.uk/",
       "type": "invest",
       "category": "invest",
       "badge": "📈 HIGH VALUE INVEST",
       "effort": "15 min · large investment needed",
       "steps": [
-        "Friend opens a Fidelity ISA, SIPP or Investment Account",
-        "Friend invests at least £5,000 in the Stocks & Shares ISA",
-        "Both get a £100 Amazon gift card"
+        "Friend opens a Stocks and Shares ISA, SIPP or General Investment Account",
+        "Friend funds the account with a lump sum of £7,000 or more and invests at least £7,000",
+        "Both get a £150 Amazon.co.uk gift card. Eligible referrals for this offer: 1 December 2026 to 31 January 2027"
       ],
-      "original_price": "£5000",
+      "original_price": "£7000",
       "saving_percent": 2,
       "stacked_price": 0,
       "best_payment_method": "N/A",
       "stacking_rate": 0,
       "last_scraped": "2027-01-02 06:19:31",
-      "last_updated": "2027-01-02 06:19:31"
+      "last_updated": "2027-01-02 06:19:31",
+      "expires": "2027-01-31",
+      "last_verified": "2027-01-02"
     },
     {
       "store": "Three Mobile",
@@ -398,7 +475,7 @@
     },
     {
       "store": "Edf Energy",
-      "item": "Switch Energy — Friend £75, Referrer £100",
+      "item": "Switch Energy — Friend £75, Referrer £100. Limited time offer: refer between 16 November 2026 and 5 January 2027",
       "deal_price": "£75",
       "link": "https://www.edfenergy.com/refer-a-friend",
       "original_price": "£0",
@@ -410,7 +487,7 @@
       "steps": [
         "Find a current EDF referral on Referral Hunter (r/ReferralHunterUK) or EDF's own site",
         "Switch via that referral",
-        "Friend gets £75, referrer gets £100 (offer runs to 5 Jan 2027)"
+        "Friend gets £75, referrer gets £100. Limited time offer: refer between 16 November 2026 and 5 January 2027"
       ],
       "badge": "⚡ UTILITIES",
       "effort": "5 min · energy switch",
@@ -418,7 +495,8 @@
       "best_payment_method": "N/A",
       "stacking_rate": 0,
       "last_scraped": "2027-01-02 06:19:31",
-      "last_updated": "2027-01-02 06:19:31"
+      "last_updated": "2027-01-02 06:19:31",
+      "last_verified": "2027-01-02"
     },
     {
       "store": "Hyperoptic",
