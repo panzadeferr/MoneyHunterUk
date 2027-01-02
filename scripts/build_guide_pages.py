@@ -5,6 +5,7 @@ import json,os,re,sys,html,datetime
 ROOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..")
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 from site_footer import CSS_LINK, FOOTER
+from site_nav import DRAWER, JS_LINK, TOGGLE
 SITE="https://moneyhunters.co.uk"
 out=ROOT
 if "--out" in sys.argv: out=sys.argv[sys.argv.index("--out")+1]
@@ -57,8 +58,8 @@ th{color:var(--g);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
 .ch h2{margin-top:26px}
 """
 HEAD_FONTS='<link href="/fonts/fonts.css" rel="stylesheet">'
-NAV='<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">All guides</a><a href="/app.html">App</a><a href="/play/">Game</a></div>'
-NAV_PLAIN='<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">All guides</a><a href="/play/">Game</a></div>'
+NAV='<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">All guides</a><a href="/app.html">App</a><a href="/play/">Game</a>'+TOGGLE+'</div>\n'+DRAWER
+NAV_PLAIN='<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">All guides</a><a href="/play/">Game</a>'+TOGGLE+'</div>\n'+DRAWER
 DISC='<p class="disc">This is general information, not financial advice. Offers and rules change, so check the provider\'s own terms before you act. Some links on Money Hunters UK are referral links; see our <a href="/privacy.html">privacy and affiliate disclosure</a>.</p>'
 def render_body(body):
     o=[]
@@ -156,6 +157,7 @@ for c,a,s in pages:
 {DISC}
 </main>
 {FOOTER}
+{JS_LINK}
 </body>
 </html>
 """
@@ -189,6 +191,7 @@ hub=f"""<!DOCTYPE html>
 {DISC}
 </main>
 {FOOTER}
+{JS_LINK}
 </body>
 </html>
 """
@@ -236,6 +239,7 @@ for _p in _bps.enabled_partners():
 {DISC}
 </main>
 {FOOTER}
+{JS_LINK}
 <!-- partner-draft -->
 </body>
 </html>

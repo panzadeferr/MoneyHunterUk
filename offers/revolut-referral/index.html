@@ -43,7 +43,14 @@ footer { color: var(--tl); font-size: 13px; border-top: 1px solid var(--line); m
 </head>
 <body data-key="revolut:referral">
 <header><div class="wrap"><a class="brand" href="/">Money Hunters UK</a>
-<nav><a href="/app.html?view=offers">All offers</a> <a href="/bank-switch.html">Bank switches</a> <a href="/guides/">Guides</a> <a href="/play/">Play</a> <a href="/newsletter.html">Newsletter</a></nav></div></header>
+<nav><a href="/app.html?view=offers">All offers</a> <a href="/bank-switch.html">Bank switches</a> <a href="/guides/">Guides</a> <a href="/play/">Play</a> <a href="/newsletter.html">Newsletter</a></nav><button class="mh-nav-toggle" type="button" aria-expanded="false" aria-controls="mhNavDrawer" aria-label="Open menu"><span></span></button></div></header>
+<div class="mh-nav-drawer" id="mhNavDrawer" hidden>
+  <a href="/offers.html">Offers</a>
+  <a href="/bank-switch.html">Bank switches</a>
+  <a href="/guides/">Guides</a>
+  <a href="/about.html">About</a>
+  <a href="mailto:hello@moneyhunters.co.uk">Contact</a>
+</div>
 <div class="wrap">
 <h1>Revolut referral offer: Varies</h1>
 <p class="checked">Not yet verified by us: confirm on the provider's page.</p>
@@ -96,5 +103,6 @@ footer { color: var(--tl); font-size: 13px; border-top: 1px solid var(--line); m
 </footer>
 </div>
 <script>document.querySelectorAll('a[data-offer]').forEach(function(a){a.addEventListener('click',function(){if(window.mhTrack)mhTrack('offer-click',{offer:a.getAttribute('data-offer'),referral:/sponsored/.test(a.rel||'')})})});</script>
+<script src="/site-chrome.js" defer></script>
 </body>
 </html>

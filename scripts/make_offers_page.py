@@ -19,6 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from site_footer import CSS_LINK, FOOTER as SITE_FOOTER
+from site_nav import HEADER, JS_LINK
 DATA = ROOT / "all_deals.json"
 OUT = ROOT / "offers.html"
 SITEMAP = ROOT / "sitemap.xml"
@@ -307,6 +308,8 @@ def build_html():
         sections="\n".join(sections),
         jsonld=jsonld,
         css=CSS_LINK,
+        site_header=HEADER,
+        js=JS_LINK,
         site_footer=SITE_FOOTER,
     )
     OUT.write_text(page, encoding="utf-8")
@@ -360,6 +363,7 @@ document.addEventListener('click', function(e) {{
 </script>
 </head>
 <body>
+{site_header}
 <div class="wrap">
 <h1>UK money offers ({month})</h1>
 <p class="updated">{n} tracked offers · last checked {checked} · moneyhunters.co.uk · independent, not financial advice</p>
@@ -370,6 +374,7 @@ document.addEventListener('click', function(e) {{
 <div class="cta"><p><a href="/app.html">Open the full interactive board →</a> · <a href="/guides/">Read the guides →</a> · <a href="/play/">Play Coinsworth →</a> · <a href="/newsletter.html">Newsletter →</a> · <a href="/privacy.html">Privacy</a></p></div>
 </div>
 {site_footer}
+{js}
 </body>
 </html>
 """

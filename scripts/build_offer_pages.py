@@ -40,6 +40,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import make_offers_page as mop  # noqa: E402  (reviewed wording + labelling)
 import offer_policy as pol  # noqa: E402
 from site_footer import CSS_LINK, FOOTER as SITE_FOOTER  # noqa: E402
+from site_nav import DRAWER, JS_LINK, TOGGLE  # noqa: E402
 
 DATA = ROOT / "all_deals.json"
 OUT = ROOT / "offers"
@@ -320,7 +321,8 @@ def build_page(store_label, t, rows, today, slug, markers):
 </head>
 <body data-key="{key}">
 <header><div class="wrap"><a class="brand" href="/">Money Hunters UK</a>
-<nav><a href="/app.html?view=offers">All offers</a> <a href="/bank-switch.html">Bank switches</a> <a href="/guides/">Guides</a> <a href="/play/">Play</a> <a href="/newsletter.html">Newsletter</a></nav></div></header>
+<nav><a href="/app.html?view=offers">All offers</a> <a href="/bank-switch.html">Bank switches</a> <a href="/guides/">Guides</a> <a href="/play/">Play</a> <a href="/newsletter.html">Newsletter</a></nav>{TOGGLE}</div></header>
+{DRAWER}
 <div class="wrap">
 <h1>{h1}</h1>
 <p class="checked">{checked}</p>
@@ -337,6 +339,7 @@ def build_page(store_label, t, rows, today, slug, markers):
 <p class="checked">{footer}<br>Offer facts come from the provider's own pages and the daily scrape. Page generated {today}.</p>
 </div>
 {site_footer}
+{JS_LINK}
 {clickjs}
 </body>
 </html>""".format(
@@ -347,7 +350,8 @@ def build_page(store_label, t, rows, today, slug, markers):
         site_footer=SITE_FOOTER,
         h1=html.escape(h1), checked=check_line(st), risk=risk, intro=html.escape(intro),
         conds=conds, multi="s" if len(rows) > 1 else "", rows=rows_html,
-        guides=guides, footer=FOOTER, today=today, clickjs=CLICK_JS)
+        guides=guides, footer=FOOTER, today=today, clickjs=CLICK_JS,
+        TOGGLE=TOGGLE, DRAWER=DRAWER, JS_LINK=JS_LINK)
     d = OUT / slug
     d.mkdir(parents=True, exist_ok=True)
     (d / "index.html").write_text(page, encoding="utf-8")

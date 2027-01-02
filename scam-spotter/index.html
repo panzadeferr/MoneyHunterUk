@@ -57,7 +57,14 @@ strong{color:var(--t)}
 <link rel="stylesheet" href="/site-chrome.css">
 </head>
 <body>
-<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">All guides</a><a href="/app.html">App</a><a href="/play/">Game</a></div>
+<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">All guides</a><a href="/app.html">App</a><a href="/play/">Game</a><button class="mh-nav-toggle" type="button" aria-expanded="false" aria-controls="mhNavDrawer" aria-label="Open menu"><span></span></button></div>
+<div class="mh-nav-drawer" id="mhNavDrawer" hidden>
+  <a href="/offers.html">Offers</a>
+  <a href="/bank-switch.html">Bank switches</a>
+  <a href="/guides/">Guides</a>
+  <a href="/about.html">About</a>
+  <a href="mailto:hello@moneyhunters.co.uk">Contact</a>
+</div>
 <main class="wrap">
 <h1>Scam Spotter: daily scam-or-not quiz</h1>
 <p class="lede">Five questions a day, drawn from the same bank the Coinsworth game uses. Same five for everyone, new set every day at midnight UTC.</p>
@@ -198,5 +205,6 @@ renderResult();
   </p>
 </footer>
 
+<script src="/site-chrome.js" defer></script>
 </body>
 </html>

@@ -56,7 +56,14 @@ th{color:var(--g);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
 <script>try{var q=new URLSearchParams(location.search).get('mh_me');if(q==='1')localStorage.setItem('umami.disabled','1');else if(q==='0')localStorage.removeItem('umami.disabled')}catch(e){}</script><script defer src="https://cloud.umami.is/script.js" data-website-id="f9d2c068-643f-4cfc-847e-c22fec24bafe"></script>
 </head>
 <body>
-<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">All guides</a><a href="/app.html">App</a><a href="/play/">Game</a></div>
+<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">All guides</a><a href="/app.html">App</a><a href="/play/">Game</a><button class="mh-nav-toggle" type="button" aria-expanded="false" aria-controls="mhNavDrawer" aria-label="Open menu"><span></span></button></div>
+<div class="mh-nav-drawer" id="mhNavDrawer" hidden>
+  <a href="/offers.html">Offers</a>
+  <a href="/bank-switch.html">Bank switches</a>
+  <a href="/guides/">Guides</a>
+  <a href="/about.html">About</a>
+  <a href="mailto:hello@moneyhunters.co.uk">Contact</a>
+</div>
 <main class="wrap">
 <p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / Credit &amp; Borrowing</p>
 <h1>Buy Now Pay Later</h1>
@@ -114,5 +121,6 @@ th{color:var(--g);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
   </p>
 </footer>
 
+<script src="/site-chrome.js" defer></script>
 </body>
 </html>

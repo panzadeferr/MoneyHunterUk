@@ -38,6 +38,24 @@ a { color: var(--g); }
 <link rel="stylesheet" href="/site-chrome.css">
 </head>
 <body>
+<header class="mh-site-header">
+  <a class="mh-site-brand" href="/">Money<span>Hunters</span></a>
+  <div class="mh-site-links">
+    <a href="/offers.html">Offers</a>
+    <a href="/bank-switch.html">Bank switches</a>
+    <a href="/guides/">Guides</a>
+    <a href="/about.html">About</a>
+    <a href="mailto:hello@moneyhunters.co.uk">Contact</a>
+  </div>
+  <button class="mh-nav-toggle" type="button" aria-expanded="false" aria-controls="mhNavDrawer" aria-label="Open menu"><span></span></button>
+</header>
+<div class="mh-nav-drawer" id="mhNavDrawer" hidden>
+  <a href="/offers.html">Offers</a>
+  <a href="/bank-switch.html">Bank switches</a>
+  <a href="/guides/">Guides</a>
+  <a href="/about.html">About</a>
+  <a href="mailto:hello@moneyhunters.co.uk">Contact</a>
+</div>
 <div class="wrap">
   <a class="back" href="/">&larr; Back to Money Hunters</a>
   <h1>The <span class="accent">Money Drop</span></h1>
@@ -92,5 +110,6 @@ a { color: var(--g); }
   </p>
 </footer>
 
+<script src="/site-chrome.js" defer></script>
 </body>
 </html>

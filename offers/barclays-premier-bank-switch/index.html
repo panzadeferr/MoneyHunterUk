@@ -42,7 +42,14 @@ footer { color: var(--tl); font-size: 13px; border-top: 1px solid var(--line); m
 </head>
 <body data-key="barclayspremier:bank_switch">
 <header><div class="wrap"><a class="brand" href="/">Money Hunters UK</a>
-<nav><a href="/app.html?view=offers">All offers</a> <a href="/bank-switch.html">Bank switches</a> <a href="/guides/">Guides</a> <a href="/play/">Play</a> <a href="/newsletter.html">Newsletter</a></nav></div></header>
+<nav><a href="/app.html?view=offers">All offers</a> <a href="/bank-switch.html">Bank switches</a> <a href="/guides/">Guides</a> <a href="/play/">Play</a> <a href="/newsletter.html">Newsletter</a></nav><button class="mh-nav-toggle" type="button" aria-expanded="false" aria-controls="mhNavDrawer" aria-label="Open menu"><span></span></button></div></header>
+<div class="mh-nav-drawer" id="mhNavDrawer" hidden>
+  <a href="/offers.html">Offers</a>
+  <a href="/bank-switch.html">Bank switches</a>
+  <a href="/guides/">Guides</a>
+  <a href="/about.html">About</a>
+  <a href="mailto:hello@moneyhunters.co.uk">Contact</a>
+</div>
 <div class="wrap">
 <h1>Barclays Premier bank switch bonus: £600</h1>
 <p class="checked">Checked 25 November 2026 by our automated check of <a href="https://www.barclays.co.uk/current-accounts/premier-switch-offer/" rel="nofollow noopener" target="_blank">the provider's page</a>.</p>
@@ -95,5 +102,6 @@ footer { color: var(--tl); font-size: 13px; border-top: 1px solid var(--line); m
 </footer>
 </div>
 <script>document.querySelectorAll('a[data-offer]').forEach(function(a){a.addEventListener('click',function(){if(window.mhTrack)mhTrack('offer-click',{offer:a.getAttribute('data-offer'),referral:/sponsored/.test(a.rel||'')})})});</script>
+<script src="/site-chrome.js" defer></script>
 </body>
 </html>

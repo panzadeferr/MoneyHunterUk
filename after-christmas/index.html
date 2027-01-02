@@ -92,7 +92,14 @@ td button{background:none;border:1px solid var(--line);color:var(--tm);border-ra
 <link rel="stylesheet" href="/site-chrome.css">
 </head>
 <body>
-<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">Guides</a><a href="/play/">Game</a></div>
+<div class="top"><a class="logo" href="/">Money Hunters UK</a><a href="/guides/">Guides</a><a href="/play/">Game</a><button class="mh-nav-toggle" type="button" aria-expanded="false" aria-controls="mhNavDrawer" aria-label="Open menu"><span></span></button></div>
+<div class="mh-nav-drawer" id="mhNavDrawer" hidden>
+  <a href="/offers.html">Offers</a>
+  <a href="/bank-switch.html">Bank switches</a>
+  <a href="/guides/">Guides</a>
+  <a href="/about.html">About</a>
+  <a href="mailto:hello@moneyhunters.co.uk">Contact</a>
+</div>
 <main class="wrap">
 
 <p class="adbar"><span class="ad">Ad</span>Some links on this page are referral links and may pay Money Hunters.</p>
@@ -427,5 +434,6 @@ load();syncForm();render();
   </p>
 </footer>
 
+<script src="/site-chrome.js" defer></script>
 </body>
 </html>
