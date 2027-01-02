@@ -1,11 +1,11 @@
 {
  "_doc": "Report only. Written by scripts/offer_autoupdate.py on each scraper run. Never edits offers.",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "counts": {
   "matched": 15,
   "differs": 8,
-  "gone": 2,
-  "error": 21
+  "gone": 0,
+  "error": 23
  },
  "no_provider_page": [
   "Airtime",
@@ -169,7 +169,7 @@
    "provider": "Everup",
    "our_amount": "£5",
    "page_amounts": [],
-   "verdict": "gone",
+   "verdict": "error",
    "url": "https://everup.zendesk.com/hc/en-gb/articles/21263868075282-How-does-the-referral-system-work"
   },
   {
@@ -479,7 +479,7 @@
    "provider": "Fuse Energy",
    "our_amount": "Varies",
    "page_amounts": [],
-   "verdict": "gone",
+   "verdict": "error",
    "url": "https://www.fuseenergy.com/legal/promotions-and-referrals-terms-and-conditions"
   },
   {
